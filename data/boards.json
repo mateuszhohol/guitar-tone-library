@@ -1,0 +1,230 @@
+{
+  "map": {
+    "P01": "clean",
+    "P08": "clean",
+    "P14": "clean",
+    "P20": "clean",
+    "P21": "clean",
+    "P36": "clean",
+    "P37": "clean",
+    "P50": "clean",
+    "P61": "clean",
+    "P66": "clean",
+    "P75": "clean",
+    "P76": "clean",
+    "P79": "clean",
+    "P02": "blues",
+    "P09": "blues",
+    "P12": "blues",
+    "P15": "blues",
+    "P31": "blues",
+    "P35": "blues",
+    "P38": "blues",
+    "P41": "blues",
+    "P59": "blues",
+    "P71": "blues",
+    "P72": "blues",
+    "P73": "blues",
+    "P74": "blues",
+    "P80": "blues",
+    "P03": "rock",
+    "P07": "rock",
+    "P23": "rock",
+    "P24": "rock",
+    "P28": "passenger",
+    "P40": "rock",
+    "P52": "rock",
+    "P53": "rock",
+    "P56": "rock",
+    "P77": "rock",
+    "P04": "heavy",
+    "P05": "heavy",
+    "P13": "heavy",
+    "P18": "heavy",
+    "P29": "heavy",
+    "P39": "heavy",
+    "P43": "heavy",
+    "P49": "heavy",
+    "P51": "heavy",
+    "P62": "heavy",
+    "P63": "heavy",
+    "P64": "heavy",
+    "P65": "heavy",
+    "P11": "lead",
+    "P17": "lead",
+    "P22": "lead",
+    "P26": "lead",
+    "P30": "lead",
+    "P33": "lead",
+    "P67": "lead",
+    "P10": "space",
+    "P19": "space",
+    "P27": "space",
+    "P44": "space",
+    "P45": "space",
+    "P54": "floyd",
+    "P47": "chorus",
+    "P55": "chorus",
+    "P78": "chorus",
+    "P25": "drive",
+    "P32": "drive",
+    "P34": "drive",
+    "P46": "creep",
+    "P57": "drive",
+    "P58": "drive",
+    "P60": "drive",
+    "P06": "bright",
+    "P68": "bright",
+    "P69": "bright",
+    "P70": "bright",
+    "P16": "slap",
+    "P42": "wah",
+    "P48": "wah"
+  },
+  "profiles": {
+    "clean": [
+      null,
+      null,
+      "room",
+      false
+    ],
+    "blues": [
+      "soft",
+      "warm-ms",
+      "plate",
+      false
+    ],
+    "rock": [
+      "rock",
+      null,
+      "room",
+      false
+    ],
+    "heavy": [
+      "heavy",
+      null,
+      null,
+      false
+    ],
+    "lead": [
+      "lead",
+      "fb11",
+      "plate",
+      false
+    ],
+    "space": [
+      null,
+      "fb8",
+      "hall",
+      false
+    ],
+    "chorus": [
+      null,
+      "lady",
+      "plate",
+      false
+    ],
+    "drive": [
+      "drive",
+      null,
+      "room",
+      false
+    ],
+    "bright": [
+      null,
+      "fb6",
+      "room",
+      false
+    ],
+    "slap": [
+      "soft",
+      "fb7",
+      "room",
+      false
+    ],
+    "wah": [
+      "soft",
+      null,
+      "room",
+      true
+    ],
+    "creep": [
+      "creep",
+      null,
+      null,
+      false
+    ],
+    "passenger": [
+      "light",
+      null,
+      "room",
+      false
+    ],
+    "floyd": [
+      "lead",
+      "fb3",
+      "hall",
+      false
+    ]
+  },
+  "drive": {
+    "soft": [
+      "9:00",
+      "12:00",
+      "9:00",
+      "10:30",
+      "12:00"
+    ],
+    "light": [
+      "9:00",
+      "11:00",
+      "10:00",
+      "13:00",
+      "12:00"
+    ],
+    "rock": [
+      "13:00",
+      "12:00",
+      "10:00",
+      "13:00",
+      "12:00"
+    ],
+    "drive": [
+      "14:00",
+      "12:00",
+      "11:00",
+      "12:00",
+      "12:00"
+    ],
+    "heavy": [
+      "15:00",
+      "13:00",
+      "13:00",
+      "12:00",
+      "12:00"
+    ],
+    "lead": [
+      "14:00",
+      "12:00",
+      "9:00",
+      "12:00",
+      "12:00"
+    ]
+  },
+  "reverb": {
+    "room": {
+      "Type": "ROOM",
+      "Decay": "9:00",
+      "Tone": "12:00",
+      "Level": "8:30",
+      "PreDelay": "short"
+    },
+    "hall": {
+      "Type": "HALL",
+      "Decay": "13:00",
+      "Tone": "11:00",
+      "Level": "10:00",
+      "PreDelay": "long"
+    }
+  }
+}

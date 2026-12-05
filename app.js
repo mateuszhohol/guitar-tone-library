@@ -4,7 +4,7 @@ const devices={shredmaster:'ShredMaster',flashback2:'Flashback 2',halloffame2:'H
 let state={version:1,lang:'pl',items:{}},entries=[],fav=false,pos=0
 try{state=JSON.parse(localStorage.getItem(key))||state}catch{}
 const t=(pl,en)=>state.lang==='pl'?pl:en
-function save(){try{localStorage.setItem(key,JSON.stringify(state))}catch{alert(t('Nie zapisano. Wyeksportuj dane.','Save failed. Export your data.'))}}
+function save(){try{localStorage.setItem(key,JSON.stringify(state))}catch{alert(t('Brak miejsca na zapis.','Browser storage unavailable.'))}}
 function el(parent,tag,text='',cls=''){
  const n=document.createElement(tag);n.textContent=text;n.className=cls;parent.append(n);return n
 }
@@ -17,34 +17,100 @@ async function read(id){
  const path='./data/'+id+'.json'
  try{const res=await fetch(path);if(!res.ok)throw Error();return await res.json()}catch{throw Error(path)}
 }
-let en,panels,matches
+let en,panels,matches,boards,mode="soran"
 try{
- const [dict,layout,hints,...docs]=await Promise.all(['en','panels','matches',...Object.keys(devices)].map(read))
- en=dict;panels=layout;matches=hints
+ const [dict,layout,hints,sets,...docs]=await Promise.all(['en','panels','matches','boards',...Object.keys(devices)].map(read))
+ boards=sets;en=dict;panels=layout;matches=hints
  entries=docs.flatMap(doc=>doc.entries.map(x=>({...x,device:doc.device,controls:doc.controls})))
 }catch(err){$('#count').textContent=err.message;button($('aside'),'Ponów / Retry',()=>location.reload());throw err}
 const name=e=>t(e.name,en.names[e.id]||e.name)
 const norm=s=>s.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'').replaceAll('ł','l').replace(/[^a-z0-9]+/g,' ').trim()
-const href=e=>'#/'+e.device+'/'+e.id
-const item=e=>state.items[e.id]||{favorite:false,rating:0,note:''}
+const href=e=>'#/'+(mode==='board'&&matches[e.id]?'board':e.device)+'/'+e.id
+const item=e=>state.items[e.id]||{favorite:false,rating:0}
 const status=()=>({documented:t('Udokumentowane','Documented'),reconstruction:t('Rekonstrukcja','Reconstruction'),proposal:t('Propozycja','Proposal')})
 function options(sel,label,values){
  const old=sel.value;sel.replaceChildren();sel.setAttribute('aria-label',label)
  for(const [id,n] of Object.entries({'':label,...values}))el(sel,'option',n).value=id
  sel.value=old
 }
+function display(e){
+ if(mode!=='board')return (matches[e.id]?e.id+' · ':'')+name(e)
+ const m=matches[e.id]
+ const q=norm($('#q').value)
+ const titles=m.examples.split(' · ')
+ if(e.id==='P01')return 'Radiohead · Creep · '+t('zwrotka','verse')
+ if(e.id==='P46')return 'Radiohead · '+(q&&norm('My Iron Lung').includes(q)?'My Iron Lung':'Creep · '+t('refren','chorus'))
+ const hit=titles.find(x=>q&&norm(x).includes(q))
+ return (hit&&!titles.slice(0,2).includes(hit)?hit:titles.slice(0,2).join(' · '))||e.name
+}
+function modes(){
+ const bar=$('#modes');bar.replaceChildren()
+ for(const [id,label] of [['soran','Soran + Tube5'],['board',t('Kostki + Tube5','Pedals + Tube5')],['library',t('Pojedyncze kostki','Individual pedals')]]){
+ button(bar,label,()=>{
+ const current=$('nav .active')?.getAttribute('href')?.split('/')[2]
+ mode=id
+ $('#device').value='';$('#status').value=''
+ const target=boards.map[current]&&id!=='library'&&(location.hash||$('#q').value)? '#/'+id+'/'+current:''
+ history.replaceState(null,'',location.pathname+location.search+target)
+ route()
+ },mode===id)
+ }
+ $('#device').hidden=$('#status').hidden=mode!=='library'
+}
+function board(a,e){
+ const rig=boards.map[e.id], [gain,echo,verb,wah]=boards.profiles[rig]
+ const labels=['Cry Baby','ShredMaster','Flashback 2','Hall of Fame 2']
+ const byId=id=>entries.find(x=>x.id===id)
+ const shred=byId('creep')
+ const values=boards.drive[gain]
+ const drive=values?Object.fromEntries(shred.controls.map((k,i)=>[k,values[i]])):shred.settings
+ const rev=boards.reverb[verb]
+ const plate=byId('lady-plate')
+ const data=[wah,gain&&drive,echo&&{...byId(echo).settings,...panels.flashback2.proposals[echo]},verb&&(rev||{...plate.settings,...panels.halloffame2.proposals[plate.id]})]
+ el(a,'p',t('Tube5 na czysto, Tone 12:00. Zacznij cicho i wyrównaj głośność po włączeniu przesteru.','Clean Tube5, Tone at noon. Start low and match levels after engaging distortion.'))
+ el(a,'small',t('Punkt wyjścia według charakteru brzmienia. Pozycje zegarowe są orientacyjne.','Suggested starting point by tone character. Clock positions are approximate.'))
+ const tabs=el(a,'div','','tabs'),area=el(a,'div')
+ function show(i){
+ tabs.replaceChildren();area.replaceChildren()
+ ;[t('Wszystkie','All'),...labels].forEach((x,j)=>button(tabs,x,()=>show(j-1),i===j-1))
+ if(i===-1){
+ area.className='board'
+ labels.forEach((label,n)=>{
+ const box=el(area,'div','','unit')
+ button(box,label+'  ›',()=>show(n))
+ el(box,'b',data[n]?'ON':'OFF')
+ if(!data[n])return
+ if(n===0){el(box,'p',t('Kołysz pedałem w rytm frazy.','Rock the pedal with the phrase.'));return}
+ for(const [k,v] of Object.entries(data[n])){
+ if(['TimeMs','Repeats','LevelPct'].includes(k))continue
+ const row=el(box,'div','','pair')
+ el(row,'small',k==='Subdivision'?t('Rytm','Rhythm'):k==='PreDelay'?'Pre-Delay':k)
+ el(row,'span',({quarter:t('↑ ćwierćnuta','↑ quarter'),dotted:t('• ósemka z kropką','• dotted eighth'),both:t('↓ obie','↓ both'),short:'↑ SHORT',long:'↓ LONG'})[v]||v)
+ }
+ })
+ return
+ }
+ area.className=''
+ el(area,'h2',labels[i]+' · '+(data[i]?'ON':'OFF'))
+ if(!data[i]){el(area,'p',t('Zostaw efekt wyłączony. Położenie gałek nie ma znaczenia.','Leave this effect bypassed. Knob positions do not matter.'));return}
+ if(i===0){el(area,'p',t('Pięta daje ciemniejszą barwę, palce jaśniejszą. Kołysz pedałem w rytm frazy.','Heel down for darker sounds, toe down for brighter sounds. Rock with the phrase.'));return}
+ if(i===1){
+ original(area,{...shred,settings:drive,note:'',source:t('Propozycja Hohol Guitar Tone Library','Hohol Guitar Tone Library suggestion')})
+ }else if(i===2)pedal(area,byId(echo),panels.flashback2,t,el,angle)
+ else if(rev)pedal(area,{...plate,settings:rev},{...panels.halloffame2,proposals:{[plate.id]:rev}},t,el,angle)
+ else pedal(area,plate,panels.halloffame2,t,el,angle)
+ }
+ show(-1)
+}
+
 function ui(){
  document.documentElement.lang=state.lang
  $('#lang').textContent=t('EN','PL')
- $('#backup').textContent=t('Dane','Data')
+ modes()
  $('#q').placeholder=t('Artysta, utwór, styl, tryb…','Artist, song, style, mode…')
  $('#q').setAttribute('aria-label',$('#q').placeholder)
- options($('#device'),t('Wszystkie urządzenia','All devices'),devices)
+ options($('#device'),t('Wszystkie kostki','All pedals'),Object.fromEntries(Object.entries(devices).slice(0,3)))
  options($('#status'),t('Wszystkie źródła','All sources'),status())
- $('#title').textContent=t('Moje dane','My data')
- $('#help').textContent=t('Oceny, ulubione i notatki są zapisane w tej przeglądarce. Pobierz kopię przed usunięciem danych strony.','Ratings, favorites and notes live in this browser. Download a backup before clearing site data.')
- $('#out').textContent=t('Eksportuj JSON','Export JSON')
- $('#load').textContent=t('Importuj','Import')
  render()
 }
 function render(){
@@ -52,7 +118,7 @@ function render(){
  nav.replaceChildren()
  $('#fav').textContent='♥ '+t('Ulubione','Favorites')
  $('#fav').setAttribute('aria-pressed',fav)
- if($('#device').value==='soran'){
+ if(mode!=='library'){
  const hint=el(nav,'small',t('Wpisz styl, artystę lub tytuł. Spróbuj: ','Search by style, artist or title. Try: '))
  for(const x of ['Blues','Lady Pank','Creep'])button(hint,x,()=>{$('#q').value=x;$('#q').oninput()})
  }
@@ -70,15 +136,16 @@ function render(){
  return 1
  }
  const list=entries.filter(e=>
+ (mode==='library'?e.device!=='soran'&&e.device!=='rig':mode==='board'?!!boards.map[e.id]:e.device==='soran')&&
  (!fav||item(e).favorite)&&(!$('#device').value||$('#device').value===e.device)&&(!$('#status').value||$('#status').value===e.status)&&
  words.every(w=>norm(index(e)).includes(w))).sort((a,b)=>a.device===b.device?score(b)-score(a):0)
- $('#count').textContent=t('Wyniki','Results')+' · '+list.length+' / '+entries.length
+ $('#count').textContent=t('Wyniki','Results')+' · '+list.length
  let current=list.find(e=>href(e)===location.hash)||list[0]
  const topMatch=list.find(e=>matches[e.id])
  for(const e of list){
- const a=el(nav,'a',(item(e).favorite?'♥ ':'')+(e.device==='soran'?e.id+' · ':'')+name(e),current===e?'active':'')
- a.href=href(e);el(a,'small',devices[e.device]+' · '+status()[e.status])
- if(matches[e.id]&&query){
+ const a=el(nav,'a',(item(e).favorite?'♥ ':'')+display(e),current===e?'active':'')
+ a.href=href(e);el(a,'small',matches[e.id]?(mode==='board'?t('Kostki · propozycja','Pedals · suggestion'):t('Soran · program fabryczny','Soran · factory program')):devices[e.device]+' · '+status()[e.status])
+ if(matches[e.id]&&query&&mode==='soran'){
  const m=matches[e.id]
  el(a,'small',(e===topMatch?t('Zacznij tutaj · ','Try first · '):'')+t(m.reason,m.style))
  }
@@ -99,11 +166,16 @@ function angle(v){
 function card(a,e){
  const data=item(e),update=()=>{state.items[e.id]=data;save()}
  const top=el(a,'section')
- el(top,'span',devices[e.device]+' · '+status()[e.status])
+ el(top,'span',matches[e.id]?(mode==='board'?t('Kostki + Tube5 · propozycja','Pedals + Tube5 · suggestion'):'Soran + Tube5'):devices[e.device]+' · '+status()[e.status])
  const heart=button(top,data.favorite?'♥':'♡',()=>{data.favorite=!data.favorite;update();render();$('#heart')?.focus()},data.favorite)
  heart.id='heart';heart.setAttribute('aria-label',t('Ulubione','Favorite'))
  button(a,t('‹ Biblioteka','‹ Library'),()=>{location.hash=''}).id='back'
- el(a,'h1',(matches[e.id]?e.id+' · ':'')+name(e))
+ el(a,'h1',display(e))
+ if(mode==='board')board(a,e)
+ else original(a,e)
+ ratings(a,data,update)
+}
+function original(a,e){
  const knobs=e.controls.filter(k=>k in e.settings)
  const unknown=t('brak danych','unknown')
  const config=panels[e.device]
@@ -135,6 +207,8 @@ function card(a,e){
  const src=el(a,'small',t('Źródło · ','Source · '))
  if(e.source.startsWith('https://')){const link=el(src,'a',new URL(e.source).hostname);link.href=e.source;link.target='_blank';link.rel='noopener noreferrer'}
  else src.append(e.source)
+}
+function ratings(a,data,update){
  el(a,'hr')
  const stars=el(a,'section')
  el(stars,'small',t('Moja ocena','My rating'))
@@ -142,11 +216,12 @@ function card(a,e){
  const b=button(stars,'★',()=>{data.rating=data.rating===i?0:i;update();render();$('#r'+i).focus()},i<=data.rating)
  b.id='r'+i;b.setAttribute('aria-label',i+'/5')
  }
- const label=el(a,'label',t('Moje notatki · tylko w tej przeglądarce','My notes · only in this browser'))
- const note=el(label,'textarea');note.value=data.note;note.maxLength=4000
- note.oninput=()=>{data.note=note.value;update()}
+
 }
 function route(){
+ const part=location.hash.split('/')[1]
+ if(part)mode=part==='board'?'board':part==='soran'?'soran':'library'
+ modes()
  const detail=entries.some(e=>href(e)===location.hash)
  document.body.classList.toggle('detail',detail)
  render()
@@ -157,28 +232,5 @@ onhashchange=route
 for(const s of ['#q','#device','#status'])$(s).oninput=()=>{history.replaceState(null,'',location.pathname+location.search);document.body.classList.remove('detail');$('nav').scrollTop=0;render()}
 $('#fav').onclick=()=>{fav=!fav;$('#q').oninput()}
 $('#lang').onclick=()=>{state.lang=t('en','pl');save();ui()}
-$('#backup').onclick=()=>$('dialog').showModal()
-$('#out').onclick=()=>{
- const a=document.createElement('a');a.download='guitar-tones.json'
- a.href=URL.createObjectURL(new Blob([JSON.stringify(state)],{type:'application/json'}));a.click();setTimeout(()=>URL.revokeObjectURL(a.href),5000)
-}
-$('#load').onclick=()=>$('#file').click()
-$('#file').onchange=async ev=>{
- const file=ev.target.files[0];ev.target.value='';if(!file)return
- try{
- if(file.size>4000000)throw Error()
- const x=JSON.parse(await file.text())
- if(x.version!==1||!['pl','en'].includes(x.lang)||!x.items||x.items.constructor!==Object)throw Error()
- const conflicts=[]
- for(const [id,v] of Object.entries(x.items)){
- const e=entries.find(e=>e.id===id)
- if(!e||Object.keys(v).sort().join()!=='favorite,note,rating'||typeof v.favorite!=='boolean'||typeof v.note!=='string'||v.note.length>4000||!Number.isInteger(v.rating)||v.rating<0||v.rating>5)throw Error()
- if(state.items[id]&&JSON.stringify(state.items[id])!==JSON.stringify(v))conflicts.push(name(e)+' ('+id+')')
- }
- if(!confirm(t('Importować dane? Nadpisane wpisy: ','Import data? Overwritten entries: ')+(conflicts.join(', ')||'0')))return
- const next={version:1,lang:x.lang,items:{...state.items,...x.items}}
- localStorage.setItem(key,JSON.stringify(next));state=next;ui();$('dialog').close()
- }catch{alert(t('Import nieudany. Sprawdź plik i wolne miejsce.','Import failed. Check file and storage.'))}
-}
 ui();route()
 if('serviceWorker' in navigator)navigator.serviceWorker.register('./sw.js')

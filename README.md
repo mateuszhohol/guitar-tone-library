@@ -1,10 +1,10 @@
-# Guitar Tone Library
+# Hohol Guitar Tone Library
 
 [Otwórz aplikację / Open app](https://mateuszhohol.github.io/guitar-tone-library/)
 
-Wyszukaj brzmienie lub program Sorana i wybierz kartę. Serce dodaje wpis do ulubionych. Ponowne kliknięcie tej samej oceny usuwa ją. Dane → Eksportuj JSON zapisuje lokalną kopię ocen, języka, ulubionych i notatek. Import scala wpisy według ID po potwierdzeniu. Dane przeglądarki mogą zniknąć po jej wyczyszczeniu. Plik kopii zawiera notatki w postaci jawnej.
+Wyszukaj styl, wykonawcę lub utwór. Wybierz Soran + Tube5 lub Kostki + Tube5. W drugim widoku wybierz Wszystkie albo nazwę efektu. Pojedyncze kostki otwierają katalog wcześniejszych ustawień. Aplikacja działa offline po pierwszym pełnym wczytaniu.
 
-Open online once and wait for the offline cache to finish. Use the browser’s install or Add to Home Screen command. Personal data stays in browser storage on this origin. Use Data → Export JSON to transfer it between browsers.
+Oceny i ulubione zapisują się lokalnie i są wspólne dla dwóch wariantów danego brzmienia. Strona nie przyjmuje plików ani komentarzy. Publikacja odbywa się przez repozytorium.
 
 ## Rozwój
 

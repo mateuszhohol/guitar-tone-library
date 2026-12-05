@@ -13,3 +13,7 @@ Wdrożono funkcje z listy. Test lokalny Chrome w podkatalogu obejmował 130 reko
 ## Aktualizacja paneli i wyszukiwarki
 
 Testy Chrome na 320, 390, 768 i 1440 px obejmują oba panele, wyszukiwanie Sorana po wykonawcy, tytule i gatunku oraz przeładowanie offline. validate.py sprawdza kompletność pięciu nastaw i powiązania wszystkich 99 programów.
+
+## Dwa zestawy z Tube5
+
+Wycofano wcześniejsze wymagania dotyczące importu, eksportu i notatnika. Testy obejmują zmianę zestawu dla czterech wyszukiwań, 99 programów, 80 wariantów gitarowych, cztery szerokości ekranu, widok wszystkich efektów i osobny, historyczne linki oraz przeładowanie offline.

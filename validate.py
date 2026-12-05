@@ -30,3 +30,13 @@ for device, panel in panels.items():
 matches = read('data/matches.json')
 assert set(matches) == {e['id'] for e in read('data/soran.json')['entries']}
 assert all(m['style'] and m['reason'] for m in matches.values())
+
+boards = read('data/boards.json')
+assert set(boards['map']) == {f'P{i:02}' for i in range(1,81)}
+for profile in boards['map'].values():
+    drive, delay, reverb, wah = boards['profiles'][profile]
+    assert drive in [None,'creep',*boards['drive']]
+    assert delay in [None,*panels['flashback2']['proposals']]
+    assert reverb in [None,'plate',*boards['reverb']]
+    assert isinstance(wah,bool)
+assert all(len(v)==5 for v in boards['drive'].values())
