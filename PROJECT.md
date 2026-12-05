@@ -28,3 +28,7 @@ data/matches.json łączy opisy z opracowania Soran Dual Stomp | Presety fabrycz
 ## Hohol Guitar Tone Library
 
 Bieżące zestawy są rozłączne. Starsze propozycje połączeń w rig.json zachowano archiwalnie poza interfejsem. data/boards.json przypisuje punkty startowe do 80 brzmień gitarowych. Są to propozycje według charakteru brzmienia. Nie stanowią kopii bloków DSP ani deklaracji zgodności ze sprzętem artysty. Programy basowe pozostają w widoku Sorana. Import, eksport i notatnik wycofano. Zmiany publicznych danych wprowadzamy w repozytorium.
+
+## AMP Tone
+
+[Instrukcja, s. 14](https://www.manualslib.com/manual/3070378/Harley-Benton-Tube5-Celestion.html?page=14) opisuje Volume, Tone i wybór 5 W / 1 W. [Test Bonedo](https://live.bonedo.de/artikel/harley-benton-tube5-test/) omawia reakcję wzmacniacza na regulację. Pozycje Tone są własnymi propozycjami dla Tube5 Celestion, bez deklaracji kalibracji. Starsze karty korzystają z data/amp.json, osobne utwory z pola amp w data/songs.json. Język domyślny PL, opcjonalnie ANG.

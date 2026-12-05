@@ -45,3 +45,21 @@ assert {g['genre'] for g in boards['guides'].values()} == {'Blues','Metal','Funk
 for g in boards['guides'].values():
     assert all(g[k] for k in ('title','pickup','tone','song','play','fix'))
 assert all(len(v)==3 for v in boards['profiles'].values())
+
+import re
+clock = re.compile(r'(?:(?:[7-9]|1[0-6]):[0-5][0-9]|17:00)')
+amp = read('data/amp.json')
+for device in ('soran','flashback2','halloffame2','shredmaster'):
+    for entry in read('data/'+device+'.json')['entries']:
+        assert clock.fullmatch(amp[entry['id']])
+for ident, song in read('data/songs.json').items():
+    assert ident not in ids
+    assert clock.fullmatch(song['amp'])
+    assert len(song['drive']) == 5 and all(clock.fullmatch(x) for x in song['drive'])
+    assert song['program'] in boards['map']
+    assert song['delay'] in [None,*panels['flashback2']['proposals']]
+    assert song['reverb'] in [None,'plate',*boards['reverb']]
+    for key in ('part','play','fix'):
+        assert len(song[key]) == 2 and all(song[key])
+pl = read('data/pl.json')
+assert all(g[k] in pl for g in boards['guides'].values() for k in ('title','play','fix'))

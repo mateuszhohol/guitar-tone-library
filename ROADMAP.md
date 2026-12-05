@@ -21,3 +21,7 @@ Wycofano wcześniejsze wymagania dotyczące importu, eksportu i notatnika. Testy
 ## English studio interface
 
 English only, three-pedal overview, individual pedals and Soran last. Added six filters and 25 practice guides, including nine metal styles. Checked Chrome at 320, 390, 768, 990 and 1440 px, detail switching, English navigation, genre searches and offline reload.
+
+## AMP i wersje językowe
+
+Sprawdzono 11 utworów w obu zestawach, AMP Tone, domyślny język polski, przełączenie na angielski i trwałość wyboru, pięć szerokości ekranu oraz przeładowanie offline. Testy nie obejmują odsłuchu na wzmacniaczu.

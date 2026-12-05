@@ -1,0 +1,321 @@
+{
+  "hold-the-line": {
+    "artist": "Toto",
+    "title": "Hold the Line",
+    "genre": "Pop Rock",
+    "program": "P23",
+    "amp": "12:30",
+    "drive": [
+      "12:30",
+      "11:30",
+      "10:00",
+      "12:00",
+      "12:00"
+    ],
+    "delay": "daily",
+    "reverb": "plate",
+    "tone": "9",
+    "part": [
+      "Refren i riff",
+      "Chorus and riff"
+    ],
+    "play": [
+      "Graj krótkie akordy z wyraźnym atakiem. W zwrotce wyłącz delay.",
+      "Play short chords with a crisp attack. Bypass delay in the verse."
+    ],
+    "fix": [
+      "Jeśli echo wchodzi na kolejny akord, zmniejsz Level delaya do 8:30.",
+      "If echoes overlap the next chord, lower delay Level to 8:30."
+    ]
+  },
+  "sanitarium": {
+    "artist": "Metallica",
+    "title": "Welcome Home (Sanitarium)",
+    "genre": "Metal",
+    "program": "P18",
+    "amp": "12:00",
+    "drive": [
+      "14:00",
+      "11:30",
+      "13:00",
+      "12:30",
+      "12:00"
+    ],
+    "delay": null,
+    "reverb": "room",
+    "tone": "10",
+    "part": [
+      "Ciężka część",
+      "Heavy section"
+    ],
+    "play": [
+      "Na intro wyłącz ShredMaster, wybierz przetwornik gryfowy i pozwól strunom wybrzmieć. Na Soranie spróbuj P01.",
+      "For the intro, bypass the ShredMaster, select the neck pickup and let notes ring. Try P01 on Soran."
+    ],
+    "fix": [
+      "W ciężkiej części przejdź na mostek. Jeśli tłumione nuty się zlewają, zmniejsz Bass do 10:30.",
+      "Switch to the bridge for the heavy part. If palm mutes blur, reduce Bass to 10:30."
+    ]
+  },
+  "iron-man": {
+    "artist": "Black Sabbath",
+    "title": "Iron Man",
+    "genre": "Metal",
+    "program": "P56",
+    "amp": "11:00",
+    "drive": [
+      "13:30",
+      "13:00",
+      "9:00",
+      "11:30",
+      "12:00"
+    ],
+    "delay": null,
+    "reverb": "room",
+    "tone": "8",
+    "part": [
+      "Główny riff",
+      "Main riff"
+    ],
+    "play": [
+      "Przesuwaj całe kwinty razem i zostaw miejsce na wybrzmienie niskich nut.",
+      "Slide both notes of each power chord together and let the low notes bloom."
+    ],
+    "fix": [
+      "Jeśli dół dudni, zmniejsz Bass na kostce do 12:00.",
+      "If the low end booms, lower pedal Bass to noon."
+    ]
+  },
+  "paranoid": {
+    "artist": "Black Sabbath",
+    "title": "Paranoid",
+    "genre": "Metal",
+    "program": "P03",
+    "amp": "12:30",
+    "drive": [
+      "12:00",
+      "11:00",
+      "9:30",
+      "13:00",
+      "12:00"
+    ],
+    "delay": null,
+    "reverb": null,
+    "tone": "10",
+    "part": [
+      "Szybki riff",
+      "Fast riff"
+    ],
+    "play": [
+      "Zagraj hammer-on bez dodatkowego uderzenia kostką. W riffie zostaw krótkie przerwy.",
+      "Hammer on without picking again. Leave short gaps in the riff."
+    ],
+    "fix": [
+      "Jeśli atak ginie, zmniejsz Gain do 11:00.",
+      "If the attack gets lost, reduce Gain to 11:00."
+    ]
+  },
+  "nib": {
+    "artist": "Black Sabbath",
+    "title": "N.I.B.",
+    "genre": "Metal",
+    "program": "P28",
+    "amp": "11:30",
+    "drive": [
+      "13:00",
+      "12:30",
+      "9:00",
+      "12:00",
+      "12:00"
+    ],
+    "delay": null,
+    "reverb": "room",
+    "tone": "9",
+    "part": [
+      "Gitara po wstępie basowym",
+      "Guitar after the bass intro"
+    ],
+    "play": [
+      "Akcentuj początek riffu i kończ frazę szerokim wibratem.",
+      "Accent the start of the riff and end the phrase with wide vibrato."
+    ],
+    "fix": [
+      "Jeśli gitara ginie pod basem, obniż Contour do 8:00.",
+      "If the bass masks the guitar, turn Contour down to 8:00."
+    ]
+  },
+  "black-sabbath": {
+    "artist": "Black Sabbath",
+    "title": "Black Sabbath",
+    "genre": "Metal",
+    "program": "P56",
+    "amp": "10:30",
+    "drive": [
+      "15:00",
+      "13:30",
+      "9:00",
+      "10:30",
+      "12:00"
+    ],
+    "delay": null,
+    "reverb": "dark",
+    "tone": "7",
+    "part": [
+      "Wolny riff",
+      "Slow riff"
+    ],
+    "play": [
+      "Zostaw długie pauzy po akordach. Tłum nieużywane struny przy dysonansach.",
+      "Leave long gaps after chords. Mute idle strings during dissonances."
+    ],
+    "fix": [
+      "Jeśli interwały tracą czytelność, zmniejsz Gain do 13:30.",
+      "If intervals sound indistinct, reduce Gain to 13:30."
+    ]
+  },
+  "sabbath-bloody-sabbath": {
+    "artist": "Black Sabbath",
+    "title": "Sabbath Bloody Sabbath",
+    "genre": "Metal",
+    "program": "P07",
+    "amp": "11:30",
+    "drive": [
+      "14:00",
+      "12:30",
+      "10:00",
+      "12:30",
+      "12:00"
+    ],
+    "delay": null,
+    "reverb": "room",
+    "tone": "9",
+    "part": [
+      "Ciężki riff",
+      "Heavy riff"
+    ],
+    "play": [
+      "Graj zdecydowane akcenty. W łagodnym fragmencie wyłącz przester i przejdź na gryf lub P01.",
+      "Use firm accents. For the softer passage, bypass distortion and use the neck pickup or P01."
+    ],
+    "fix": [
+      "Jeśli górne struny kłują, cofnij Treble do 11:30.",
+      "If the upper strings sting, roll Treble back to 11:30."
+    ]
+  },
+  "wicker-man": {
+    "artist": "Iron Maiden",
+    "title": "The Wicker Man",
+    "genre": "Metal",
+    "program": "P07",
+    "amp": "12:30",
+    "drive": [
+      "13:00",
+      "11:00",
+      "10:00",
+      "13:00",
+      "12:00"
+    ],
+    "delay": null,
+    "reverb": null,
+    "tone": "10",
+    "part": [
+      "Riff otwierający",
+      "Opening riff"
+    ],
+    "play": [
+      "Tłum niską strunę przy mostku, a wyższe akordy graj otwarcie.",
+      "Palm mute the low pedal note near the bridge and let the higher chords ring."
+    ],
+    "fix": [
+      "Gdy rytm staje się nieczytelny, zmniejsz Gain o pół godziny.",
+      "If the rhythm blurs, turn Gain back half an hour."
+    ]
+  },
+  "fear-of-the-dark": {
+    "artist": "Iron Maiden",
+    "title": "Fear of the Dark",
+    "genre": "Metal",
+    "program": "P23",
+    "amp": "12:00",
+    "drive": [
+      "13:30",
+      "11:30",
+      "9:30",
+      "12:30",
+      "12:00"
+    ],
+    "delay": "fb11",
+    "reverb": "plate",
+    "tone": "9",
+    "part": [
+      "Melodia prowadząca",
+      "Lead melody"
+    ],
+    "play": [
+      "Na czyste intro wyłącz przester i delay lub wybierz P01. W melodii stosuj równe wibrato.",
+      "For the clean intro, bypass drive and delay or select P01. Use even vibrato on the lead."
+    ],
+    "fix": [
+      "Do galopu wyłącz delay. Jeśli pogłos zaciera atak, wyłącz też Plate.",
+      "Bypass delay for gallops. Turn Plate off too if the attack blurs."
+    ]
+  },
+  "silent-planet": {
+    "artist": "Iron Maiden",
+    "title": "Out of the Silent Planet",
+    "genre": "Metal",
+    "program": "P11",
+    "amp": "12:30",
+    "drive": [
+      "13:00",
+      "11:00",
+      "10:30",
+      "12:00",
+      "12:00"
+    ],
+    "delay": "ms1",
+    "reverb": "room",
+    "tone": "10",
+    "part": [
+      "Harmonie gitarowe",
+      "Guitar harmonies"
+    ],
+    "play": [
+      "Wybierz jedną linię harmonii. W szybkich partiach rytmicznych wyłącz delay.",
+      "Choose one harmony line. Turn off delay for fast rhythm parts."
+    ],
+    "fix": [
+      "Jeżeli powtórzenia przesłaniają melodię, zmniejsz Level do 8:30.",
+      "If the repeats mask the melody, lower Level to 8:30."
+    ]
+  },
+  "takie-tango": {
+    "artist": "Budka Suflera",
+    "title": "Takie tango",
+    "genre": "Pop Rock",
+    "program": "P30",
+    "amp": "12:00",
+    "drive": [
+      "10:30",
+      "11:30",
+      "9:00",
+      "11:30",
+      "12:00"
+    ],
+    "delay": "ms3",
+    "reverb": "plate",
+    "tone": "8",
+    "part": [
+      "Refren i odpowiedzi gitary",
+      "Chorus and guitar fills"
+    ],
+    "play": [
+      "W zwrotce wyłącz ShredMaster i graj krótkie akordy. Na Soranie spróbuj P14. W refrenie wróć do pełnego brzmienia.",
+      "Bypass the ShredMaster for short verse chords. Try P14 on Soran. Restore the full sound in the chorus."
+    ],
+    "fix": [
+      "Jeśli gitara konkuruje z wokalem, obniż Level delaya i Volume gitary do 7/10.",
+      "If the guitar competes with vocals, reduce delay Level and set guitar Volume to 7/10."
+    ]
+  }
+}
