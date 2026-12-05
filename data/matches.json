@@ -1,0 +1,573 @@
+{
+  "P01": {
+    "style": "clean pop country",
+    "examples": "Radiohead · Creep · zwrotka / verse",
+    "reason": "Jasny, sprężysty clean do akordów i arpeggiów.",
+    "first": [
+      "clean",
+      "czyste brzmienie"
+    ]
+  },
+  "P02": {
+    "style": "blues rock",
+    "examples": "",
+    "reason": "Gładki, dynamiczny drive z wyraźnymi niuansami kostkowania."
+  },
+  "P03": {
+    "style": "classic rock hard rock",
+    "examples": "AC/DC · Back in Black · Led Zeppelin · Whole Lotta Love",
+    "reason": "Otwarty, środkowy przester do klasycznych solówek.",
+    "first": [
+      "classic rock",
+      "klasyczny rock",
+      "rock klasyczny"
+    ]
+  },
+  "P04": {
+    "style": "metal heavy metal",
+    "examples": "Pantera · Walk",
+    "reason": "Zwarte, agresywne riffy i tłumienie dłonią.",
+    "first": [
+      "metal",
+      "heavy metal"
+    ]
+  },
+  "P05": {
+    "style": "metal hard rock",
+    "examples": "Metallica · Enter Sandman",
+    "reason": "Prawdopodobnie gruby high gain w stylu lat 90."
+  },
+  "P06": {
+    "style": "britpop rock clean",
+    "examples": "U2 · Where the Streets Have No Name · The Edge",
+    "reason": "Dźwięczny, jasny brytyjski ton z efektem stereo."
+  },
+  "P07": {
+    "style": "hard rock heavy metal",
+    "examples": "Iron Maiden · The Trooper · Judas Priest · Breaking the Law",
+    "reason": "Twardy atak i środek do rockowych riffów.",
+    "first": [
+      "rock",
+      "hard rock"
+    ]
+  },
+  "P08": {
+    "style": "funk clean disco",
+    "examples": "Red Hot Chili Peppers · John Frusciante · Can’t Stop",
+    "reason": "Jasny clean do krótkich, synkopowanych akordów.",
+    "first": [
+      "funk"
+    ]
+  },
+  "P09": {
+    "style": "blues blues rock",
+    "examples": "B.B. King · The Thrill Is Gone · Eric Clapton · Wonderful Tonight",
+    "reason": "Ciepły, reagujący na atak bluesowy crunch.",
+    "first": [
+      "blues",
+      "ciepły blues",
+      "blues rock"
+    ]
+  },
+  "P10": {
+    "style": "ambient dream pop",
+    "examples": "Pink Floyd · David Gilmour · Shine On You Crazy Diamond",
+    "reason": "Miękki atak i przestrzeń do wolnych arpeggiów.",
+    "first": [
+      "ambient"
+    ]
+  },
+  "P11": {
+    "style": "progressive metal prog metal",
+    "examples": "Dream Theater · John Petrucci",
+    "reason": "Gładki, mocno nasycony lead z długim wybrzmieniem."
+  },
+  "P12": {
+    "style": "blues fusion",
+    "examples": "",
+    "reason": "Śpiewny, selektywny drive do bluesa i fusion."
+  },
+  "P13": {
+    "style": "djent metal",
+    "examples": "",
+    "reason": "Zwarty dół i ostry atak do rytmicznego djentu."
+  },
+  "P14": {
+    "style": "pop clean",
+    "examples": "Lady Pank · Zawsze tam, gdzie Ty",
+    "reason": "Przejrzysty clean do akordów i pojedynczych nut.",
+    "first": [
+      "pop"
+    ]
+  },
+  "P15": {
+    "style": "rock crunch",
+    "examples": "",
+    "reason": "Lekko chropowaty ton do grania na granicy przesteru."
+  },
+  "P16": {
+    "style": "rockabilly country",
+    "examples": "Elvis Presley · Mystery Train",
+    "reason": "Krótkie odbicie pogrubia riffy i solówki.",
+    "first": [
+      "rockabilly"
+    ]
+  },
+  "P17": {
+    "style": "instrumental rock fusion",
+    "examples": "Eric Johnson · Cliffs of Dover",
+    "reason": "Gładki, płynny lead w stylu melodyjnego fusion."
+  },
+  "P18": {
+    "style": "thrash metal",
+    "examples": "Metallica · Master of Puppets · Slayer · Raining Blood · Megadeth · Holy Wars",
+    "reason": "Suchy, szybki atak do galopad i palm mutingu.",
+    "first": [
+      "thrash metal",
+      "metallica"
+    ]
+  },
+  "P19": {
+    "style": "post rock ambient",
+    "examples": "Explosions in the Sky · Your Hand in Mine",
+    "reason": "Duża przestrzeń do narastających tekstur.",
+    "first": [
+      "post rock"
+    ]
+  },
+  "P20": {
+    "style": "neo soul r&b",
+    "examples": "",
+    "reason": "Ciepły clean do rozszerzonych akordów i ozdobników."
+  },
+  "P21": {
+    "style": "jazz clean",
+    "examples": "",
+    "reason": "Zaokrąglona góra i czytelne akordy.",
+    "first": [
+      "jazz"
+    ]
+  },
+  "P22": {
+    "style": "fusion rock",
+    "examples": "Guthrie Govan",
+    "reason": "Artykułowany, gładki lead do legata i fusion."
+  },
+  "P23": {
+    "style": "hard rock",
+    "examples": "Guns N’ Roses · Slash · Sweet Child O’ Mine",
+    "reason": "Mocny środek do power chordów i riffów."
+  },
+  "P24": {
+    "style": "hard rock glam metal",
+    "examples": "Eddie Van Halen · Eruption",
+    "reason": "Prawdopodobnie hot-rodded Marshall lub 5150; sprężysty, nasycony ton do riffów i tappingu."
+  },
+  "P25": {
+    "style": "garage rock grunge",
+    "examples": "Nirvana · Smells Like Teen Spirit · Kurt Cobain",
+    "reason": "Chropowate brzmienie do blues-rockowych rytmów.",
+    "first": [
+      "grunge"
+    ]
+  },
+  "P26": {
+    "style": "fusion rock",
+    "examples": "Andy Timmons · Electric Gypsy",
+    "reason": "Melodyjny lead z przestrzenią i miękkim wybrzmieniem."
+  },
+  "P27": {
+    "style": "ambient psychedelic",
+    "examples": "",
+    "reason": "Odwrócone wybrzmienia do narastających nut i tekstur."
+  },
+  "P28": {
+    "style": "classic rock britpop",
+    "examples": "Iggy Pop · The Passenger · Oasis · Supersonic",
+    "reason": "Dźwięczny clean lub lekki crunch do akordów.",
+    "first": [
+      "punk rock",
+      "proto punk"
+    ]
+  },
+  "P29": {
+    "style": "metalcore metal",
+    "examples": "",
+    "reason": "Zwarty gain do ciężkich riffów i breakdownów."
+  },
+  "P30": {
+    "style": "pop solo",
+    "examples": "",
+    "reason": "Czytelny, śpiewny ton, który łatwo osadzić w miksie."
+  },
+  "P31": {
+    "style": "blues rock",
+    "examples": "Stevie Ray Vaughan · Pride and Joy",
+    "reason": "Przejrzysty overdrive do bluesa i klasycznego rocka."
+  },
+  "P32": {
+    "style": "octave funk",
+    "examples": "",
+    "reason": "Dodatkowa oktawa pogrubia pojedyncze nuty; kierunek do sprawdzenia."
+  },
+  "P33": {
+    "style": "instrumental rock",
+    "examples": "",
+    "reason": "+12 półtonów daje wysoki głos nad melodią."
+  },
+  "P34": {
+    "style": "fuzz psychedelic stoner rock",
+    "examples": "Jimi Hendrix · Purple Haze",
+    "reason": "Szorstki fuzz z oktawowym podbarwieniem."
+  },
+  "P35": {
+    "style": "blues pop",
+    "examples": "John Mayer",
+    "reason": "Ciepły clean lub lekko nasycony bluesowy ton.",
+    "first": [
+      "john mayer"
+    ]
+  },
+  "P36": {
+    "style": "funk",
+    "examples": "Cory Wong · Vulfpeck",
+    "reason": "Jasne, sprężyste brzmienie do funkowego kostkowania."
+  },
+  "P37": {
+    "style": "neo soul clean",
+    "examples": "Mateus Asato",
+    "reason": "Miękki, czytelny ton do akordów i melodycznych ozdobników."
+  },
+  "P38": {
+    "style": "neo soul rock",
+    "examples": "Mateus Asato",
+    "reason": "Kremowy, dynamiczny overdrive do śpiewnych fraz."
+  },
+  "P39": {
+    "style": "nu metal",
+    "examples": "Korn · Blind · Linkin Park · One Step Closer",
+    "reason": "Gruby dół do nisko osadzonych riffów."
+  },
+  "P40": {
+    "style": "rock solo",
+    "examples": "",
+    "reason": "Szeroki lead; rodzaj podwojenia do sprawdzenia."
+  },
+  "P41": {
+    "style": "blues clean",
+    "examples": "",
+    "reason": "Prawdopodobnie miękka góra i ciepły środek."
+  },
+  "P42": {
+    "style": "psychedelic rock",
+    "examples": "Jimi Hendrix · Little Wing",
+    "reason": "Falujący ton do bluesa i psychodelicznych fraz."
+  },
+  "P43": {
+    "style": "metal drop",
+    "examples": "",
+    "reason": "Nazwa sugeruje obniżenie o kwintę (7 półtonów) lub o 5 półtonów. Interwał można sprawdzić stroikiem."
+  },
+  "P44": {
+    "style": "shoegaze dream pop",
+    "examples": "My Bloody Valentine · Slowdive",
+    "reason": "Rozmyte, szerokie tło do akordów i dronów.",
+    "first": [
+      "shoegaze"
+    ]
+  },
+  "P45": {
+    "style": "ambient space rock",
+    "examples": "",
+    "reason": "Nazwa sugeruje przestrzeń; konkretny efekt wymaga odsłuchu."
+  },
+  "P46": {
+    "style": "alternative rock shoegaze",
+    "examples": "Radiohead · Jonny Greenwood · Creep · refren / chorus · My Iron Lung",
+    "reason": "Przester z długim ogonem do gęstych akordów i solówek.",
+    "first": [
+      "radiohead",
+      "jonny greenwood"
+    ]
+  },
+  "P47": {
+    "style": "pop rock ballad ballada",
+    "examples": "Prince · Purple Rain",
+    "reason": "Szeroki, melodyjny ton do balladowych akordów lub solówki."
+  },
+  "P48": {
+    "style": "experimental",
+    "examples": "",
+    "reason": "-"
+  },
+  "P49": {
+    "style": "metalcore",
+    "examples": "Architects",
+    "reason": "Zwarty, ciężki ton do nisko strojonych riffów metalcore."
+  },
+  "P50": {
+    "style": "smooth jazz",
+    "examples": "",
+    "reason": "Ciepły, łagodny clean do melodii i akordów."
+  },
+  "P51": {
+    "style": "modern metal",
+    "examples": "",
+    "reason": "Mocny atak i krótki dół do rytmicznych riffów."
+  },
+  "P52": {
+    "style": "country rock",
+    "examples": "",
+    "reason": "Jasny atak i odrobina zadziorności do granych kostką fraz.",
+    "first": [
+      "country"
+    ]
+  },
+  "P53": {
+    "style": "hard rock",
+    "examples": "",
+    "reason": "Prawdopodobnie mocny crunch do klasycznych riffów."
+  },
+  "P54": {
+    "style": "ambient rock",
+    "examples": "Pink Floyd · David Gilmour · Comfortably Numb",
+    "reason": "Nasycenie z pogłosem lub echem do wolniejszych fraz.",
+    "first": [
+      "pink floyd",
+      "david gilmour"
+    ]
+  },
+  "P55": {
+    "style": "chorus new wave pop rock lata 80",
+    "examples": "Lady Pank · Jan Borysewicz · Zawsze tam, gdzie Ty · Kryzysowa narzeczona · Mniej niż zero · Zamki na piasku · Tańcz głupia tańcz · The Police · Every Breath You Take",
+    "reason": "Szerokie, połyskliwe brzmienie w stylu lat 80.",
+    "first": [
+      "lady pank",
+      "zawsze tam gdzie ty",
+      "chorus"
+    ]
+  },
+  "P56": {
+    "style": "classic rock lata 70",
+    "examples": "Black Sabbath · Paranoid · Deep Purple · Smoke on the Water",
+    "reason": "Otwarty, średnio nasycony crunch do klasycznych riffów."
+  },
+  "P57": {
+    "style": "alternative rock lata 2000",
+    "examples": "",
+    "reason": "Zwarty przester do rytmicznych partii gitarowych."
+  },
+  "P58": {
+    "style": "pop punk",
+    "examples": "Green Day · Basket Case · Blink-182 · All the Small Things",
+    "reason": "Jasny, energiczny przester do power chordów.",
+    "first": [
+      "punk"
+    ]
+  },
+  "P59": {
+    "style": "blues rock",
+    "examples": "",
+    "reason": "Lekka saturacja; „Long” może sugerować dłuższą przestrzeń."
+  },
+  "P60": {
+    "style": "emo punk",
+    "examples": "My Chemical Romance · Helena",
+    "reason": "Jasny, chropowaty drive do otwartych akordów."
+  },
+  "P61": {
+    "style": "disco funk",
+    "examples": "",
+    "reason": "Sprężysty clean do tłumionych szesnastek."
+  },
+  "P62": {
+    "style": "metalcore",
+    "examples": "Bring Me The Horizon · BMTH",
+    "reason": "Nowoczesny ciężki ton do riffów i breakdownów."
+  },
+  "P63": {
+    "style": "metalcore",
+    "examples": "Bring Me The Horizon · The House of Wolves",
+    "reason": "Agresywny, zwarty przester do szybkich rytmów."
+  },
+  "P64": {
+    "style": "djent metal",
+    "examples": "Meshuggah · Bleed",
+    "reason": "Ciemny, ciężki ton do niskich, synkopowanych riffów."
+  },
+  "P65": {
+    "style": "prog metal djent",
+    "examples": "Periphery · Marigold",
+    "reason": "Selektywny progmetalowy ton do precyzyjnych riffów."
+  },
+  "P66": {
+    "style": "progressive metal clean",
+    "examples": "Dream Theater · Constant Motion · clean",
+    "reason": "Czytelne czyste brzmienie do arpeggiów i przejść."
+  },
+  "P67": {
+    "style": "progressive metal solo",
+    "examples": "Dream Theater · Constant Motion · lead",
+    "reason": "Nasycony, wyraźny ton do szybkich solówek."
+  },
+  "P68": {
+    "style": "math rock progressive",
+    "examples": "Polyphia · ABC",
+    "reason": "Jasny, rytmiczny ton do artykułowanych ozdobników."
+  },
+  "P69": {
+    "style": "math rock progressive",
+    "examples": "Polyphia · 40oz",
+    "reason": "Wyrazisty atak do szybkiego, synkopowanego kostkowania."
+  },
+  "P70": {
+    "style": "math rock progressive",
+    "examples": "Polyphia · G.O.A.T. · GOAT",
+    "reason": "Czystawy, punktowy ton do synkop, ślizgów i ozdobników."
+  },
+  "P71": {
+    "style": "blues soul",
+    "examples": "John Mayer · Gravity",
+    "reason": "Ciepły, sprężysty clean do spokojnych bluesowych fraz."
+  },
+  "P72": {
+    "style": "blues rock",
+    "examples": "John Mayer Trio · I Don’t Need No Doctor",
+    "reason": "Zadziorny blues-rockowy drive do riffów."
+  },
+  "P73": {
+    "style": "blues pop",
+    "examples": "John Mayer · Slow Dancing in a Burning Room",
+    "reason": "Ciepły clean lub lekka saturacja do melodyjnych fraz."
+  },
+  "P74": {
+    "style": "jazz fusion",
+    "examples": "Larry Carlton · Room 335",
+    "reason": "Ciepły, śpiewny lead do bluesowego fusion."
+  },
+  "P75": {
+    "style": "jazz fusion",
+    "examples": "Chick Corea · Spain",
+    "reason": "Selektywny ton do szybkich fraz jazz-fusion."
+  },
+  "P76": {
+    "style": "jazz",
+    "examples": "Pat Metheny",
+    "reason": "Okrągły jazzowy ton, potencjalnie z subtelną przestrzenią."
+  },
+  "P77": {
+    "style": "hard rock",
+    "examples": "KISS · Makin’ Love",
+    "reason": "Jeśli tytuł jest aluzją, spodziewaj się klasycznego rockowego crunchu."
+  },
+  "P78": {
+    "style": "pop rock lata 80",
+    "examples": "The Outfield · Your Love",
+    "reason": "Jeśli tytuł jest aluzją, spodziewaj się jasnego pop-rockowego tonu lat 80."
+  },
+  "P79": {
+    "style": "pop funk",
+    "examples": "Michael Jackson · Man in the Mirror",
+    "reason": "Jasne, przestrzenne popowe brzmienie."
+  },
+  "P80": {
+    "style": "blues rock",
+    "examples": "",
+    "reason": "Prawdopodobnie dynamiczny clean lub lekki drive."
+  },
+  "P81": {
+    "style": "bass bas gitara basowa rock",
+    "examples": "",
+    "reason": "Pełny, klasyczny dół do rocka."
+  },
+  "P82": {
+    "style": "bass bas gitara basowa pop",
+    "examples": "",
+    "reason": "Zwarty bas z czytelnym środkiem do gry zespołowej."
+  },
+  "P83": {
+    "style": "bass bas gitara basowa funk",
+    "examples": "",
+    "reason": "Uniwersalne, zaokrąglone brzmienie basowe."
+  },
+  "P84": {
+    "style": "bass bas gitara basowa rock",
+    "examples": "",
+    "reason": "Gęsty, lampowy charakter z mocnym środkiem."
+  },
+  "P85": {
+    "style": "bass bas gitara basowa jazz",
+    "examples": "",
+    "reason": "Pełny dół i selektywny atak."
+  },
+  "P86": {
+    "style": "bass bas gitara basowa fuzz rock",
+    "examples": "",
+    "reason": "Ziarnisty, mocno skompresowany przester."
+  },
+  "P87": {
+    "style": "bass bas gitara basowa chorus new wave",
+    "examples": "",
+    "reason": "Falująca, poszerzona barwa do melodii i akordów."
+  },
+  "P88": {
+    "style": "bass bas gitara basowa rock",
+    "examples": "",
+    "reason": "Bas z przesterem i podkreślonym środkiem."
+  },
+  "P89": {
+    "style": "bass bas gitara basowa rock",
+    "examples": "",
+    "reason": "Możliwa aluzja do przetwornika P-90; charakter do sprawdzenia odsłuchem."
+  },
+  "P90": {
+    "style": "bass bas gitara basowa metal",
+    "examples": "",
+    "reason": "Ciężki, gęsty ton do rocka lub metalu."
+  },
+  "P91": {
+    "style": "bass bas gitara basowa modern funk",
+    "examples": "",
+    "reason": "Zwarty dół i wyraźny atak."
+  },
+  "P92": {
+    "style": "bass bas gitara basowa solo",
+    "examples": "",
+    "reason": "Czytelny środek do melodii i partii na wyższych progach."
+  },
+  "P93": {
+    "style": "bass bas gitara basowa octave funk",
+    "examples": "",
+    "reason": "Oktawowe pogrubienie; kierunek przesunięcia do sprawdzenia."
+  },
+  "P94": {
+    "style": "bass bas gitara basowa electronic",
+    "examples": "",
+    "reason": "Pulsujący charakter; mechanizm efektu do sprawdzenia."
+  },
+  "P95": {
+    "style": "bass bas gitara basowa rock",
+    "examples": "",
+    "reason": "Bezpośredni, chropowaty charakter."
+  },
+  "P96": {
+    "style": "bass bas gitara basowa rock",
+    "examples": "",
+    "reason": "Skupiony przester do wyraźnej linii basowej."
+  },
+  "P97": {
+    "style": "bass bas gitara basowa pop",
+    "examples": "",
+    "reason": "Równy, czytelny ton do krótkich linii i groove’u."
+  },
+  "P98": {
+    "style": "bass bas gitara basowa harmony",
+    "examples": "",
+    "reason": "Dodatkowy głos prawdopodobnie +7 półtonów."
+  },
+  "P99": {
+    "style": "bass bas gitara basowa jazz",
+    "examples": "",
+    "reason": "Prawdopodobnie pełny, dynamiczny ton do czystych partii."
+  }
+}

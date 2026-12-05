@@ -18,3 +18,9 @@ Eksport rozmów pomija wskazania części interaktywnych grafik. Do odzyskania z
 ## Format
 
 Każdy plik odpowiada schema.json. controls wylicza potencjometry, settings przechowuje wartości. null oznacza brak odczytu, brak klucza oznacza parametr nieopisany w wariancie. Type i Subdivision to selektory. Sufiksy Ms, Hz i Pct oznaczają ms, Hz i procenty. Repeats to liczba powtórzeń. Enabled=false oznacza bypass. Pola note zachowują przybliżenia i warianty, pokazuj je zawsze. Przy migracji do PL/EN dodaj słowniki treści według ID, zachowaj oryginał i sprawdzaj kompletność tłumaczeń.
+
+## Panele i dobór brzmień
+
+data/panels.json zawiera oddzielną warstwę propozycji. Wartości oznaczone gwiazdką nie pochodzą z pierwotnej tabeli. Źródła w tym pliku dokumentują układ elementów. Kolory odwzorowano na podstawie ilustracji producenta. Tryb OFF nie wymaga ustawienia gałek. Wartości zegarowe dla celów czasowych służą wyłącznie jako punkt startowy.
+
+data/matches.json łączy opisy z opracowania Soran Dual Stomp | Presety fabryczne z propozycjami do odsłuchu. Pole first wskazuje preferowany punkt startowy dla konkretnego zapytania. Wyszukiwarka korzysta z lokalnej listy przykładów. Nie analizuje nagrań ani sprzętu wykonawców.

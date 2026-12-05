@@ -9,3 +9,8 @@ article{min-width:0;overflow-wrap:anywhere}article:focus{outline:none}h1{font-si
 .panel div{text-align:center;font-weight:600}.panel svg{display:block;max-width:142px;margin:auto;width:100%}.panel b{display:block;font:600 16px monospace}
 dl{display:flex;flex-wrap:wrap;gap:14px 32px}dt{font-size:14px;color:#bbb}dd{margin:0;font-weight:600}hr{border:0;border-top:1px solid var(--line);margin:24px 0}textarea{display:block;min-height:100px;margin-top:8px}dialog{max-width:min(440px,94vw);padding:22px}dialog::backdrop{background:#000a}#back{display:none}
 @media(max-width:760px){main{display:block}header{gap:6px;padding:13px 0;margin-bottom:15px}strong{font-size:16px;line-height:1.1}header button{padding:7px}nav{max-height:none}body:not(.detail) article,.detail aside{display:none}#back{display:block;margin-bottom:18px}article section{gap:5px;flex-wrap:wrap}.panel{grid-template-columns:repeat(auto-fit,minmax(88px,1fr))}article section button{padding:5px 10px}}
+.pedal{display:grid;grid-template-columns:minmax(200px,340px) minmax(165px,1fr);align-items:center;gap:24px}
+.pedal svg{width:100%;max-width:340px;margin:auto;filter:drop-shadow(0 10px 9px #0005)}
+.setting{border-bottom:1px solid var(--line);padding:9px 0}.setting b,.pedal a{display:block}.pedal a{margin-top:12px;font-size:14px}
+@media(max-width:990px) and (min-width:761px),(max-width:535px){.pedal{grid-template-columns:1fr;gap:8px}.setting{display:flex;justify-content:space-between;gap:10px}.setting b{text-align:right}}
+nav>small{display:block;margin:6px 0 12px}nav>small button{margin:4px 4px 0 0;padding:6px 9px;color:var(--gold)}

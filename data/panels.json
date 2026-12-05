@@ -1,0 +1,20 @@
+{
+ "flashback2":{
+ "types":["2290","ANA","TAPE","DYN","MOD","CRYS","RVS","LOOP","TP1","TP2","TP3"],
+ "source":"https://s3.amazonaws.com/sonicc/uploads/FLASHBACK-2-DELAY-manual.pdf",
+ "proposals":{
+ "fb1":{"Subdivision":"quarter"},"fb2":{"Subdivision":"quarter"},"fb3":{"Subdivision":"quarter"},"fb4":{"Subdivision":"quarter"},"fb5":{"Subdivision":"both"},"fb6":{"Subdivision":"dotted"},"fb7":{"Subdivision":"quarter"},"fb8":{"Subdivision":"both"},"fb9":{"Subdivision":"both"},"fb10":{"Subdivision":"quarter"},"fb11":{"Subdivision":"quarter"},"lady":{"Subdivision":"quarter"},
+ "daily":{"Type":"2290","Delay":"10:00","Feedback":"9:00","Level":"9:30"},
+ "warm-ms":{"Type":"ANA","Delay":"10:30","Subdivision":"quarter"},
+ "ms0":{"Type":"TAPE","Delay":"9:00","Feedback":"8:30","Level":"8:00","Subdivision":"quarter"},
+ "ms1":{"Type":"ANA","Delay":"11:00","Feedback":"9:30","Level":"9:00","Subdivision":"quarter"},
+ "ms2":{"Type":"TAPE","Delay":"11:30","Feedback":"10:30","Level":"9:00","Subdivision":"quarter"},
+ "ms3":{"Delay":"10:30","Feedback":"9:30","Level":"8:30","Subdivision":"quarter"},
+ "lady-tp":{"Type":"TP1","Delay":"MIN","Feedback":"MIN","Level":"12:00","Subdivision":"quarter"}
+ }},
+ "halloffame2":{
+ "types":["ROOM","HALL","SPRING","PLATE","CHURCH","SHIM","MOD","LOFI","TP1","TP2","TP3"],
+ "source":"https://files.bbystatic.com/GP1EVF%2BBecUQXuTDd7csoQ%3D%3D/d5ae6214-1496-4122-8767-dc516966815a.pdf",
+ "proposals":{"lady-plate":{"PreDelay":"short"}}
+ }
+}

@@ -9,3 +9,7 @@
 ## Pierwsze wydanie
 
 Wdrożono funkcje z listy. Test lokalny Chrome w podkatalogu obejmował 130 rekordów, szerokości 320, 390, 768 i 1440 px, wybór karty, odczyt 2:45, wyszukiwanie bez znaków diakrytycznych, ocenę, serce, notatkę, język, eksport i ponowny import, odrzucenie błędnej struktury oraz przeładowanie offline. Do osobnego sprawdzenia pozostaje instalacja na fizycznym telefonie.
+
+## Aktualizacja paneli i wyszukiwarki
+
+Testy Chrome na 320, 390, 768 i 1440 px obejmują oba panele, wyszukiwanie Sorana po wykonawcy, tytule i gatunku oraz przeładowanie offline. validate.py sprawdza kompletność pięciu nastaw i powiązania wszystkich 99 programów.

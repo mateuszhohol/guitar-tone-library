@@ -15,3 +15,18 @@ for device in schema['properties']['device']['enum']:
             assert set(entry['settings']) == set(doc['controls'])
     print(device, len(doc['entries']))
 assert all(f'P{i:02}' in ids for i in range(1,100))
+
+panels = read('data/panels.json')
+for device, panel in panels.items():
+    doc = read('data/' + device + '.json')
+    active = {e['id']: e['settings'] for e in doc['entries'] if e['settings'].get('Enabled', True)}
+    assert active.keys() == panel['proposals'].keys()
+    switch, allowed = ('Subdivision', ['quarter','dotted','both']) if device == 'flashback2' else ('PreDelay', ['short','long'])
+    for ident, original in active.items():
+        values = {**original, **panel['proposals'][ident]}
+        assert values['Type'] in panel['types'] and values[switch] in allowed
+        assert all(values.get(k) for k in doc['controls'])
+        jsonschema.validate({**doc, 'entries':[{**next(e for e in doc['entries'] if e['id']==ident), 'settings':values}]}, schema)
+matches = read('data/matches.json')
+assert set(matches) == {e['id'] for e in read('data/soran.json')['entries']}
+assert all(m['style'] and m['reason'] for m in matches.values())
