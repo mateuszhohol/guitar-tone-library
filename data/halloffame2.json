@@ -1,0 +1,25 @@
+{
+  "version": 1,
+  "device": "halloffame2",
+  "controls": [
+    "Decay",
+    "Tone",
+    "Level"
+  ],
+  "entries": [
+    {
+      "id": "lady-plate",
+      "name": "Lady Pank · Plate",
+      "status": "proposal",
+      "source": "Ustawienia delaya Flashback 2 / Lady Pank",
+      "settings": {
+        "Type": "PLATE",
+        "Decay": "10:00",
+        "Tone": "12:00",
+        "Level": "9:00",
+        "PreDelay": null
+      },
+      "note": "Dołącz do lady."
+    }
+  ]
+}

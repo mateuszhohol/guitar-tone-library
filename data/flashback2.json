@@ -1,0 +1,283 @@
+{
+  "version": 1,
+  "device": "flashback2",
+  "controls": [
+    "Delay",
+    "Feedback",
+    "Level"
+  ],
+  "entries": [
+    {
+      "id": "fb1",
+      "name": "Uniwersalny rock",
+      "status": "proposal",
+      "source": "Ustawienia delaya Flashback 2 / ściągawka",
+      "settings": {
+        "Type": "ANA",
+        "Delay": "10:00",
+        "Feedback": "9:00",
+        "Level": "10:00",
+        "Subdivision": null
+      },
+      "note": ""
+    },
+    {
+      "id": "fb2",
+      "name": "Ciepły blues",
+      "status": "proposal",
+      "source": "Ustawienia delaya Flashback 2 / ściągawka",
+      "settings": {
+        "Type": "TAPE",
+        "Delay": "9:00",
+        "Feedback": "9:00",
+        "Level": "10:00",
+        "Subdivision": null
+      },
+      "note": ""
+    },
+    {
+      "id": "fb3",
+      "name": "Pink Floyd",
+      "status": "proposal",
+      "source": "Ustawienia delaya Flashback 2 / ściągawka",
+      "settings": {
+        "Type": "TAPE",
+        "Delay": "12:00",
+        "Feedback": "12:00",
+        "Level": "11:00",
+        "Subdivision": null
+      },
+      "note": ""
+    },
+    {
+      "id": "fb4",
+      "name": "Iron Maiden",
+      "status": "proposal",
+      "source": "Ustawienia delaya Flashback 2 / ściągawka",
+      "settings": {
+        "Type": "2290",
+        "Delay": "11:00",
+        "Feedback": "10:00",
+        "Level": "9:00",
+        "Subdivision": null
+      },
+      "note": ""
+    },
+    {
+      "id": "fb5",
+      "name": "Radiohead",
+      "status": "proposal",
+      "source": "Ustawienia delaya Flashback 2 / ściągawka",
+      "settings": {
+        "Type": "MOD",
+        "Delay": "12:00",
+        "Feedback": "11:00",
+        "Level": "11:00",
+        "Subdivision": null
+      },
+      "note": ""
+    },
+    {
+      "id": "fb6",
+      "name": "U2",
+      "status": "proposal",
+      "source": "Ustawienia delaya Flashback 2 / ściągawka",
+      "settings": {
+        "Type": "2290",
+        "Delay": "12:00",
+        "Feedback": "11:00",
+        "Level": "12:00",
+        "Subdivision": null
+      },
+      "note": ""
+    },
+    {
+      "id": "fb7",
+      "name": "Rockabilly",
+      "status": "proposal",
+      "source": "Ustawienia delaya Flashback 2 / ściągawka",
+      "settings": {
+        "Type": "ANA",
+        "Delay": "8:00",
+        "Feedback": "8:00",
+        "Level": "11:00",
+        "Subdivision": null
+      },
+      "note": ""
+    },
+    {
+      "id": "fb8",
+      "name": "Ambient",
+      "status": "proposal",
+      "source": "Ustawienia delaya Flashback 2 / ściągawka",
+      "settings": {
+        "Type": "MOD",
+        "Delay": "14:00",
+        "Feedback": "14:00",
+        "Level": "13:00",
+        "Subdivision": null
+      },
+      "note": ""
+    },
+    {
+      "id": "fb9",
+      "name": "Shimmer",
+      "status": "proposal",
+      "source": "Ustawienia delaya Flashback 2 / ściągawka",
+      "settings": {
+        "Type": "CRYS",
+        "Delay": "13:00",
+        "Feedback": "12:00",
+        "Level": "12:00",
+        "Subdivision": null
+      },
+      "note": ""
+    },
+    {
+      "id": "fb10",
+      "name": "Psychodeliczny rock",
+      "status": "proposal",
+      "source": "Ustawienia delaya Flashback 2 / ściągawka",
+      "settings": {
+        "Type": "RVS",
+        "Delay": "13:00",
+        "Feedback": "11:00",
+        "Level": "14:00",
+        "Subdivision": null
+      },
+      "note": ""
+    },
+    {
+      "id": "fb11",
+      "name": "Metalowe solo",
+      "status": "proposal",
+      "source": "Ustawienia delaya Flashback 2 / ściągawka",
+      "settings": {
+        "Type": "DYN",
+        "Delay": "12:00",
+        "Feedback": "11:00",
+        "Level": "11:00",
+        "Subdivision": null
+      },
+      "note": ""
+    },
+    {
+      "id": "lady",
+      "name": "Lady Pank · 80s Clean Chorus",
+      "status": "proposal",
+      "source": "Ustawienia delaya Flashback 2 / Lady Pank",
+      "settings": {
+        "Type": "MOD",
+        "Delay": "MIN",
+        "Feedback": "MIN",
+        "Level": "13:00",
+        "Subdivision": null
+      },
+      "note": "Level około 13:00. Split, gryf lub oba, ShredMaster off, Tube5 clean. Dodaj lady-plate."
+    },
+    {
+      "id": "lady-tp",
+      "name": "Lady Pank · TonePrint",
+      "status": "proposal",
+      "source": "Ustawienia delaya Flashback 2 / Lady Pank",
+      "settings": {
+        "Type": "Chorus",
+        "TimeMs": 20,
+        "FeedbackPct": 0,
+        "RateHz": 0.8,
+        "DepthPct": 35,
+        "MixPct": 40
+      },
+      "note": "Opcjonalnie TP1. Sprawdź dostępność parametrów w edytorze."
+    },
+    {
+      "id": "daily",
+      "name": "Pedalboard",
+      "status": "proposal",
+      "source": "Ustawienia delaya Flashback 2 / §4",
+      "settings": {
+        "Type": null,
+        "Delay": null,
+        "Feedback": null,
+        "Level": null,
+        "Subdivision": "quarter"
+      },
+      "note": "Górna pozycja. Brak odczytu grafiki."
+    },
+    {
+      "id": "warm-ms",
+      "name": "Ciepły blues · 300 ms",
+      "status": "proposal",
+      "source": "Ustawienia ShredMastera / A ciepły blues",
+      "settings": {
+        "Type": "Analog / Tape",
+        "TimeMs": 300,
+        "Feedback": "9:00",
+        "Level": "9:00"
+      },
+      "note": "Czas przybliżony. Osobny wariant względem fb2."
+    },
+    {
+      "id": "ms0",
+      "name": "Klasyczny hard rock",
+      "status": "proposal",
+      "source": "Ustawienia ShredMastera / §5",
+      "settings": {
+        "Type": "Tape",
+        "TimeMs": 120,
+        "Repeats": "1–2",
+        "LevelPct": 10
+      },
+      "note": ""
+    },
+    {
+      "id": "ms1",
+      "name": "Solówki heavy metalowe",
+      "status": "proposal",
+      "source": "Ustawienia ShredMastera / §5",
+      "settings": {
+        "Type": "Analog",
+        "TimeMs": 350,
+        "Repeats": "2–3",
+        "LevelPct": 20
+      },
+      "note": ""
+    },
+    {
+      "id": "ms2",
+      "name": "Solówki bluesrockowe",
+      "status": "proposal",
+      "source": "Ustawienia ShredMastera / §5",
+      "settings": {
+        "Type": "Tape",
+        "TimeMs": 400,
+        "Repeats": "3–4",
+        "LevelPct": 20
+      },
+      "note": ""
+    },
+    {
+      "id": "ms3",
+      "name": "Solówki alternatywne",
+      "status": "proposal",
+      "source": "Ustawienia ShredMastera / §5",
+      "settings": {
+        "Type": "2290",
+        "TimeMs": 300,
+        "Repeats": "2–3",
+        "LevelPct": 15
+      },
+      "note": ""
+    },
+    {
+      "id": "riff",
+      "name": "Riffy metalowe",
+      "status": "proposal",
+      "source": "Ustawienia ShredMastera / §5",
+      "settings": {
+        "Enabled": false
+      },
+      "note": ""
+    }
+  ]
+}

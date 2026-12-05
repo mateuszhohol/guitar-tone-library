@@ -1,0 +1,20 @@
+# Biblioteka podczas gry
+
+Muzyk ma znaleźć brzmienie jedną ręką, ustawić sprzęt i zapisać własną korektę. Biblioteka publiczna pozostaje wspólna, preferencje są prywatne na danym urządzeniu.
+
+## Pochodzenie
+
+Pole source wskazuje publikację lub tytuł rozmowy i fragment. Prywatne rozmowy projektu Guitar odczytano 5 grudnia 2026. Ich tytuły służą do odszukania materiału przez właściciela. Nie publikuj identyfikatorów rozmów.
+
+* documented oznacza zapis ze źródła w opisanym zakresie. [The King of Gear](https://thekingofgear.com/jonny/effects), dział Shredmaster, podaje ustawienie standardowe 2006 i koncertowe AC30 2010. Nie przypisuj ich sesji Creep.
+* reconstruction oznacza odtworzenie brzmienia. [Guitar World](https://www.guitarworld.com/gear/the-secrets-behind-jonny-greenwoods-guitar-tone-on-radioheads-my-iron-lung) podaje nastawy My Iron Lung w skali liczbowej.
+* proposal oznacza pomysł do wypróbowania. Rozmowy „Ustawienia ShredMastera” i „Ustawienia delaya Flashback 2” dokumentują treść propozycji. Brak potwierdzenia testu na sprzęcie. Nie łącz dwóch wersji ciepłego bluesa. Lady Pank łączy lady i lady-plate, lady-tp jest alternatywą.
+* Soran P01–P99 pochodzi z lokalnej transkrypcji resources/soran/Soran_Dual_Stomp_presety.md w projekcie Guitar, według JME Series MIDI List (PC), s. 1. Tylko numery i nazwy. Pominięto prywatne oceny i hipotezy o inspiracjach. rig rozróżnia wyposażenie i proponowane połączenia.
+
+## Luki
+
+Eksport rozmów pomija wskazania części interaktywnych grafik. Do odzyskania ze zrzutów pozostają zestawy stylów ShredMastera, High Gain Metal, wariant Radiohead dla Tube5, blues, The Passenger, Universal Rock & Metal i domyślny delay. Nie przenoś parametrów z podobnej karty. Brak podziałów rytmicznych tabeli Flashbacka i pozycji PreDelay dla Plate. Nie zakładaj obecności Hall of Fame 2 na pedalboardzie.
+
+## Format
+
+Każdy plik odpowiada schema.json. controls wylicza potencjometry, settings przechowuje wartości. null oznacza brak odczytu, brak klucza oznacza parametr nieopisany w wariancie. Type i Subdivision to selektory. Sufiksy Ms, Hz i Pct oznaczają ms, Hz i procenty. Repeats to liczba powtórzeń. Enabled=false oznacza bypass. Pola note zachowują przybliżenia i warianty, pokazuj je zawsze. Przy migracji do PL/EN dodaj słowniki treści według ID, zachowaj oryginał i sprawdzaj kompletność tłumaczeń.

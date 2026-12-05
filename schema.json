@@ -1,0 +1,526 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "properties": {
+    "version": {
+      "const": 1
+    },
+    "device": {
+      "enum": [
+        "shredmaster",
+        "flashback2",
+        "halloffame2",
+        "soran",
+        "rig"
+      ]
+    },
+    "controls": {
+      "type": "array",
+      "uniqueItems": true,
+      "items": {
+        "type": "string",
+        "minLength": 1
+      }
+    },
+    "entries": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "string",
+            "pattern": "^[a-zA-Z0-9-]+$"
+          },
+          "name": {
+            "type": "string",
+            "minLength": 1
+          },
+          "status": {
+            "enum": [
+              "documented",
+              "reconstruction",
+              "proposal"
+            ]
+          },
+          "source": {
+            "type": "string",
+            "minLength": 1
+          },
+          "settings": {
+            "type": "object",
+            "minProperties": 1,
+            "properties": {
+              "Gain": {
+                "anyOf": [
+                  {
+                    "type": "null"
+                  },
+                  {
+                    "type": "number",
+                    "minimum": 0,
+                    "maximum": 10
+                  },
+                  {
+                    "pattern": "^(MIN|MAX|(?:[1-4]|0?[7-9]|1[0-6]):[0-5][0-9]|(?:5|17):00)$",
+                    "type": "string"
+                  }
+                ]
+              },
+              "Bass": {
+                "anyOf": [
+                  {
+                    "type": "null"
+                  },
+                  {
+                    "type": "number",
+                    "minimum": 0,
+                    "maximum": 10
+                  },
+                  {
+                    "pattern": "^(MIN|MAX|(?:[1-4]|0?[7-9]|1[0-6]):[0-5][0-9]|(?:5|17):00)$",
+                    "type": "string"
+                  }
+                ]
+              },
+              "Contour": {
+                "anyOf": [
+                  {
+                    "type": "null"
+                  },
+                  {
+                    "type": "number",
+                    "minimum": 0,
+                    "maximum": 10
+                  },
+                  {
+                    "pattern": "^(MIN|MAX|(?:[1-4]|0?[7-9]|1[0-6]):[0-5][0-9]|(?:5|17):00)$",
+                    "type": "string"
+                  }
+                ]
+              },
+              "Treble": {
+                "anyOf": [
+                  {
+                    "type": "null"
+                  },
+                  {
+                    "type": "number",
+                    "minimum": 0,
+                    "maximum": 10
+                  },
+                  {
+                    "pattern": "^(MIN|MAX|(?:[1-4]|0?[7-9]|1[0-6]):[0-5][0-9]|(?:5|17):00)$",
+                    "type": "string"
+                  }
+                ]
+              },
+              "Volume": {
+                "anyOf": [
+                  {
+                    "type": "null"
+                  },
+                  {
+                    "type": "number",
+                    "minimum": 0,
+                    "maximum": 10
+                  },
+                  {
+                    "pattern": "^(MIN|MAX|(?:[1-4]|0?[7-9]|1[0-6]):[0-5][0-9]|(?:5|17):00)$",
+                    "type": "string"
+                  }
+                ]
+              },
+              "Type": {
+                "type": [
+                  "string",
+                  "null"
+                ],
+                "minLength": 1
+              },
+              "Delay": {
+                "anyOf": [
+                  {
+                    "type": "null"
+                  },
+                  {
+                    "type": "number",
+                    "minimum": 0,
+                    "maximum": 10
+                  },
+                  {
+                    "pattern": "^(MIN|MAX|(?:[1-4]|0?[7-9]|1[0-6]):[0-5][0-9]|(?:5|17):00)$",
+                    "type": "string"
+                  }
+                ]
+              },
+              "Feedback": {
+                "anyOf": [
+                  {
+                    "type": "null"
+                  },
+                  {
+                    "type": "number",
+                    "minimum": 0,
+                    "maximum": 10
+                  },
+                  {
+                    "pattern": "^(MIN|MAX|(?:[1-4]|0?[7-9]|1[0-6]):[0-5][0-9]|(?:5|17):00)$",
+                    "type": "string"
+                  }
+                ]
+              },
+              "Level": {
+                "anyOf": [
+                  {
+                    "type": "null"
+                  },
+                  {
+                    "type": "number",
+                    "minimum": 0,
+                    "maximum": 10
+                  },
+                  {
+                    "pattern": "^(MIN|MAX|(?:[1-4]|0?[7-9]|1[0-6]):[0-5][0-9]|(?:5|17):00)$",
+                    "type": "string"
+                  }
+                ]
+              },
+              "Subdivision": {
+                "type": [
+                  "string",
+                  "null"
+                ],
+                "minLength": 1
+              },
+              "TimeMs": {
+                "type": "number",
+                "minimum": 0
+              },
+              "FeedbackPct": {
+                "type": "number",
+                "minimum": 0,
+                "maximum": 100
+              },
+              "RateHz": {
+                "type": "number",
+                "minimum": 0
+              },
+              "DepthPct": {
+                "type": "number",
+                "minimum": 0,
+                "maximum": 100
+              },
+              "MixPct": {
+                "type": "number",
+                "minimum": 0,
+                "maximum": 100
+              },
+              "Repeats": {
+                "type": [
+                  "string",
+                  "null"
+                ],
+                "minLength": 1
+              },
+              "LevelPct": {
+                "type": "number",
+                "minimum": 0,
+                "maximum": 100
+              },
+              "Enabled": {
+                "type": "boolean"
+              },
+              "Decay": {
+                "anyOf": [
+                  {
+                    "type": "null"
+                  },
+                  {
+                    "type": "number",
+                    "minimum": 0,
+                    "maximum": 10
+                  },
+                  {
+                    "pattern": "^(MIN|MAX|(?:[1-4]|0?[7-9]|1[0-6]):[0-5][0-9]|(?:5|17):00)$",
+                    "type": "string"
+                  }
+                ]
+              },
+              "Tone": {
+                "anyOf": [
+                  {
+                    "type": "null"
+                  },
+                  {
+                    "type": "number",
+                    "minimum": 0,
+                    "maximum": 10
+                  },
+                  {
+                    "pattern": "^(MIN|MAX|(?:[1-4]|0?[7-9]|1[0-6]):[0-5][0-9]|(?:5|17):00)$",
+                    "type": "string"
+                  }
+                ]
+              },
+              "PreDelay": {
+                "type": [
+                  "string",
+                  "null"
+                ],
+                "minLength": 1
+              },
+              "Program": {
+                "type": [
+                  "string",
+                  "null"
+                ],
+                "minLength": 1
+              },
+              "Guitar": {
+                "type": [
+                  "string",
+                  "null"
+                ],
+                "minLength": 1
+              },
+              "Amp": {
+                "type": [
+                  "string",
+                  "null"
+                ],
+                "minLength": 1
+              },
+              "Multi": {
+                "type": [
+                  "string",
+                  "null"
+                ],
+                "minLength": 1
+              },
+              "Wah": {
+                "type": [
+                  "string",
+                  "null"
+                ],
+                "minLength": 1
+              },
+              "Chain": {
+                "type": [
+                  "string",
+                  "null"
+                ],
+                "minLength": 1
+              }
+            },
+            "additionalProperties": false
+          },
+          "note": {
+            "type": "string"
+          }
+        },
+        "required": [
+          "id",
+          "name",
+          "status",
+          "source",
+          "settings",
+          "note"
+        ],
+        "additionalProperties": false
+      }
+    }
+  },
+  "required": [
+    "version",
+    "device",
+    "controls",
+    "entries"
+  ],
+  "additionalProperties": false,
+  "allOf": [
+    {
+      "if": {
+        "properties": {
+          "device": {
+            "const": "shredmaster"
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "controls": {
+            "const": [
+              "Gain",
+              "Bass",
+              "Contour",
+              "Treble",
+              "Volume"
+            ]
+          },
+          "entries": {
+            "items": {
+              "properties": {
+                "settings": {
+                  "propertyNames": {
+                    "enum": [
+                      "Gain",
+                      "Bass",
+                      "Contour",
+                      "Treble",
+                      "Volume"
+                    ]
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "device": {
+            "const": "flashback2"
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "controls": {
+            "const": [
+              "Delay",
+              "Feedback",
+              "Level"
+            ]
+          },
+          "entries": {
+            "items": {
+              "properties": {
+                "settings": {
+                  "propertyNames": {
+                    "enum": [
+                      "Type",
+                      "Delay",
+                      "Feedback",
+                      "Level",
+                      "Subdivision",
+                      "TimeMs",
+                      "FeedbackPct",
+                      "RateHz",
+                      "DepthPct",
+                      "MixPct",
+                      "Repeats",
+                      "LevelPct",
+                      "Enabled"
+                    ]
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "device": {
+            "const": "halloffame2"
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "controls": {
+            "const": [
+              "Decay",
+              "Tone",
+              "Level"
+            ]
+          },
+          "entries": {
+            "items": {
+              "properties": {
+                "settings": {
+                  "propertyNames": {
+                    "enum": [
+                      "Type",
+                      "Decay",
+                      "Tone",
+                      "Level",
+                      "PreDelay"
+                    ]
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "device": {
+            "const": "soran"
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "controls": {
+            "const": []
+          },
+          "entries": {
+            "items": {
+              "properties": {
+                "settings": {
+                  "propertyNames": {
+                    "enum": [
+                      "Program"
+                    ]
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "device": {
+            "const": "rig"
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "controls": {
+            "const": []
+          },
+          "entries": {
+            "items": {
+              "properties": {
+                "settings": {
+                  "propertyNames": {
+                    "enum": [
+                      "Guitar",
+                      "Amp",
+                      "Multi",
+                      "Wah",
+                      "Chain"
+                    ]
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  ]
+}

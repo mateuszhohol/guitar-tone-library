@@ -1,0 +1,111 @@
+{
+  "version": 1,
+  "device": "shredmaster",
+  "controls": [
+    "Gain",
+    "Bass",
+    "Contour",
+    "Treble",
+    "Volume"
+  ],
+  "entries": [
+    {
+      "id": "jg06",
+      "name": "Jonny Greenwood 2006",
+      "status": "documented",
+      "source": "https://thekingofgear.com/jonny/effects",
+      "settings": {
+        "Gain": "3:00",
+        "Bass": "2:00",
+        "Contour": "7:00",
+        "Treble": "2:00",
+        "Volume": "5:00"
+      },
+      "note": "Volume bywał niższy. Przed włączeniem ścisz zestaw."
+    },
+    {
+      "id": "jg10",
+      "name": "Jonny Greenwood AC30 2010",
+      "status": "documented",
+      "source": "https://thekingofgear.com/jonny/effects",
+      "settings": {
+        "Gain": "3:00",
+        "Bass": "2:45",
+        "Contour": "7:00",
+        "Treble": "2:45",
+        "Volume": "1:30"
+      },
+      "note": "Koncert, Vox AC30."
+    },
+    {
+      "id": "iron",
+      "name": "Radiohead · My Iron Lung",
+      "status": "reconstruction",
+      "source": "https://www.guitarworld.com/gear/the-secrets-behind-jonny-greenwoods-guitar-tone-on-radioheads-my-iron-lung",
+      "settings": {
+        "Gain": 9,
+        "Bass": 8,
+        "Contour": 0,
+        "Treble": 8,
+        "Volume": 6
+      },
+      "note": "Skala 0–10. Guitar World, rekonstrukcja."
+    },
+    {
+      "id": "creep",
+      "name": "Radiohead · Creep",
+      "status": "proposal",
+      "source": "Ustawienia ShredMastera / A w creep?",
+      "settings": {
+        "Gain": "4:00",
+        "Bass": "2:00",
+        "Contour": "MIN",
+        "Treble": "3:00",
+        "Volume": "12:00"
+      },
+      "note": "Alternatywnie Gain MAX. Wyrównaj Volume. Mostek HB, Tone i Volume 10/10, Tube5 clean Tone 12:00, delay off, pogłos off lub subtelny. Brak danych z sesji."
+    },
+    {
+      "id": "passenger",
+      "name": "Iggy Pop · The Passenger",
+      "status": "proposal",
+      "source": "Ustawienia ShredMastera / The Passenger",
+      "settings": {
+        "Gain": null,
+        "Bass": null,
+        "Contour": null,
+        "Treble": null,
+        "Volume": null
+      },
+      "note": "Tylko jeśli za mocno przesterowane, zmniejsz Gain do 8:30. Mostek, opcjonalny split, clean, wah i delay off, opcjonalny lekki Room."
+    },
+    {
+      "id": "warm",
+      "name": "Ciepły blues",
+      "status": "proposal",
+      "source": "Ustawienia ShredMastera / A ciepły blues",
+      "settings": {
+        "Gain": null,
+        "Bass": null,
+        "Contour": null,
+        "Treble": null,
+        "Volume": null
+      },
+      "note": "Niski Contour, umiarkowany Gain, ograniczony Treble. Gryf HB, Tone 7–8, Volume 8–10. Zobacz warm-ms."
+    },
+    {
+      "id": "universal",
+      "name": "Universal Rock & Metal",
+      "status": "proposal",
+      "source": "Ustawienia ShredMastera / różne style",
+      "settings": {
+        "Gain": null,
+        "Bass": null,
+        "Contour": null,
+        "Treble": null,
+        "Volume": "12:00"
+      },
+      "note": "Mostek HB. Volume według ogólnej uwagi do serii. Pozostałe wartości w niedostępnej grafice."
+    }
+  ]
+}

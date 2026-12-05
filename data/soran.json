@@ -1,0 +1,997 @@
+{
+  "version": 1,
+  "device": "soran",
+  "controls": [],
+  "entries": [
+    {
+      "id": "P01",
+      "name": "Blackface CL",
+      "status": "documented",
+      "source": "Soran Dual Stomp | Presety fabryczne / soran_presets.pdf s. 1",
+      "settings": {
+        "Program": "P01"
+      },
+      "note": ""
+    },
+    {
+      "id": "P02",
+      "name": "Studio35 Drive",
+      "status": "documented",
+      "source": "Soran Dual Stomp | Presety fabryczne / soran_presets.pdf s. 1",
+      "settings": {
+        "Program": "P02"
+      },
+      "note": ""
+    },
+    {
+      "id": "P03",
+      "name": "Plexi Lead",
+      "status": "documented",
+      "source": "Soran Dual Stomp | Presety fabryczne / soran_presets.pdf s. 1",
+      "settings": {
+        "Program": "P03"
+      },
+      "note": ""
+    },
+    {
+      "id": "P04",
+      "name": "5150 Riff",
+      "status": "documented",
+      "source": "Soran Dual Stomp | Presety fabryczne / soran_presets.pdf s. 1",
+      "settings": {
+        "Program": "P04"
+      },
+      "note": ""
+    },
+    {
+      "id": "P05",
+      "name": "90 Redfire",
+      "status": "documented",
+      "source": "Soran Dual Stomp | Presety fabryczne / soran_presets.pdf s. 1",
+      "settings": {
+        "Program": "P05"
+      },
+      "note": ""
+    },
+    {
+      "id": "P06",
+      "name": "AC30 Stereo",
+      "status": "documented",
+      "source": "Soran Dual Stomp | Presety fabryczne / soran_presets.pdf s. 1",
+      "settings": {
+        "Program": "P06"
+      },
+      "note": ""
+    },
+    {
+      "id": "P07",
+      "name": "J800 Rock",
+      "status": "documented",
+      "source": "Soran Dual Stomp | Presety fabryczne / soran_presets.pdf s. 1",
+      "settings": {
+        "Program": "P07"
+      },
+      "note": ""
+    },
+    {
+      "id": "P08",
+      "name": "Funky DLX",
+      "status": "documented",
+      "source": "Soran Dual Stomp | Presety fabryczne / soran_presets.pdf s. 1",
+      "settings": {
+        "Program": "P08"
+      },
+      "note": ""
+    },
+    {
+      "id": "P09",
+      "name": "Blues Tone 45",
+      "status": "documented",
+      "source": "Soran Dual Stomp | Presety fabryczne / soran_presets.pdf s. 1",
+      "settings": {
+        "Program": "P09"
+      },
+      "note": ""
+    },
+    {
+      "id": "P10",
+      "name": "Dreamy Guitar",
+      "status": "documented",
+      "source": "Soran Dual Stomp | Presety fabryczne / soran_presets.pdf s. 1",
+      "settings": {
+        "Program": "P10"
+      },
+      "note": ""
+    },
+    {
+      "id": "P11",
+      "name": "JP Lead",
+      "status": "documented",
+      "source": "Soran Dual Stomp | Presety fabryczne / soran_presets.pdf s. 1",
+      "settings": {
+        "Program": "P11"
+      },
+      "note": ""
+    },
+    {
+      "id": "P12",
+      "name": "ODS-100",
+      "status": "documented",
+      "source": "Soran Dual Stomp | Presety fabryczne / soran_presets.pdf s. 1",
+      "settings": {
+        "Program": "P12"
+      },
+      "note": ""
+    },
+    {
+      "id": "P13",
+      "name": "Djent 61",
+      "status": "documented",
+      "source": "Soran Dual Stomp | Presety fabryczne / soran_presets.pdf s. 1",
+      "settings": {
+        "Program": "P13"
+      },
+      "note": ""
+    },
+    {
+      "id": "P14",
+      "name": "Pop Clean",
+      "status": "documented",
+      "source": "Soran Dual Stomp | Presety fabryczne / soran_presets.pdf s. 1",
+      "settings": {
+        "Program": "P14"
+      },
+      "note": ""
+    },
+    {
+      "id": "P15",
+      "name": "10 Tube Amp",
+      "status": "documented",
+      "source": "Soran Dual Stomp | Presety fabryczne / soran_presets.pdf s. 1",
+      "settings": {
+        "Program": "P15"
+      },
+      "note": ""
+    },
+    {
+      "id": "P16",
+      "name": "Slapback Drive",
+      "status": "documented",
+      "source": "Soran Dual Stomp | Presety fabryczne / soran_presets.pdf s. 1",
+      "settings": {
+        "Program": "P16"
+      },
+      "note": ""
+    },
+    {
+      "id": "P17",
+      "name": "EJ Lead",
+      "status": "documented",
+      "source": "Soran Dual Stomp | Presety fabryczne / soran_presets.pdf s. 1",
+      "settings": {
+        "Program": "P17"
+      },
+      "note": ""
+    },
+    {
+      "id": "P18",
+      "name": "Thrashmetal",
+      "status": "documented",
+      "source": "Soran Dual Stomp | Presety fabryczne / soran_presets.pdf s. 1",
+      "settings": {
+        "Program": "P18"
+      },
+      "note": ""
+    },
+    {
+      "id": "P19",
+      "name": "Post Ambience",
+      "status": "documented",
+      "source": "Soran Dual Stomp | Presety fabryczne / soran_presets.pdf s. 1",
+      "settings": {
+        "Program": "P19"
+      },
+      "note": ""
+    },
+    {
+      "id": "P20",
+      "name": "Neo Soul",
+      "status": "documented",
+      "source": "Soran Dual Stomp | Presety fabryczne / soran_presets.pdf s. 1",
+      "settings": {
+        "Program": "P20"
+      },
+      "note": ""
+    },
+    {
+      "id": "P21",
+      "name": "Jazz Tone",
+      "status": "documented",
+      "source": "Soran Dual Stomp | Presety fabryczne / soran_presets.pdf s. 1",
+      "settings": {
+        "Program": "P21"
+      },
+      "note": ""
+    },
+    {
+      "id": "P22",
+      "name": "Govan Lead",
+      "status": "documented",
+      "source": "Soran Dual Stomp | Presety fabryczne / soran_presets.pdf s. 1",
+      "settings": {
+        "Program": "P22"
+      },
+      "note": ""
+    },
+    {
+      "id": "P23",
+      "name": "Hard Rock",
+      "status": "documented",
+      "source": "Soran Dual Stomp | Presety fabryczne / soran_presets.pdf s. 1",
+      "settings": {
+        "Program": "P23"
+      },
+      "note": ""
+    },
+    {
+      "id": "P24",
+      "name": "Van Halen",
+      "status": "documented",
+      "source": "Soran Dual Stomp | Presety fabryczne / soran_presets.pdf s. 1",
+      "settings": {
+        "Program": "P24"
+      },
+      "note": ""
+    },
+    {
+      "id": "P25",
+      "name": "Dirty Drive",
+      "status": "documented",
+      "source": "Soran Dual Stomp | Presety fabryczne / soran_presets.pdf s. 1",
+      "settings": {
+        "Program": "P25"
+      },
+      "note": ""
+    },
+    {
+      "id": "P26",
+      "name": "AT Gypsy",
+      "status": "documented",
+      "source": "Soran Dual Stomp | Presety fabryczne / soran_presets.pdf s. 1",
+      "settings": {
+        "Program": "P26"
+      },
+      "note": ""
+    },
+    {
+      "id": "P27",
+      "name": "Reverse Clean",
+      "status": "documented",
+      "source": "Soran Dual Stomp | Presety fabryczne / soran_presets.pdf s. 1",
+      "settings": {
+        "Program": "P27"
+      },
+      "note": ""
+    },
+    {
+      "id": "P28",
+      "name": "British Class",
+      "status": "documented",
+      "source": "Soran Dual Stomp | Presety fabryczne / soran_presets.pdf s. 1",
+      "settings": {
+        "Program": "P28"
+      },
+      "note": ""
+    },
+    {
+      "id": "P29",
+      "name": "Metalcore",
+      "status": "documented",
+      "source": "Soran Dual Stomp | Presety fabryczne / soran_presets.pdf s. 1",
+      "settings": {
+        "Program": "P29"
+      },
+      "note": ""
+    },
+    {
+      "id": "P30",
+      "name": "Pop Solo",
+      "status": "documented",
+      "source": "Soran Dual Stomp | Presety fabryczne / soran_presets.pdf s. 1",
+      "settings": {
+        "Program": "P30"
+      },
+      "note": ""
+    },
+    {
+      "id": "P31",
+      "name": "King of Tone",
+      "status": "documented",
+      "source": "Soran Dual Stomp | Presety fabryczne / soran_presets.pdf s. 1",
+      "settings": {
+        "Program": "P31"
+      },
+      "note": ""
+    },
+    {
+      "id": "P32",
+      "name": "Octave Guitar",
+      "status": "documented",
+      "source": "Soran Dual Stomp | Presety fabryczne / soran_presets.pdf s. 1",
+      "settings": {
+        "Program": "P32"
+      },
+      "note": ""
+    },
+    {
+      "id": "P33",
+      "name": "+12 Lead Guitar",
+      "status": "documented",
+      "source": "Soran Dual Stomp | Presety fabryczne / soran_presets.pdf s. 1",
+      "settings": {
+        "Program": "P33"
+      },
+      "note": ""
+    },
+    {
+      "id": "P34",
+      "name": "Octave Fuzz",
+      "status": "documented",
+      "source": "Soran Dual Stomp | Presety fabryczne / soran_presets.pdf s. 1",
+      "settings": {
+        "Program": "P34"
+      },
+      "note": ""
+    },
+    {
+      "id": "P35",
+      "name": "Mayer Tone",
+      "status": "documented",
+      "source": "Soran Dual Stomp | Presety fabryczne / soran_presets.pdf s. 1",
+      "settings": {
+        "Program": "P35"
+      },
+      "note": ""
+    },
+    {
+      "id": "P36",
+      "name": "Cory Funk",
+      "status": "documented",
+      "source": "Soran Dual Stomp | Presety fabryczne / soran_presets.pdf s. 1",
+      "settings": {
+        "Program": "P36"
+      },
+      "note": ""
+    },
+    {
+      "id": "P37",
+      "name": "Asato Clean",
+      "status": "documented",
+      "source": "Soran Dual Stomp | Presety fabryczne / soran_presets.pdf s. 1",
+      "settings": {
+        "Program": "P37"
+      },
+      "note": ""
+    },
+    {
+      "id": "P38",
+      "name": "Asato Drive",
+      "status": "documented",
+      "source": "Soran Dual Stomp | Presety fabryczne / soran_presets.pdf s. 1",
+      "settings": {
+        "Program": "P38"
+      },
+      "note": ""
+    },
+    {
+      "id": "P39",
+      "name": "Nu Heavy",
+      "status": "documented",
+      "source": "Soran Dual Stomp | Presety fabryczne / soran_presets.pdf s. 1",
+      "settings": {
+        "Program": "P39"
+      },
+      "note": ""
+    },
+    {
+      "id": "P40",
+      "name": "Double Sole",
+      "status": "documented",
+      "source": "Soran Dual Stomp | Presety fabryczne / soran_presets.pdf s. 1",
+      "settings": {
+        "Program": "P40"
+      },
+      "note": ""
+    },
+    {
+      "id": "P41",
+      "name": "Sweet Tone",
+      "status": "documented",
+      "source": "Soran Dual Stomp | Presety fabryczne / soran_presets.pdf s. 1",
+      "settings": {
+        "Program": "P41"
+      },
+      "note": ""
+    },
+    {
+      "id": "P42",
+      "name": "Vibe Session",
+      "status": "documented",
+      "source": "Soran Dual Stomp | Presety fabryczne / soran_presets.pdf s. 1",
+      "settings": {
+        "Program": "P42"
+      },
+      "note": ""
+    },
+    {
+      "id": "P43",
+      "name": "-5th Drop",
+      "status": "documented",
+      "source": "Soran Dual Stomp | Presety fabryczne / soran_presets.pdf s. 1",
+      "settings": {
+        "Program": "P43"
+      },
+      "note": ""
+    },
+    {
+      "id": "P44",
+      "name": "Shoegaze Ambi",
+      "status": "documented",
+      "source": "Soran Dual Stomp | Presety fabryczne / soran_presets.pdf s. 1",
+      "settings": {
+        "Program": "P44"
+      },
+      "note": ""
+    },
+    {
+      "id": "P45",
+      "name": "Star System",
+      "status": "documented",
+      "source": "Soran Dual Stomp | Presety fabryczne / soran_presets.pdf s. 1",
+      "settings": {
+        "Program": "P45"
+      },
+      "note": ""
+    },
+    {
+      "id": "P46",
+      "name": "Distverb Guitar",
+      "status": "documented",
+      "source": "Soran Dual Stomp | Presety fabryczne / soran_presets.pdf s. 1",
+      "settings": {
+        "Program": "P46"
+      },
+      "note": ""
+    },
+    {
+      "id": "P47",
+      "name": "Purple Rain",
+      "status": "documented",
+      "source": "Soran Dual Stomp | Presety fabryczne / soran_presets.pdf s. 1",
+      "settings": {
+        "Program": "P47"
+      },
+      "note": ""
+    },
+    {
+      "id": "P48",
+      "name": "Trumping Guitar",
+      "status": "documented",
+      "source": "Soran Dual Stomp | Presety fabryczne / soran_presets.pdf s. 1",
+      "settings": {
+        "Program": "P48"
+      },
+      "note": ""
+    },
+    {
+      "id": "P49",
+      "name": "Archi Heavey",
+      "status": "documented",
+      "source": "Soran Dual Stomp | Presety fabryczne / soran_presets.pdf s. 1",
+      "settings": {
+        "Program": "P49"
+      },
+      "note": ""
+    },
+    {
+      "id": "P50",
+      "name": "Smooth Jazz",
+      "status": "documented",
+      "source": "Soran Dual Stomp | Presety fabryczne / soran_presets.pdf s. 1",
+      "settings": {
+        "Program": "P50"
+      },
+      "note": ""
+    },
+    {
+      "id": "P51",
+      "name": "Modern Aggro",
+      "status": "documented",
+      "source": "Soran Dual Stomp | Presety fabryczne / soran_presets.pdf s. 1",
+      "settings": {
+        "Program": "P51"
+      },
+      "note": ""
+    },
+    {
+      "id": "P52",
+      "name": "Country Rock",
+      "status": "documented",
+      "source": "Soran Dual Stomp | Presety fabryczne / soran_presets.pdf s. 1",
+      "settings": {
+        "Program": "P52"
+      },
+      "note": ""
+    },
+    {
+      "id": "P53",
+      "name": "TG Hard Rock",
+      "status": "documented",
+      "source": "Soran Dual Stomp | Presety fabryczne / soran_presets.pdf s. 1",
+      "settings": {
+        "Program": "P53"
+      },
+      "note": ""
+    },
+    {
+      "id": "P54",
+      "name": "Wet Drive",
+      "status": "documented",
+      "source": "Soran Dual Stomp | Presety fabryczne / soran_presets.pdf s. 1",
+      "settings": {
+        "Program": "P54"
+      },
+      "note": ""
+    },
+    {
+      "id": "P55",
+      "name": "Rman Chorus",
+      "status": "documented",
+      "source": "Soran Dual Stomp | Presety fabryczne / soran_presets.pdf s. 1",
+      "settings": {
+        "Program": "P55"
+      },
+      "note": ""
+    },
+    {
+      "id": "P56",
+      "name": "70s Rock",
+      "status": "documented",
+      "source": "Soran Dual Stomp | Presety fabryczne / soran_presets.pdf s. 1",
+      "settings": {
+        "Program": "P56"
+      },
+      "note": ""
+    },
+    {
+      "id": "P57",
+      "name": "2000s Tone",
+      "status": "documented",
+      "source": "Soran Dual Stomp | Presety fabryczne / soran_presets.pdf s. 1",
+      "settings": {
+        "Program": "P57"
+      },
+      "note": ""
+    },
+    {
+      "id": "P58",
+      "name": "Pop Punk",
+      "status": "documented",
+      "source": "Soran Dual Stomp | Presety fabryczne / soran_presets.pdf s. 1",
+      "settings": {
+        "Program": "P58"
+      },
+      "note": ""
+    },
+    {
+      "id": "P59",
+      "name": "Long Break Up",
+      "status": "documented",
+      "source": "Soran Dual Stomp | Presety fabryczne / soran_presets.pdf s. 1",
+      "settings": {
+        "Program": "P59"
+      },
+      "note": ""
+    },
+    {
+      "id": "P60",
+      "name": "Emo Punk",
+      "status": "documented",
+      "source": "Soran Dual Stomp | Presety fabryczne / soran_presets.pdf s. 1",
+      "settings": {
+        "Program": "P60"
+      },
+      "note": ""
+    },
+    {
+      "id": "P61",
+      "name": "Discoteck",
+      "status": "documented",
+      "source": "Soran Dual Stomp | Presety fabryczne / soran_presets.pdf s. 1",
+      "settings": {
+        "Program": "P61"
+      },
+      "note": ""
+    },
+    {
+      "id": "P62",
+      "name": "BMTH",
+      "status": "documented",
+      "source": "Soran Dual Stomp | Presety fabryczne / soran_presets.pdf s. 1",
+      "settings": {
+        "Program": "P62"
+      },
+      "note": ""
+    },
+    {
+      "id": "P63",
+      "name": "House of Wolves",
+      "status": "documented",
+      "source": "Soran Dual Stomp | Presety fabryczne / soran_presets.pdf s. 1",
+      "settings": {
+        "Program": "P63"
+      },
+      "note": ""
+    },
+    {
+      "id": "P64",
+      "name": "Muddy Mesh",
+      "status": "documented",
+      "source": "Soran Dual Stomp | Presety fabryczne / soran_presets.pdf s. 1",
+      "settings": {
+        "Program": "P64"
+      },
+      "note": ""
+    },
+    {
+      "id": "P65",
+      "name": "Marigold",
+      "status": "documented",
+      "source": "Soran Dual Stomp | Presety fabryczne / soran_presets.pdf s. 1",
+      "settings": {
+        "Program": "P65"
+      },
+      "note": ""
+    },
+    {
+      "id": "P66",
+      "name": "Constant CL",
+      "status": "documented",
+      "source": "Soran Dual Stomp | Presety fabryczne / soran_presets.pdf s. 1",
+      "settings": {
+        "Program": "P66"
+      },
+      "note": ""
+    },
+    {
+      "id": "P67",
+      "name": "Constant Lead",
+      "status": "documented",
+      "source": "Soran Dual Stomp | Presety fabryczne / soran_presets.pdf s. 1",
+      "settings": {
+        "Program": "P67"
+      },
+      "note": ""
+    },
+    {
+      "id": "P68",
+      "name": "ABC",
+      "status": "documented",
+      "source": "Soran Dual Stomp | Presety fabryczne / soran_presets.pdf s. 1",
+      "settings": {
+        "Program": "P68"
+      },
+      "note": ""
+    },
+    {
+      "id": "P69",
+      "name": "40oz",
+      "status": "documented",
+      "source": "Soran Dual Stomp | Presety fabryczne / soran_presets.pdf s. 1",
+      "settings": {
+        "Program": "P69"
+      },
+      "note": ""
+    },
+    {
+      "id": "P70",
+      "name": "G.O.A.T",
+      "status": "documented",
+      "source": "Soran Dual Stomp | Presety fabryczne / soran_presets.pdf s. 1",
+      "settings": {
+        "Program": "P70"
+      },
+      "note": ""
+    },
+    {
+      "id": "P71",
+      "name": "Gravity",
+      "status": "documented",
+      "source": "Soran Dual Stomp | Presety fabryczne / soran_presets.pdf s. 1",
+      "settings": {
+        "Program": "P71"
+      },
+      "note": ""
+    },
+    {
+      "id": "P72",
+      "name": "Dont need DT",
+      "status": "documented",
+      "source": "Soran Dual Stomp | Presety fabryczne / soran_presets.pdf s. 1",
+      "settings": {
+        "Program": "P72"
+      },
+      "note": ""
+    },
+    {
+      "id": "P73",
+      "name": "Slow Dancing",
+      "status": "documented",
+      "source": "Soran Dual Stomp | Presety fabryczne / soran_presets.pdf s. 1",
+      "settings": {
+        "Program": "P73"
+      },
+      "note": ""
+    },
+    {
+      "id": "P74",
+      "name": "Room 335",
+      "status": "documented",
+      "source": "Soran Dual Stomp | Presety fabryczne / soran_presets.pdf s. 1",
+      "settings": {
+        "Program": "P74"
+      },
+      "note": ""
+    },
+    {
+      "id": "P75",
+      "name": "Spain",
+      "status": "documented",
+      "source": "Soran Dual Stomp | Presety fabryczne / soran_presets.pdf s. 1",
+      "settings": {
+        "Program": "P75"
+      },
+      "note": ""
+    },
+    {
+      "id": "P76",
+      "name": "Pat Jazz",
+      "status": "documented",
+      "source": "Soran Dual Stomp | Presety fabryczne / soran_presets.pdf s. 1",
+      "settings": {
+        "Program": "P76"
+      },
+      "note": ""
+    },
+    {
+      "id": "P77",
+      "name": "Makin' Luv",
+      "status": "documented",
+      "source": "Soran Dual Stomp | Presety fabryczne / soran_presets.pdf s. 1",
+      "settings": {
+        "Program": "P77"
+      },
+      "note": ""
+    },
+    {
+      "id": "P78",
+      "name": "Your Love",
+      "status": "documented",
+      "source": "Soran Dual Stomp | Presety fabryczne / soran_presets.pdf s. 1",
+      "settings": {
+        "Program": "P78"
+      },
+      "note": ""
+    },
+    {
+      "id": "P79",
+      "name": "Man in Mirror",
+      "status": "documented",
+      "source": "Soran Dual Stomp | Presety fabryczne / soran_presets.pdf s. 1",
+      "settings": {
+        "Program": "P79"
+      },
+      "note": ""
+    },
+    {
+      "id": "P80",
+      "name": "Boutique Amp",
+      "status": "documented",
+      "source": "Soran Dual Stomp | Presety fabryczne / soran_presets.pdf s. 1",
+      "settings": {
+        "Program": "P80"
+      },
+      "note": ""
+    },
+    {
+      "id": "P81",
+      "name": "SV Bass",
+      "status": "documented",
+      "source": "Soran Dual Stomp | Presety fabryczne / soran_presets.pdf s. 1",
+      "settings": {
+        "Program": "P81"
+      },
+      "note": ""
+    },
+    {
+      "id": "P82",
+      "name": "Port Bass",
+      "status": "documented",
+      "source": "Soran Dual Stomp | Presety fabryczne / soran_presets.pdf s. 1",
+      "settings": {
+        "Program": "P82"
+      },
+      "note": ""
+    },
+    {
+      "id": "P83",
+      "name": "FR Bass",
+      "status": "documented",
+      "source": "Soran Dual Stomp | Presety fabryczne / soran_presets.pdf s. 1",
+      "settings": {
+        "Program": "P83"
+      },
+      "note": ""
+    },
+    {
+      "id": "P84",
+      "name": "Mes 400 Bass",
+      "status": "documented",
+      "source": "Soran Dual Stomp | Presety fabryczne / soran_presets.pdf s. 1",
+      "settings": {
+        "Program": "P84"
+      },
+      "note": ""
+    },
+    {
+      "id": "P85",
+      "name": "DB751 Bass",
+      "status": "documented",
+      "source": "Soran Dual Stomp | Presety fabryczne / soran_presets.pdf s. 1",
+      "settings": {
+        "Program": "P85"
+      },
+      "note": ""
+    },
+    {
+      "id": "P86",
+      "name": "Fuzz Bass",
+      "status": "documented",
+      "source": "Soran Dual Stomp | Presety fabryczne / soran_presets.pdf s. 1",
+      "settings": {
+        "Program": "P86"
+      },
+      "note": ""
+    },
+    {
+      "id": "P87",
+      "name": "Chorus Bass",
+      "status": "documented",
+      "source": "Soran Dual Stomp | Presety fabryczne / soran_presets.pdf s. 1",
+      "settings": {
+        "Program": "P87"
+      },
+      "note": ""
+    },
+    {
+      "id": "P88",
+      "name": "Drvies Bass",
+      "status": "documented",
+      "source": "Soran Dual Stomp | Presety fabryczne / soran_presets.pdf s. 1",
+      "settings": {
+        "Program": "P88"
+      },
+      "note": ""
+    },
+    {
+      "id": "P89",
+      "name": "P90 Bass",
+      "status": "documented",
+      "source": "Soran Dual Stomp | Presety fabryczne / soran_presets.pdf s. 1",
+      "settings": {
+        "Program": "P89"
+      },
+      "note": ""
+    },
+    {
+      "id": "P90",
+      "name": "Heavey Bass",
+      "status": "documented",
+      "source": "Soran Dual Stomp | Presety fabryczne / soran_presets.pdf s. 1",
+      "settings": {
+        "Program": "P90"
+      },
+      "note": ""
+    },
+    {
+      "id": "P91",
+      "name": "Modern Bass",
+      "status": "documented",
+      "source": "Soran Dual Stomp | Presety fabryczne / soran_presets.pdf s. 1",
+      "settings": {
+        "Program": "P91"
+      },
+      "note": ""
+    },
+    {
+      "id": "P92",
+      "name": "Lead Bass",
+      "status": "documented",
+      "source": "Soran Dual Stomp | Presety fabryczne / soran_presets.pdf s. 1",
+      "settings": {
+        "Program": "P92"
+      },
+      "note": ""
+    },
+    {
+      "id": "P93",
+      "name": "Octave Bass",
+      "status": "documented",
+      "source": "Soran Dual Stomp | Presety fabryczne / soran_presets.pdf s. 1",
+      "settings": {
+        "Program": "P93"
+      },
+      "note": ""
+    },
+    {
+      "id": "P94",
+      "name": "Step Bass",
+      "status": "documented",
+      "source": "Soran Dual Stomp | Presety fabryczne / soran_presets.pdf s. 1",
+      "settings": {
+        "Program": "P94"
+      },
+      "note": ""
+    },
+    {
+      "id": "P95",
+      "name": "DI Dirty Bass",
+      "status": "documented",
+      "source": "Soran Dual Stomp | Presety fabryczne / soran_presets.pdf s. 1",
+      "settings": {
+        "Program": "P95"
+      },
+      "note": ""
+    },
+    {
+      "id": "P96",
+      "name": "DI Drive Bass",
+      "status": "documented",
+      "source": "Soran Dual Stomp | Presety fabryczne / soran_presets.pdf s. 1",
+      "settings": {
+        "Program": "P96"
+      },
+      "note": ""
+    },
+    {
+      "id": "P97",
+      "name": "Pop Bass",
+      "status": "documented",
+      "source": "Soran Dual Stomp | Presety fabryczne / soran_presets.pdf s. 1",
+      "settings": {
+        "Program": "P97"
+      },
+      "note": ""
+    },
+    {
+      "id": "P98",
+      "name": "+5th Bass",
+      "status": "documented",
+      "source": "Soran Dual Stomp | Presety fabryczne / soran_presets.pdf s. 1",
+      "settings": {
+        "Program": "P98"
+      },
+      "note": ""
+    },
+    {
+      "id": "P99",
+      "name": "Boutique Bass",
+      "status": "documented",
+      "source": "Soran Dual Stomp | Presety fabryczne / soran_presets.pdf s. 1",
+      "settings": {
+        "Program": "P99"
+      },
+      "note": ""
+    }
+  ]
+}

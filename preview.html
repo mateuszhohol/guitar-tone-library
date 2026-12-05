@@ -1,0 +1,40 @@
+<!doctype html><html lang="pl"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Guitar Tone Library | Tarcze</title>
+<style>
+body{background:#121619;color:#f4f0e7;font:16px/1.5 system-ui;margin:5vw auto;padding:0 5vw;max-width:900px}article{border-top:1px solid #586268;padding:16px 0}section{display:flex;flex-wrap:wrap;gap:12px}div{width:120px;text-align:center}svg{display:block;width:100%}small,b{color:#ffbf69}h2{margin:4px 0 12px}p{max-width:68ch}
+</style><h1>Guitar Tone Library</h1><main></main>
+<script>
+function angle(v){
+if(typeof v==='number')return 30*v-150
+if(v==='MIN')return -150
+if(v==='MAX')return 150
+let [h,m]=v.split(':').map(Number)
+return 30*((h<7?h+12:h)-12)+m/2
+}
+function add(parent,tag,label){
+let el=document.createElement(tag)
+el.textContent=label
+parent.append(el)
+return el
+}
+async function render(){
+for(let key of ['shredmaster','flashback2','halloffame2']){
+let doc=await (await fetch('./data/'+key+'.json')).json()
+for(let e of doc.entries){
+let a=add(document.querySelector('main'),'article','')
+add(a,'small',key+' / '+e.status)
+add(a,'h2',e.name)
+let s=add(a,'section','')
+for(let k of doc.controls){
+if(!(k in e.settings))continue
+let v=e.settings[k],box=add(s,'div',k)
+if(v!=null)box.insertAdjacentHTML('beforeend','<svg aria-hidden="true" viewBox="0 0 100 100"><path d="M29 86.37 A42 42 0 1 1 71 86.37" fill="none" stroke="#77848c" stroke-width="3"/><circle cx="50" cy="50" r="34" fill="#292f35"/><path d="M50 47V18" stroke="#ffbf69" stroke-width="5" transform="rotate('+angle(v)+' 50 50)"/></svg>')
+else add(box,'br','')
+add(box,'b',typeof v==='number'?v+'/10':v??'brak danych')
+}
+for(let [k,v] of Object.entries(e.settings))if(!doc.controls.includes(k))add(a,'span',k+' = '+(v??'brak danych')+' · ')
+add(a,'p',e.note)
+}
+}
+}
+render().catch(()=>add(document.body,'p','Uruchom lokalny serwer zgodnie z README.'))
+</script></html>
