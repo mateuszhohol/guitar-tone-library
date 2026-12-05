@@ -9,7 +9,7 @@
   "entries": [
     {
       "id": "fb1",
-      "name": "Uniwersalny rock",
+      "name": "Universal rock",
       "status": "proposal",
       "source": "Ustawienia delaya Flashback 2 / ściągawka",
       "settings": {
@@ -23,7 +23,7 @@
     },
     {
       "id": "fb2",
-      "name": "Ciepły blues",
+      "name": "Warm blues",
       "status": "proposal",
       "source": "Ustawienia delaya Flashback 2 / ściągawka",
       "settings": {
@@ -135,7 +135,7 @@
     },
     {
       "id": "fb10",
-      "name": "Psychodeliczny rock",
+      "name": "Psychedelic rock",
       "status": "proposal",
       "source": "Ustawienia delaya Flashback 2 / ściągawka",
       "settings": {
@@ -149,7 +149,7 @@
     },
     {
       "id": "fb11",
-      "name": "Metalowe solo",
+      "name": "Metal solo",
       "status": "proposal",
       "source": "Ustawienia delaya Flashback 2 / ściągawka",
       "settings": {
@@ -173,7 +173,7 @@
         "Level": "13:00",
         "Subdivision": null
       },
-      "note": "Level około 13:00. Split, gryf lub oba, ShredMaster off, Tube5 clean. Dodaj lady-plate."
+      "note": "Level around 13:00. Split, neck or both, ShredMaster off, clean amp. Add lady-plate."
     },
     {
       "id": "lady-tp",
@@ -188,7 +188,7 @@
         "DepthPct": 35,
         "MixPct": 40
       },
-      "note": "Opcjonalnie TP1. Sprawdź dostępność parametrów w edytorze."
+      "note": "Optional TP1. Check editor parameter availability."
     },
     {
       "id": "daily",
@@ -202,11 +202,11 @@
         "Level": null,
         "Subdivision": "quarter"
       },
-      "note": "Górna pozycja. Brak odczytu grafiki."
+      "note": "Upper switch position. Graphic unavailable."
     },
     {
       "id": "warm-ms",
-      "name": "Ciepły blues · 300 ms",
+      "name": "Warm blues · 300 ms",
       "status": "proposal",
       "source": "Ustawienia ShredMastera / A ciepły blues",
       "settings": {
@@ -215,11 +215,11 @@
         "Feedback": "9:00",
         "Level": "9:00"
       },
-      "note": "Czas przybliżony. Osobny wariant względem fb2."
+      "note": "Approximate time. Separate variant from fb2."
     },
     {
       "id": "ms0",
-      "name": "Klasyczny hard rock",
+      "name": "Classic hard rock",
       "status": "proposal",
       "source": "Ustawienia ShredMastera / §5",
       "settings": {
@@ -232,7 +232,7 @@
     },
     {
       "id": "ms1",
-      "name": "Solówki heavy metalowe",
+      "name": "Heavy metal solos",
       "status": "proposal",
       "source": "Ustawienia ShredMastera / §5",
       "settings": {
@@ -245,7 +245,7 @@
     },
     {
       "id": "ms2",
-      "name": "Solówki bluesrockowe",
+      "name": "Blues rock solos",
       "status": "proposal",
       "source": "Ustawienia ShredMastera / §5",
       "settings": {
@@ -258,7 +258,7 @@
     },
     {
       "id": "ms3",
-      "name": "Solówki alternatywne",
+      "name": "Alternative solos",
       "status": "proposal",
       "source": "Ustawienia ShredMastera / §5",
       "settings": {
@@ -271,7 +271,7 @@
     },
     {
       "id": "riff",
-      "name": "Riffy metalowe",
+      "name": "Metal riffs",
       "status": "proposal",
       "source": "Ustawienia ShredMastera / §5",
       "settings": {

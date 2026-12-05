@@ -1,7 +1,7 @@
 {
   "P01": {
     "style": "clean pop country",
-    "examples": "Radiohead · Creep · zwrotka / verse",
+    "examples": "Radiohead · Creep · verse",
     "reason": "Jasny, sprężysty clean do akordów i arpeggiów.",
     "first": [
       "clean",
@@ -283,7 +283,7 @@
   },
   "P46": {
     "style": "alternative rock shoegaze",
-    "examples": "Radiohead · Jonny Greenwood · Creep · refren / chorus · My Iron Lung",
+    "examples": "Radiohead · Jonny Greenwood · Creep · chorus · My Iron Lung",
     "reason": "Przester z długim ogonem do gęstych akordów i solówek.",
     "first": [
       "radiohead",
@@ -338,7 +338,7 @@
     ]
   },
   "P55": {
-    "style": "chorus new wave pop rock lata 80",
+    "style": "chorus new wave pop rock 80s",
     "examples": "Lady Pank · Jan Borysewicz · Zawsze tam, gdzie Ty · Kryzysowa narzeczona · Mniej niż zero · Zamki na piasku · Tańcz głupia tańcz · The Police · Every Breath You Take",
     "reason": "Szerokie, połyskliwe brzmienie w stylu lat 80.",
     "first": [
@@ -348,12 +348,12 @@
     ]
   },
   "P56": {
-    "style": "classic rock lata 70",
+    "style": "classic rock 70s",
     "examples": "Black Sabbath · Paranoid · Deep Purple · Smoke on the Water",
     "reason": "Otwarty, średnio nasycony crunch do klasycznych riffów."
   },
   "P57": {
-    "style": "alternative rock lata 2000",
+    "style": "alternative rock 2000s",
     "examples": "",
     "reason": "Zwarty przester do rytmicznych partii gitarowych."
   },
@@ -461,7 +461,7 @@
     "reason": "Jeśli tytuł jest aluzją, spodziewaj się klasycznego rockowego crunchu."
   },
   "P78": {
-    "style": "pop rock lata 80",
+    "style": "pop rock 80s",
     "examples": "The Outfield · Your Love",
     "reason": "Jeśli tytuł jest aluzją, spodziewaj się jasnego pop-rockowego tonu lat 80."
   },
@@ -476,97 +476,97 @@
     "reason": "Prawdopodobnie dynamiczny clean lub lekki drive."
   },
   "P81": {
-    "style": "bass bas gitara basowa rock",
+    "style": "bass rock",
     "examples": "",
     "reason": "Pełny, klasyczny dół do rocka."
   },
   "P82": {
-    "style": "bass bas gitara basowa pop",
+    "style": "bass pop",
     "examples": "",
     "reason": "Zwarty bas z czytelnym środkiem do gry zespołowej."
   },
   "P83": {
-    "style": "bass bas gitara basowa funk",
+    "style": "bass funk",
     "examples": "",
     "reason": "Uniwersalne, zaokrąglone brzmienie basowe."
   },
   "P84": {
-    "style": "bass bas gitara basowa rock",
+    "style": "bass rock",
     "examples": "",
     "reason": "Gęsty, lampowy charakter z mocnym środkiem."
   },
   "P85": {
-    "style": "bass bas gitara basowa jazz",
+    "style": "bass jazz",
     "examples": "",
     "reason": "Pełny dół i selektywny atak."
   },
   "P86": {
-    "style": "bass bas gitara basowa fuzz rock",
+    "style": "bass fuzz rock",
     "examples": "",
     "reason": "Ziarnisty, mocno skompresowany przester."
   },
   "P87": {
-    "style": "bass bas gitara basowa chorus new wave",
+    "style": "bass chorus new wave",
     "examples": "",
     "reason": "Falująca, poszerzona barwa do melodii i akordów."
   },
   "P88": {
-    "style": "bass bas gitara basowa rock",
+    "style": "bass rock",
     "examples": "",
     "reason": "Bas z przesterem i podkreślonym środkiem."
   },
   "P89": {
-    "style": "bass bas gitara basowa rock",
+    "style": "bass rock",
     "examples": "",
     "reason": "Możliwa aluzja do przetwornika P-90; charakter do sprawdzenia odsłuchem."
   },
   "P90": {
-    "style": "bass bas gitara basowa metal",
+    "style": "bass metal",
     "examples": "",
     "reason": "Ciężki, gęsty ton do rocka lub metalu."
   },
   "P91": {
-    "style": "bass bas gitara basowa modern funk",
+    "style": "bass modern funk",
     "examples": "",
     "reason": "Zwarty dół i wyraźny atak."
   },
   "P92": {
-    "style": "bass bas gitara basowa solo",
+    "style": "bass solo",
     "examples": "",
     "reason": "Czytelny środek do melodii i partii na wyższych progach."
   },
   "P93": {
-    "style": "bass bas gitara basowa octave funk",
+    "style": "bass octave funk",
     "examples": "",
     "reason": "Oktawowe pogrubienie; kierunek przesunięcia do sprawdzenia."
   },
   "P94": {
-    "style": "bass bas gitara basowa electronic",
+    "style": "bass electronic",
     "examples": "",
     "reason": "Pulsujący charakter; mechanizm efektu do sprawdzenia."
   },
   "P95": {
-    "style": "bass bas gitara basowa rock",
+    "style": "bass rock",
     "examples": "",
     "reason": "Bezpośredni, chropowaty charakter."
   },
   "P96": {
-    "style": "bass bas gitara basowa rock",
+    "style": "bass rock",
     "examples": "",
     "reason": "Skupiony przester do wyraźnej linii basowej."
   },
   "P97": {
-    "style": "bass bas gitara basowa pop",
+    "style": "bass pop",
     "examples": "",
     "reason": "Równy, czytelny ton do krótkich linii i groove’u."
   },
   "P98": {
-    "style": "bass bas gitara basowa harmony",
+    "style": "bass harmony",
     "examples": "",
     "reason": "Dodatkowy głos prawdopodobnie +7 półtonów."
   },
   "P99": {
-    "style": "bass bas gitara basowa jazz",
+    "style": "bass jazz",
     "examples": "",
     "reason": "Prawdopodobnie pełny, dynamiczny ton do czystych partii."
   }

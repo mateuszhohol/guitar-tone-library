@@ -17,3 +17,7 @@ Testy Chrome na 320, 390, 768 i 1440 px obejmują oba panele, wyszukiwanie Soran
 ## Dwa zestawy z Tube5
 
 Wycofano wcześniejsze wymagania dotyczące importu, eksportu i notatnika. Testy obejmują zmianę zestawu dla czterech wyszukiwań, 99 programów, 80 wariantów gitarowych, cztery szerokości ekranu, widok wszystkich efektów i osobny, historyczne linki oraz przeładowanie offline.
+
+## English studio interface
+
+English only, three-pedal overview, individual pedals and Soran last. Added six filters and 25 practice guides, including nine metal styles. Checked Chrome at 320, 390, 768, 990 and 1440 px, detail switching, English navigation, genre searches and offline reload.

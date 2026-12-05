@@ -21,7 +21,7 @@
         "Treble": "2:00",
         "Volume": "5:00"
       },
-      "note": "Volume bywał niższy. Przed włączeniem ścisz zestaw."
+      "note": "Volume was sometimes lower. Turn down the amp before engaging the pedal."
     },
     {
       "id": "jg10",
@@ -35,7 +35,7 @@
         "Treble": "2:45",
         "Volume": "1:30"
       },
-      "note": "Koncert, Vox AC30."
+      "note": "Live with a Vox AC30."
     },
     {
       "id": "iron",
@@ -49,7 +49,7 @@
         "Treble": 8,
         "Volume": 6
       },
-      "note": "Skala 0–10. Guitar World, rekonstrukcja."
+      "note": "0–10 scale. Guitar World reconstruction."
     },
     {
       "id": "creep",
@@ -63,7 +63,7 @@
         "Treble": "3:00",
         "Volume": "12:00"
       },
-      "note": "Alternatywnie Gain MAX. Wyrównaj Volume. Mostek HB, Tone i Volume 10/10, Tube5 clean Tone 12:00, delay off, pogłos off lub subtelny. Brak danych z sesji."
+      "note": "Try MAX gain as an alternative. Match output volume. Bridge HB, guitar tone and volume 10/10, clean amp with Tone at noon, delay off, reverb off or subtle. No session settings available."
     },
     {
       "id": "passenger",
@@ -77,11 +77,11 @@
         "Treble": null,
         "Volume": null
       },
-      "note": "Tylko jeśli za mocno przesterowane, zmniejsz Gain do 8:30. Mostek, opcjonalny split, clean, wah i delay off, opcjonalny lekki Room."
+      "note": "Only if too distorted, reduce Gain to 8:30. Bridge, optional split, clean amp, delay off, optional light Room."
     },
     {
       "id": "warm",
-      "name": "Ciepły blues",
+      "name": "Warm blues",
       "status": "proposal",
       "source": "Ustawienia ShredMastera / A ciepły blues",
       "settings": {
@@ -91,7 +91,7 @@
         "Treble": null,
         "Volume": null
       },
-      "note": "Niski Contour, umiarkowany Gain, ograniczony Treble. Gryf HB, Tone 7–8, Volume 8–10. Zobacz warm-ms."
+      "note": "Low Contour, moderate Gain, reduced Treble. Neck HB, Tone 7–8, Volume 8–10. See warm-ms."
     },
     {
       "id": "universal",
@@ -105,7 +105,7 @@
         "Treble": null,
         "Volume": "12:00"
       },
-      "note": "Mostek HB. Volume według ogólnej uwagi do serii. Pozostałe wartości w niedostępnej grafice."
+      "note": "Bridge HB. Volume follows the general series guidance. Other values unavailable."
     }
   ]
 }

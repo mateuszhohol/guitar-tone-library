@@ -1,13 +1,11 @@
 # Hohol Guitar Tone Library
 
-[Otwórz aplikację / Open app](https://mateuszhohol.github.io/guitar-tone-library/)
+[Open the library](https://mateuszhohol.github.io/guitar-tone-library/)
 
-Wyszukaj styl, wykonawcę lub utwór. Wybierz Soran + Tube5 lub Kostki + Tube5. W drugim widoku wybierz Wszystkie albo nazwę efektu. Pojedyncze kostki otwierają katalog wcześniejszych ustawień. Aplikacja działa offline po pierwszym pełnym wczytaniu.
+Choose **Pedals + Amp** for the full signal chain, **Individual Pedals** for standalone settings or **Soran + Amp** for factory program suggestions. Search for a song, artist or style. The six genre filters include playing tips, pickup choices and suggested adjustments.
 
-Oceny i ulubione zapisują się lokalnie i są wspólne dla dwóch wariantów danego brzmienia. Strona nie przyjmuje plików ani komentarzy. Publikacja odbywa się przez repozytorium.
+The songs are listening references. These practice settings are suggestions unless a specific source is given. Soran numbers and names follow the factory program list. Favorites and ratings stay in browser storage. No file import or comments.
 
-## Rozwój
+## Development
 
-Uruchom `python3 -m http.server 8000 --bind 127.0.0.1` i otwórz http://127.0.0.1:8000/. Test danych wymaga pakietu jsonschema i polecenia `python3 validate.py`. Przy zmianach zasobów zwiększ wersję cache w sw.js. Pages publikuje katalog główny gałęzi main. Do repozytorium nie dodawaj kopii użytkowników.
-
-[Źródła i luki](PROJECT.md) · [Geometria](DESIGN.md) · [Testy](ROADMAP.md) · [Schemat](schema.json)
+Run `python3 validate.py` with jsonschema installed. Serve the folder with `python3 -m http.server 8000 --bind 127.0.0.1`. Increment the cache version in sw.js when changing assets. GitHub Pages serves the main branch.

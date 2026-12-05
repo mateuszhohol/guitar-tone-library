@@ -7,32 +7,31 @@
       "id": "gear",
       "name": "Guitar",
       "status": "documented",
-      "source": "Guitar / AGENTS.md / Sprzęt",
+      "source": "Current rig preferences",
       "settings": {
         "Guitar": "Dean Hardtail 2×HB, coil split",
-        "Amp": "Harley Benton TUBE5 Celestion",
-        "Multi": "Soran Dual Stomp, volume/wah",
-        "Wah": "Dunlop CryBaby"
+        "Amp": "Amp",
+        "Multi": "Soran Dual Stomp"
       },
-      "note": "Inwentarz projektu. Pisownia CryBaby według rozmowy."
+      "note": ""
     },
     {
       "id": "chain",
       "name": "Pedalboard",
       "status": "proposal",
-      "source": "Ustawienia delaya Flashback 2 / §4",
+      "source": "Current rig preferences",
       "settings": {
-        "Chain": "Gitara → CryBaby → Tube Screamer Mini → ShredMaster → Flashback 2 → Hall of Fame 2 → Tube5"
+        "Chain": "Guitar → ShredMaster → Flashback 2 → Hall of Fame 2 → Amp"
       },
-      "note": "Wariant po dodaniu pogłosu. Nie potwierdza zakupu."
+      "note": ""
     },
     {
       "id": "short",
       "name": "Dean",
       "status": "proposal",
-      "source": "Ustawienia ShredMastera / §5",
+      "source": "Current rig preferences",
       "settings": {
-        "Chain": "Dean → CryBaby → ShredMaster → Flashback 2 → Tube5"
+        "Chain": "Guitar → Soran Dual Stomp → Amp"
       },
       "note": ""
     }

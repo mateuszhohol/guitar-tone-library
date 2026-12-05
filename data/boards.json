@@ -1,14 +1,14 @@
 {
   "map": {
     "P01": "clean",
-    "P08": "clean",
+    "P08": "funk",
     "P14": "clean",
     "P20": "clean",
-    "P21": "clean",
+    "P21": "jazz",
     "P36": "clean",
     "P37": "clean",
     "P50": "clean",
-    "P61": "clean",
+    "P61": "funk",
     "P66": "clean",
     "P75": "clean",
     "P76": "clean",
@@ -16,36 +16,36 @@
     "P02": "blues",
     "P09": "blues",
     "P12": "blues",
-    "P15": "blues",
-    "P31": "blues",
+    "P15": "clean",
+    "P31": "rock",
     "P35": "blues",
     "P38": "blues",
     "P41": "blues",
     "P59": "blues",
-    "P71": "blues",
+    "P71": "fusion",
     "P72": "blues",
     "P73": "blues",
-    "P74": "blues",
+    "P74": "fusion",
     "P80": "blues",
     "P03": "rock",
-    "P07": "rock",
+    "P07": "classic",
     "P23": "rock",
     "P24": "rock",
     "P28": "passenger",
     "P40": "rock",
     "P52": "rock",
     "P53": "rock",
-    "P56": "rock",
+    "P56": "doom",
     "P77": "rock",
     "P04": "heavy",
     "P05": "heavy",
-    "P13": "heavy",
-    "P18": "heavy",
+    "P13": "djent",
+    "P18": "thrash",
     "P29": "heavy",
-    "P39": "heavy",
+    "P39": "nu",
     "P43": "heavy",
-    "P49": "heavy",
-    "P51": "heavy",
+    "P49": "black",
+    "P51": "death",
     "P62": "heavy",
     "P63": "heavy",
     "P64": "heavy",
@@ -54,12 +54,12 @@
     "P17": "lead",
     "P22": "lead",
     "P26": "lead",
-    "P30": "lead",
+    "P30": "pop",
     "P33": "lead",
     "P67": "lead",
     "P10": "space",
     "P19": "space",
-    "P27": "space",
+    "P27": "dub",
     "P44": "space",
     "P45": "space",
     "P54": "floyd",
@@ -73,98 +73,144 @@
     "P57": "drive",
     "P58": "drive",
     "P60": "drive",
-    "P06": "bright",
+    "P06": "reggae",
     "P68": "bright",
     "P69": "bright",
     "P70": "bright",
     "P16": "slap",
-    "P42": "wah",
-    "P48": "wah"
+    "P42": "blues",
+    "P48": "blues"
   },
   "profiles": {
     "clean": [
       null,
       null,
-      "room",
-      false
+      "room"
     ],
     "blues": [
       "soft",
       "warm-ms",
-      "plate",
-      false
+      "plate"
     ],
     "rock": [
       "rock",
       null,
-      "room",
-      false
+      "room"
     ],
     "heavy": [
       "heavy",
       null,
-      null,
-      false
+      null
     ],
     "lead": [
       "lead",
       "fb11",
-      "plate",
-      false
+      "plate"
     ],
     "space": [
       null,
       "fb8",
-      "hall",
-      false
+      "hall"
     ],
     "chorus": [
       null,
       "lady",
-      "plate",
-      false
+      "plate"
     ],
     "drive": [
       "drive",
       null,
-      "room",
-      false
+      "room"
     ],
     "bright": [
       null,
       "fb6",
-      "room",
-      false
+      "room"
     ],
     "slap": [
       "soft",
       "fb7",
-      "room",
-      false
-    ],
-    "wah": [
-      "soft",
-      null,
-      "room",
-      true
+      "room"
     ],
     "creep": [
       "creep",
       null,
-      null,
-      false
+      null
     ],
     "passenger": [
       "light",
       null,
-      "room",
-      false
+      "room"
     ],
     "floyd": [
       "lead",
       "fb3",
-      "hall",
-      false
+      "hall"
+    ],
+    "thrash": [
+      "thrash",
+      null,
+      null
+    ],
+    "classic": [
+      "classic",
+      null,
+      "room"
+    ],
+    "djent": [
+      "djent",
+      null,
+      null
+    ],
+    "doom": [
+      "doom",
+      null,
+      "dark"
+    ],
+    "death": [
+      "death",
+      null,
+      null
+    ],
+    "black": [
+      "black",
+      null,
+      "hall"
+    ],
+    "nu": [
+      "nu",
+      null,
+      null
+    ],
+    "reggae": [
+      null,
+      null,
+      "spring"
+    ],
+    "dub": [
+      null,
+      "fb3",
+      "spring"
+    ],
+    "jazz": [
+      null,
+      null,
+      "dark"
+    ],
+    "funk": [
+      null,
+      null,
+      null
+    ],
+    "fusion": [
+      "soft",
+      "daily",
+      "room"
+    ],
+    "pop": [
+      "light",
+      "daily",
+      "plate"
     ]
   },
   "drive": {
@@ -209,6 +255,55 @@
       "9:00",
       "12:00",
       "12:00"
+    ],
+    "thrash": [
+      "14:00",
+      "11:00",
+      "13:00",
+      "13:00",
+      "12:00"
+    ],
+    "djent": [
+      "13:00",
+      "10:00",
+      "11:30",
+      "13:00",
+      "12:00"
+    ],
+    "doom": [
+      "15:00",
+      "14:00",
+      "9:00",
+      "10:30",
+      "12:00"
+    ],
+    "classic": [
+      "13:00",
+      "12:00",
+      "9:30",
+      "12:30",
+      "12:00"
+    ],
+    "death": [
+      "15:00",
+      "11:30",
+      "12:30",
+      "13:30",
+      "12:00"
+    ],
+    "black": [
+      "14:30",
+      "10:30",
+      "12:00",
+      "14:00",
+      "12:00"
+    ],
+    "nu": [
+      "14:00",
+      "13:00",
+      "13:30",
+      "11:30",
+      "12:00"
     ]
   },
   "reverb": {
@@ -225,6 +320,266 @@
       "Tone": "11:00",
       "Level": "10:00",
       "PreDelay": "long"
+    },
+    "spring": {
+      "Type": "SPRING",
+      "Decay": "10:00",
+      "Tone": "12:30",
+      "Level": "9:00",
+      "PreDelay": "short"
+    },
+    "dark": {
+      "Type": "ROOM",
+      "Decay": "10:00",
+      "Tone": "10:00",
+      "Level": "9:00",
+      "PreDelay": "short"
     }
+  },
+  "guides": {
+    "P55": {
+      "genre": "Pop Rock",
+      "title": "Chorus rhythm",
+      "pickup": "Both · split",
+      "tone": "8",
+      "song": "Lady Pank · Zawsze tam, gdzie Ty",
+      "play": "Pick the top four strings and leave space between chords.",
+      "fix": "If the pitch wobbles, lower Flashback Level first."
+    },
+    "P14": {
+      "genre": "Pop Rock",
+      "title": "Clean verse",
+      "pickup": "Neck · split",
+      "tone": "9",
+      "song": "The Police · Every Breath You Take",
+      "play": "Let the upper notes ring while lightly muting the bass.",
+      "fix": "Reduce reverb if successive arpeggios blur."
+    },
+    "P30": {
+      "genre": "Pop Rock",
+      "title": "Singing lead",
+      "pickup": "Bridge · humbucker",
+      "tone": "8",
+      "song": "Toto · Rosanna",
+      "play": "Sustain a bend through the beat, then leave room for the echo.",
+      "fix": "If the attack gets lost, lower delay Level."
+    },
+    "P78": {
+      "genre": "Pop Rock",
+      "title": "Wide eighties chords",
+      "pickup": "Bridge · split",
+      "tone": "8",
+      "song": "The Outfield · Your Love",
+      "play": "Alternate short power chords with open upper strings.",
+      "fix": "Switch to a full pickup if the chords sound thin."
+    },
+    "P07": {
+      "genre": "Metal",
+      "title": "Traditional heavy metal",
+      "pickup": "Bridge · humbucker",
+      "tone": "10",
+      "song": "Iron Maiden · The Trooper",
+      "play": "Use light palm pressure for the gallop and release it on accents.",
+      "fix": "If triplets merge, back off Gain before adding Treble."
+    },
+    "P18": {
+      "genre": "Metal",
+      "title": "Thrash metal",
+      "pickup": "Bridge · humbucker",
+      "tone": "10",
+      "song": "Metallica · Master of Puppets",
+      "play": "Play a muted low string against short open power chords.",
+      "fix": "Lower Bass if stops sound loose."
+    },
+    "P13": {
+      "genre": "Metal",
+      "title": "Djent",
+      "pickup": "Bridge · humbucker",
+      "tone": "10",
+      "song": "Meshuggah · Bleed",
+      "play": "Separate the pulses with both hands. Keep the pick close to the string.",
+      "fix": "If the transient disappears, lower Gain."
+    },
+    "P29": {
+      "genre": "Metal",
+      "title": "Metalcore",
+      "pickup": "Bridge · humbucker",
+      "tone": "9",
+      "song": "Killswitch Engage · My Curse",
+      "play": "Move between muted pedal tones and ringing octaves.",
+      "fix": "Reduce Gain if the octave line loses definition."
+    },
+    "P56": {
+      "genre": "Metal",
+      "title": "Doom metal",
+      "pickup": "Neck · humbucker",
+      "tone": "7",
+      "song": "Black Sabbath · Black Sabbath",
+      "play": "Let low fifths decay before adding slow vibrato.",
+      "fix": "Try the bridge pickup if the low end masks the chord."
+    },
+    "P51": {
+      "genre": "Metal",
+      "title": "Death metal",
+      "pickup": "Bridge · humbucker",
+      "tone": "10",
+      "song": "Death · Crystal Mountain",
+      "play": "Tremolo pick a single string and stop sharply on beat four.",
+      "fix": "Reduce Bass until fast notes separate."
+    },
+    "P49": {
+      "genre": "Metal",
+      "title": "Black metal",
+      "pickup": "Bridge · humbucker",
+      "tone": "9",
+      "song": "Darkthrone · Transilvanian Hunger",
+      "play": "Use a light tremolo stroke over two strings.",
+      "fix": "Bypass Hall if the melodic line gets buried."
+    },
+    "P39": {
+      "genre": "Metal",
+      "title": "Nu metal",
+      "pickup": "Bridge · humbucker",
+      "tone": "8",
+      "song": "Korn · Blind",
+      "play": "Alternate low chord stabs with complete silence.",
+      "fix": "Keep the amp clean and lower Bass if the cab rattles."
+    },
+    "P11": {
+      "genre": "Metal",
+      "title": "Progressive metal",
+      "pickup": "Bridge · humbucker",
+      "tone": "9",
+      "song": "Dream Theater · Pull Me Under",
+      "play": "Change from tight picking to long legato notes.",
+      "fix": "Bypass delay for the rhythm part."
+    },
+    "P06": {
+      "genre": "Reggae",
+      "title": "Roots reggae",
+      "pickup": "Bridge · split",
+      "tone": "8",
+      "song": "Bob Marley & The Wailers · Three Little Birds",
+      "play": "Play short upper-string chords on the offbeats. Release fretting pressure immediately.",
+      "fix": "For a softer click, move the pick toward the neck."
+    },
+    "P27": {
+      "genre": "Reggae",
+      "title": "Dub echoes",
+      "pickup": "Both · split",
+      "tone": "7",
+      "song": "King Tubby · Dub from the Roots",
+      "play": "Hit a single offbeat chord and leave the next bar empty.",
+      "fix": "Adjust Delay to the groove. Lower Feedback if echoes build up."
+    },
+    "P15": {
+      "genre": "Reggae",
+      "title": "Ska upstrokes",
+      "pickup": "Bridge · split",
+      "tone": "10",
+      "song": "The Specials · A Message to You Rudy",
+      "play": "Keep the hand moving in eighths and sound only upstrokes.",
+      "fix": "Shorten the chord before changing the EQ."
+    },
+    "P09": {
+      "genre": "Blues",
+      "title": "Warm electric blues",
+      "pickup": "Neck · humbucker",
+      "tone": "7",
+      "song": "B.B. King · The Thrill Is Gone",
+      "play": "Answer a two-note phrase with a slow bend. Try guitar volume at 8.",
+      "fix": "Roll the guitar volume up for more bite."
+    },
+    "P31": {
+      "genre": "Blues",
+      "title": "Texas shuffle",
+      "pickup": "Neck · split",
+      "tone": "9",
+      "song": "Stevie Ray Vaughan · Pride and Joy",
+      "play": "Mute the unused strings and rake the upbeats.",
+      "fix": "Lower Gain until soft notes clean up."
+    },
+    "P71": {
+      "genre": "Blues",
+      "title": "Soul blues",
+      "pickup": "Neck · split",
+      "tone": "7",
+      "song": "John Mayer · Gravity",
+      "play": "Use soft double stops and let the notes overlap slightly.",
+      "fix": "Use the full neck pickup if the split feels too quiet."
+    },
+    "P21": {
+      "genre": "Jazz",
+      "title": "Warm chord melody",
+      "pickup": "Neck · humbucker",
+      "tone": "5",
+      "song": "Wes Montgomery · Four on Six",
+      "play": "Pick near the neck and bring the top note of each chord forward.",
+      "fix": "Open guitar Tone gradually if inner voices disappear."
+    },
+    "P50": {
+      "genre": "Jazz",
+      "title": "Smooth jazz",
+      "pickup": "Neck · humbucker",
+      "tone": "6",
+      "song": "George Benson · Breezin’",
+      "play": "Alternate relaxed single notes with short octave answers.",
+      "fix": "Keep enough treble to hear the front of each note."
+    },
+    "P74": {
+      "genre": "Jazz",
+      "title": "Jazz fusion",
+      "pickup": "Bridge · humbucker",
+      "tone": "7",
+      "song": "Larry Carlton · Room 335",
+      "play": "Connect arpeggios with slides and pick only the accents.",
+      "fix": "Reduce Gain for clearer extended chords."
+    },
+    "P08": {
+      "genre": "Funk",
+      "title": "Sixteenth-note rhythm",
+      "pickup": "Both · split",
+      "tone": "10",
+      "song": "Chic · Le Freak",
+      "play": "Keep a steady sixteenth-note motion and fret only the accents.",
+      "fix": "If muted strokes ring, rest more fingers on the strings."
+    },
+    "P36": {
+      "genre": "Funk",
+      "title": "Clean syncopation",
+      "pickup": "Bridge · split",
+      "tone": "9",
+      "song": "Cory Wong · The Optimist",
+      "play": "Use compact triads on the top three strings.",
+      "fix": "Move the pick away from the bridge to tame sharp attacks."
+    },
+    "P61": {
+      "genre": "Funk",
+      "title": "Disco funk",
+      "pickup": "Neck · split",
+      "tone": "10",
+      "song": "Sister Sledge · We Are Family",
+      "play": "Switch between two upper voicings without changing the right-hand pulse.",
+      "fix": "Use both pickups if the low mids crowd the bass."
+    }
+  },
+  "previous": {
+    "P08": "clean",
+    "P21": "clean",
+    "P61": "clean",
+    "P15": "blues",
+    "P31": "blues",
+    "P71": "blues",
+    "P74": "blues",
+    "P07": "rock",
+    "P56": "rock",
+    "P13": "heavy",
+    "P18": "heavy",
+    "P39": "heavy",
+    "P49": "heavy",
+    "P51": "heavy",
+    "P30": "lead",
+    "P27": "space",
+    "P06": "bright"
   }
 }

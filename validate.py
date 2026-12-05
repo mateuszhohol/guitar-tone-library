@@ -34,9 +34,14 @@ assert all(m['style'] and m['reason'] for m in matches.values())
 boards = read('data/boards.json')
 assert set(boards['map']) == {f'P{i:02}' for i in range(1,81)}
 for profile in boards['map'].values():
-    drive, delay, reverb, wah = boards['profiles'][profile]
+    drive, delay, reverb = boards['profiles'][profile]
     assert drive in [None,'creep',*boards['drive']]
     assert delay in [None,*panels['flashback2']['proposals']]
     assert reverb in [None,'plate',*boards['reverb']]
-    assert isinstance(wah,bool)
+
+assert set(boards['guides']) <= set(boards['map'])
 assert all(len(v)==5 for v in boards['drive'].values())
+assert {g['genre'] for g in boards['guides'].values()} == {'Blues','Metal','Funk','Jazz','Pop Rock','Reggae'}
+for g in boards['guides'].values():
+    assert all(g[k] for k in ('title','pickup','tone','song','play','fix'))
+assert all(len(v)==3 for v in boards['profiles'].values())
