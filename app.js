@@ -99,6 +99,26 @@ function modes(){
  }
  $('#device').hidden=$('#status').hidden=mode!=='library'
 }
+function signalPath(parent, effects){
+ const group=el(parent,'div','','signalPath')
+ el(group,'small',t('Tor sygnału','Signal path'))
+ const path=el(group,'ol')
+ const nodes=[[t('Gitara','Guitar'),null],...effects,[t('Wzmacniacz','Amp'),null]]
+ for(const [label,enabled] of nodes){
+ const node=el(path,'li')
+ el(node,'span',label)
+ if(enabled!==null)el(node,'small',enabled?'ON':'OFF',enabled?'activeEffect':'bypassedEffect')
+ }
+}
+function soranDiagram(parent){
+ const diagram=el(parent,'figure','','soranDiagram')
+ const image=el(diagram,'img')
+ image.src='./soran.svg'
+ image.width=640
+ image.height=365
+ image.alt=t('Schemat Sorana Dual Stomp z ekranem po lewej i pedałem ekspresji po prawej','Soran Dual Stomp diagram with the display on the left and expression pedal on the right')
+}
+
 function board(a,e){
  const rig=guideFor(e)?boards.map[e.id]:(boards.previous[e.id]||boards.map[e.id]), [gain,echo,verb]=boards.profiles[rig]
  const labels=['ShredMaster','Flashback 2','Hall of Fame 2']
@@ -115,6 +135,7 @@ function board(a,e){
  for(const [label,value] of [['Pickup',guide?.pickup||'Start with bridge'],['Guitar tone',guide?guide.tone+' / 10':'Try 8 / 10']]){
  const group=el(strip,'div');el(group,'small',label);el(group,'strong',value)
  }
+ signalPath(a,labels.map((label,i)=>[label,Boolean(data[i])]))
  ampInfo(a,e)
  const tabs=el(a,'div','','tabs'),area=el(a,'div')
  function show(i){
@@ -250,7 +271,14 @@ function card(a,e){
  button(a,'‹ Library',()=>{location.hash=''}).id='back'
  el(a,'h1',display(e))
  if(mode==='board')board(a,e)
- else {ampInfo(a,e);original(a,e)}
+ else {
+ if(mode==='soran'){
+ signalPath(a,[['Soran Dual Stomp',null]])
+ soranDiagram(a)
+ }
+ ampInfo(a,e)
+ original(a,e)
+ }
  ratings(a,data,update)
 }
 function original(a,e){

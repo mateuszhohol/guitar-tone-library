@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 365">
+  <defs>
+    <linearGradient id="case" x2="0" y2="1">
+      <stop stop-color="#474d58"/>
+      <stop offset="1" stop-color="#262a31"/>
+    </linearGradient>
+    <pattern id="tread" width="12" height="12" patternUnits="userSpaceOnUse" patternTransform="rotate(32)">
+      <path d="M0 3h12" stroke="#525762" stroke-width="4"/>
+    </pattern>
+    <g id="knob">
+      <circle r="23" fill="#17191e" stroke="#7b828e" stroke-width="2"/>
+      <path d="M0-19v9" stroke="#d6dae0" stroke-width="3" stroke-linecap="round"/>
+    </g>
+    <g id="button">
+      <rect x="-12" y="-10" width="24" height="20" rx="5" fill="#191c22" stroke="#69717d"/>
+    </g>
+    <g id="switch">
+      <circle r="28" fill="#17191e" stroke="#535a65" stroke-width="4"/>
+      <circle r="17" fill="#b3bac3" stroke="#e1e5eb" stroke-width="2"/>
+      <circle r="10" fill="#737b87"/>
+    </g>
+  </defs>
+  <rect x="14" y="23" width="612" height="320" rx="23" fill="#101216"/>
+  <rect x="14" y="15" width="612" height="320" rx="23" fill="url(#case)" stroke="#6b7380" stroke-width="2"/>
+  <rect x="41" y="43" width="151" height="119" rx="10" fill="#11151b" stroke="#747e8c" stroke-width="2"/>
+  <rect x="53" y="56" width="127" height="91" rx="5" fill="#1d252e"/>
+  <path d="M67 71h39m-39 16h74m-74 36h93" stroke="#818d9e" stroke-width="4" stroke-linecap="round" opacity=".55"/>
+  <path d="M67 105h38" stroke="#ffbf76" stroke-width="4" stroke-linecap="round"/>
+  <text x="231" y="56" fill="#f3f5f8" font-family="system-ui,sans-serif" font-weight="700" font-size="18">SORAN DUAL STOMP</text>
+  <use href="#knob" x="262" y="102"/>
+  <use href="#knob" x="365" y="102"/>
+  <g fill="#e1e5ec" font-family="system-ui,sans-serif" font-size="12" text-anchor="middle">
+    <text x="262" y="144">EDIT</text><text x="365" y="144">MASTER</text>
+  </g>
+  <use href="#button" x="224" y="173"/><use href="#button" x="258" y="173"/>
+  <use href="#button" x="292" y="173"/><use href="#button" x="326" y="173"/>
+  <use href="#button" x="59" y="222"/><use href="#button" x="108" y="222"/>
+  <use href="#button" x="157" y="222"/><use href="#button" x="206" y="222"/>
+  <use href="#button" x="255" y="222"/><use href="#button" x="304" y="222"/>
+  <use href="#button" x="353" y="222"/><use href="#button" x="402" y="222"/>
+  <use href="#switch" x="108" y="282"/><use href="#switch" x="350" y="282"/>
+  <rect x="446" y="37" width="152" height="279" rx="16" fill="#171a20" stroke="#7c8491" stroke-width="3"/>
+  <rect x="458" y="49" width="128" height="255" rx="10" fill="url(#tread)"/>
+  <path d="M460 176h124" stroke="#171a20" stroke-width="15"/>
+</svg>

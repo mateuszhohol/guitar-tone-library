@@ -70,3 +70,13 @@ h1{font-size:clamp(32px,3.4vw,54px);margin:8px 0 14px;font-weight:700;letter-spa
 @media(max-width:1150px){header{flex-wrap:wrap}#modes{order:3;width:100%}}
 @media(max-width:580px){header strong{font-size:16px;flex:1}header img{width:32px;height:32px}#language button{min-width:26px;padding:3px}.ampInfo{padding-inline:9px}.ampInfo summary{gap:8px}.ampInfo summary small{font-size:12px}.ampInfo b{font-size:13px}.ampKnob{width:26px;height:26px}}
 .strip{grid-template-columns:repeat(2,minmax(0,1fr))}
+
+.signalPath{margin:16px 0}
+.signalPath>small{font:600 11px/1.6 ui-monospace,monospace;text-transform:uppercase;letter-spacing:1.4px}
+.signalPath ol{display:flex;flex-wrap:wrap;gap:6px 24px;margin:8px 0 0;padding:0;list-style-type:none}
+.signalPath li{position:relative;display:flex;align-items:center;gap:6px;padding:5px 9px;border:1px solid var(--line);border-radius:8px;background:#15181d;font-size:13px;font-weight:600}
+.signalPath li:not(:last-child)::after{content:'→';position:absolute;left:calc(100% + 6px);color:var(--gold)}
+.signalPath li small{font:600 10px ui-monospace,monospace}
+.activeEffect{color:#81e5b6}.bypassedEffect{color:#a7afbc}
+.soranDiagram{margin:12px 0 16px}
+.soranDiagram img{display:block;width:min(100%,520px);height:auto;filter:drop-shadow(0 10px 12px #0005)}
