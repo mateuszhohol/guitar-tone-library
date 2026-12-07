@@ -1,12 +1,41 @@
 <svg xmlns="http://www.w3.org/2000/svg">
   <symbol id="guitar" viewBox="0 0 120 148">
-    <g transform="rotate(22 60 74)">
-      <path d="M56 77c-12-10-24-10-28 1-3 8 3 12-5 24-12 18-3 37 17 42 17 4 38-1 48-15 9-13 5-24-1-32-7-10-1-19-9-24-7-4-10 5-16 7z" fill="#744658" stroke="#dcaa93" stroke-width="2"/>
-      <path d="M53 20h15l1 79H52z" fill="#a9724f" stroke="#231b1a" stroke-width="2"/>
-      <path d="M53 21 50 6l12-5 10 5-4 15z" fill="#422932" stroke="#d7a98f" stroke-width="2"/>
-      <path d="M55 32h12m-12 9h12m-12 8h12m-12 7h12m-12 7h12m-12 7h12" stroke="#dec5b4"/>
-      <path d="M48 91h25v7H48zm0 14h25v7H48zm4 13h17v4H52z" fill="#232229" stroke="#d6b49c"/>
-      <path d="M57 18v103m4-103v103m4-103v103" stroke="#e9dcc8" stroke-width=".7"/>
+    <defs>
+      <radialGradient id="hardtail-sunburst" cx="49%" cy="59%" r="62%">
+        <stop stop-color="#ffd271"/>
+        <stop offset=".52" stop-color="#ed911f"/>
+        <stop offset=".76" stop-color="#ac451e"/>
+        <stop offset=".91" stop-color="#572018"/>
+        <stop offset="1" stop-color="#281519"/>
+      </radialGradient>
+      <pattern id="hardtail-grain" width="52" height="4.3" patternUnits="userSpaceOnUse">
+        <path d="M0 1.1q12-1.6 25 0t27 0M0 2.8q12-1.1 25 0t27 0" fill="none" stroke="#ffe0a2" stroke-width=".45" opacity=".31"/>
+      </pattern>
+      <linearGradient id="hardtail-chrome" x2="0" y2="1">
+        <stop stop-color="#eef3fc"/>
+        <stop offset=".45" stop-color="#7c8798"/>
+        <stop offset=".7" stop-color="#d8e2ed"/>
+        <stop offset="1" stop-color="#343943"/>
+      </linearGradient>
+      <path id="hardtail-body" d="M55 91c-5 5-10-4-10-12 0-5-.8-8-3.5-6.5-5 2.7-5.8 9.5-4 16.8 1.8 7.3 5.2 12.5 2.2 20.5-2.7 7-8.8 12.7-7.3 21.3 1.5 9.2 12.1 14.8 25.9 14.8 13.9 0 24.7-5.6 26.2-15 1.3-7.9-4.1-14.8-7.4-21.1-2.2-4.5-2.6-8.4-.2-14.7 1.1-3-.2-6.1-2.3-5.7-2.4.4-2.8 5-6 6.4-2.1 1-4.4.3-5.8-2.5z"/>
+    </defs>
+    <g transform="rotate(13 60 74)">
+      <use href="#hardtail-body" fill="url(#hardtail-sunburst)" stroke="#351c1c" stroke-width="1.5"/>
+      <use href="#hardtail-body" fill="url(#hardtail-grain)"/>
+      <path d="M41.4 75.8c-5.4 11.9 4.7 21.2.6 33.6-2.5 7.6-8.1 12.8-7.8 20.7m40.8-37c1.9 3.2-3.5 10 1.4 19.9 3.6 7.2 7 11 6 18" fill="none" stroke="#fdd1a3" stroke-width="1.5" opacity=".65" stroke-linecap="round"/>
+      <path d="M55.2 23h6.9l1.5 76.8h-9.9z" fill="#332727" stroke="#ab866a" stroke-width=".8"/>
+      <path d="M55.5 26.5c-1.2-4.1-4.2-5.4-4.1-8.7.2-3.3 3.1-4.8 1.3-13.8l4.8 1.8c.3 3.1 3.5 3.4 4.7.7l4.2-1.2c-2.4 8.4.8 10.1 1 13.2.2 3.2-3.5 5.7-5.2 8z" fill="#13141a" stroke="#5c4d48" stroke-width=".7"/>
+      <path d="M52.8 11.6h-3m3.3 4.5h-3.8m3.9 4.5h-3.5m15.4-9h3.5m-2.7 4.5h3.6m-3.7 4.5h3.8" stroke="#bec2c9" stroke-width="2.3" stroke-linecap="round"/>
+      <path d="M55 33h7m-7 6.7h7m-7.2 6.1h7.5m-7.5 5.8h7.7m-7.8 5.4h8m-8 5h8.2m-8.3 4.8h8.5m-8.5 4.5h8.5m-8.6 4.2h8.8m-8.8 4h9m-9.2 3.8h9.2m-9.2 3.5h9.4m-9.5 3.3h9.6m-9.6 3.2h9.7" fill="none" stroke="#b09a81" stroke-width=".54"/>
+      <path d="M58.7 71l1.3 1.4-1.3 1.4-1.3-1.4z" fill="#e1c4a4"/>
+      <path d="M51.3 98h15v7.1h-15zm0 15.1h15v7.1h-15z" fill="url(#hardtail-chrome)" stroke="#2b2327" stroke-width="1.4"/>
+      <path d="M54 98.3v6.2m9.7-6.2v6.2M54 113.5v6.2m9.7-6.2v6.2" stroke="#edf0f5" stroke-width=".65"/>
+      <path d="M52.5 122.8h13m-12 6.1h11" stroke="url(#hardtail-chrome)" stroke-width="2.5" stroke-linecap="round"/>
+      <path d="M56.2 17v112m1.3-111v111m1.3-111v111m1.3-111v111m1.3-111v111" stroke="#fff1d2" stroke-width=".27" opacity=".8"/>
+      <g fill="#292529" stroke="#d8c0aa" stroke-width=".7">
+        <circle cx="76.5" cy="120.5" r="2"/><circle cx="71" cy="125" r="2.25"/><circle cx="78.1" cy="128.6" r="2.25"/>
+        <circle cx="70.9" cy="134.3" r="2.25"/><circle cx="78" cy="137.2" r="2.25"/>
+      </g>
     </g>
   </symbol>
   <symbol id="wah" viewBox="0 0 120 148">
