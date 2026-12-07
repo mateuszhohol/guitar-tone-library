@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="pl">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#151619">
+<title>Ściąga połączeń · Hohol Guitar Tone Library</title>
+<link rel="icon" href="./192.png">
+<link rel="stylesheet" href="./style.css">
+<header>
+  <img src="./192.png" width="40" height="40" alt="">
+  <strong><a class="brand" href="./"><span>Hohol</span> Guitar Tone Library</a></strong>
+  <div id="language">
+    <button data-lang="en" lang="en">ANG</button><span>/</span><button data-lang="pl" lang="pl">PL</button>
+  </div>
+</header>
+<main class="connectionGuide">
+  <div lang="pl" id="guide-pl">
+    <h1>Ściąga połączeń</h1>
+    <article>
+      <h2>Kostki + wzmacniacz</h2>
+      <ol aria-label="Kolejność połączeń">
+        <li>Gitara</li><li class="optional">Cry Baby (opcjonalnie)</li><li>ShredMaster</li>
+        <li>Flashback 2</li><li>Hall of Fame 2</li><li>Wejście wzmacniacza</li>
+      </ol>
+      <p>Połącz wyjście każdej kostki z wejściem następnej. Na Flashbacku i Hall of Fame wybierz gniazda MONO IN i MONO OUT. Jeśli pomijasz Cry Baby, podłącz gitarę bezpośrednio do ShredMastera.</p>
+    </article>
+    <article>
+      <h2>Soran + wzmacniacz</h2>
+      <ol aria-label="Kolejność połączeń"><li>Gitara</li><li>Soran Dual Stomp</li><li>Wejście wzmacniacza</li></ol>
+      <p>Podłącz gitarę do INPUT Sorana. Poprowadź kabel z jego OUTPUT L (MONO) do wejścia wzmacniacza.</p>
+    </article>
+  </div>
+  <div lang="en" id="guide-en" hidden>
+    <h1>Connection guide</h1>
+    <article>
+      <h2>Pedals + Amp</h2>
+      <ol aria-label="Connection order">
+        <li>Guitar</li><li class="optional">Cry Baby (optional)</li><li>ShredMaster</li>
+        <li>Flashback 2</li><li>Hall of Fame 2</li><li>Amp input</li>
+      </ol>
+      <p>Connect each pedal's output to the next pedal's input. Use MONO IN and MONO OUT on the Flashback and Hall of Fame. If you skip the Cry Baby, plug the guitar directly into the ShredMaster.</p>
+    </article>
+    <article>
+      <h2>Soran + Amp</h2>
+      <ol aria-label="Connection order"><li>Guitar</li><li>Soran Dual Stomp</li><li>Amp input</li></ol>
+      <p>Plug the guitar into the Soran's INPUT. Run a cable from its OUTPUT L (MONO) to the amp input.</p>
+    </article>
+  </div>
+</main>
+<script>
+  const buttons = document.querySelectorAll('#language button')
+  function showLanguage(language) {
+    document.documentElement.lang = language
+    document.getElementById('guide-pl').hidden = language !== 'pl'
+    document.getElementById('guide-en').hidden = language !== 'en'
+    document.title = (language === 'pl' ? 'Ściąga połączeń' : 'Connection guide') + ' · Hohol Guitar Tone Library'
+    for (const button of buttons) button.setAttribute('aria-pressed', button.dataset.lang === language)
+  }
+  let language = 'pl'
+  try {
+    if (localStorage.getItem('gtl-language') === 'en') language = 'en'
+  } catch {}
+  showLanguage(language)
+  for (const button of buttons) {
+    button.onclick = () => {
+      showLanguage(button.dataset.lang)
+      try { localStorage.setItem('gtl-language', button.dataset.lang) } catch {}
+    }
+  }
+  if ('serviceWorker' in navigator) navigator.serviceWorker.register('./sw.js')
+</script>
+</html>

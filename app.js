@@ -99,17 +99,6 @@ function modes(){
  }
  $('#device').hidden=$('#status').hidden=mode!=='library'
 }
-function signalPath(parent, effects){
- const group=el(parent,'div','','signalPath')
- el(group,'small',t('Tor sygnału','Signal path'))
- const path=el(group,'ol')
- const nodes=[[t('Gitara','Guitar'),null],...effects,[t('Wzmacniacz','Amp'),null]]
- for(const [label,enabled] of nodes){
- const node=el(path,'li')
- el(node,'span',label)
- if(enabled!==null)el(node,'small',enabled?'ON':'OFF',enabled?'activeEffect':'bypassedEffect')
- }
-}
 function soranDiagram(parent){
  const diagram=el(parent,'figure','','soranDiagram')
  const image=el(diagram,'img')
@@ -135,7 +124,6 @@ function board(a,e){
  for(const [label,value] of [['Pickup',guide?.pickup||'Start with bridge'],['Guitar tone',guide?guide.tone+' / 10':'Try 8 / 10']]){
  const group=el(strip,'div');el(group,'small',label);el(group,'strong',value)
  }
- signalPath(a,labels.map((label,i)=>[label,Boolean(data[i])]))
  ampInfo(a,e)
  const tabs=el(a,'div','','tabs'),area=el(a,'div')
  function show(i){
@@ -196,6 +184,7 @@ function tips(a,g){
 
 function ui(){
  document.documentElement.lang=lang
+ $('#connections').textContent=t('Ściąga połączeń','Connection guide')
  for(const b of document.querySelectorAll('#language button'))b.setAttribute('aria-pressed',b.dataset.lang===lang)
  modes()
  $('#q').placeholder=tr('Artist, song, style, mode…')
@@ -272,10 +261,7 @@ function card(a,e){
  el(a,'h1',display(e))
  if(mode==='board')board(a,e)
  else {
- if(mode==='soran'){
- signalPath(a,[['Soran Dual Stomp',null]])
- soranDiagram(a)
- }
+ if(mode==='soran')soranDiagram(a)
  ampInfo(a,e)
  original(a,e)
  }
