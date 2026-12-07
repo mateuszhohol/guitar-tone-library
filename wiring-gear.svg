@@ -2,14 +2,14 @@
   <symbol id="guitar" viewBox="0 0 120 148">
     <defs>
       <radialGradient id="hardtail-sunburst" cx="49%" cy="59%" r="62%">
-        <stop stop-color="#ffd271"/>
-        <stop offset=".52" stop-color="#ed911f"/>
-        <stop offset=".76" stop-color="#ac451e"/>
-        <stop offset=".91" stop-color="#572018"/>
-        <stop offset="1" stop-color="#281519"/>
+        <stop stop-color="#d29558"/>
+        <stop offset=".52" stop-color="#a96134"/>
+        <stop offset=".76" stop-color="#753a25"/>
+        <stop offset=".91" stop-color="#45251e"/>
+        <stop offset="1" stop-color="#271918"/>
       </radialGradient>
       <pattern id="hardtail-grain" width="52" height="4.3" patternUnits="userSpaceOnUse">
-        <path d="M0 1.1q12-1.6 25 0t27 0M0 2.8q12-1.1 25 0t27 0" fill="none" stroke="#ffe0a2" stroke-width=".45" opacity=".31"/>
+        <path d="M0 1.1q12-1.6 25 0t27 0M0 2.8q12-1.1 25 0t27 0" fill="none" stroke="#dfad7a" stroke-width=".45" opacity=".31"/>
       </pattern>
       <linearGradient id="hardtail-chrome" x2="0" y2="1">
         <stop stop-color="#eef3fc"/>
@@ -22,7 +22,7 @@
     <g transform="rotate(13 60 74)">
       <use href="#hardtail-body" fill="url(#hardtail-sunburst)" stroke="#351c1c" stroke-width="1.5"/>
       <use href="#hardtail-body" fill="url(#hardtail-grain)"/>
-      <path d="M41.4 75.8c-5.4 11.9 4.7 21.2.6 33.6-2.5 7.6-8.1 12.8-7.8 20.7m40.8-37c1.9 3.2-3.5 10 1.4 19.9 3.6 7.2 7 11 6 18" fill="none" stroke="#fdd1a3" stroke-width="1.5" opacity=".65" stroke-linecap="round"/>
+      <path d="M41.4 75.8c-5.4 11.9 4.7 21.2.6 33.6-2.5 7.6-8.1 12.8-7.8 20.7m40.8-37c1.9 3.2-3.5 10 1.4 19.9 3.6 7.2 7 11 6 18" fill="none" stroke="#d9b088" stroke-width="1.5" opacity=".65" stroke-linecap="round"/>
       <path d="M55.2 23h6.9l1.5 76.8h-9.9z" fill="#332727" stroke="#ab866a" stroke-width=".8"/>
       <path d="M55.5 26.5c-1.2-4.1-4.2-5.4-4.1-8.7.2-3.3 3.1-4.8 1.3-13.8l4.8 1.8c.3 3.1 3.5 3.4 4.7.7l4.2-1.2c-2.4 8.4.8 10.1 1 13.2.2 3.2-3.5 5.7-5.2 8z" fill="#13141a" stroke="#5c4d48" stroke-width=".7"/>
       <path d="M52.8 11.6h-3m3.3 4.5h-3.8m3.9 4.5h-3.5m15.4-9h3.5m-2.7 4.5h3.6m-3.7 4.5h3.8" stroke="#bec2c9" stroke-width="2.3" stroke-linecap="round"/>

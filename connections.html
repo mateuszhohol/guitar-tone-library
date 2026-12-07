@@ -22,17 +22,26 @@
         <li><svg role="img" aria-label="Gitara Dean Hardtail" viewBox="0 0 120 148"><use href="./wiring-gear.svg#guitar"/></svg></li>
         <li class="optional"><svg role="img" aria-label="Cry Baby (opcjonalnie)" viewBox="0 0 120 148"><use href="./wiring-gear.svg#wah"/></svg></li>
         <li><svg role="img" aria-label="ShredMaster" viewBox="0 0 120 148"><use href="./wiring-gear.svg#drive"/></svg></li>
-        <li><img src="./soran.svg" alt="Soran Dual Stomp"></li>
+        <li class="loop-tile">
+          <span>Pętla true bypass</span>
+          <img src="./soran.svg" alt="Soran Dual Stomp">
+        </li>
         <li><svg role="img" aria-label="Flashback 2" viewBox="0 0 120 148"><use href="./wiring-gear.svg#delay"/></svg></li>
         <li><svg role="img" aria-label="Hall of Fame 2" viewBox="0 0 120 148"><use href="./wiring-gear.svg#reverb"/></svg></li>
         <li><svg role="img" aria-label="Wejście wzmacniacza" viewBox="0 0 120 148"><use href="./wiring-gear.svg#amp"/></svg></li>
       </ol>
-      <p>W tym układzie ShredMaster odpowiada za przester, Soran za dodatkowe efekty, np. modulację lub korekcję, a Flashback 2 i Hall of Fame 2 dodają echo i pogłos na końcu toru.</p>
+      <ul class="loop-routes">
+        <li><span aria-hidden="true">↪</span> Tor aktywny: przez Sorana</li>
+        <li><span aria-hidden="true">⤷</span> Obejście: prosto do Flashbacka</li>
+      </ul>
+      <p>Wstaw jednokanałowy przełącznik pętli <strong>true bypass</strong> między ShredMastera a Flashbacka. Umieść w pętli tylko Sorana. Po wyłączeniu pętli sygnał trafia prosto do Flashbacka, a delay i pogłos pozostają dostępne.</p>
       <ol class="setup">
-        <li>Użyj kabli mono. Z wyjścia ShredMastera wejdź w INPUT Sorana. Połącz OUTPUT L (MONO) z MONO IN Flashbacka. Z jego MONO OUT wejdź w MONO IN Hall of Fame, a z MONO OUT pogłosu w wejście wzmacniacza.</li>
-        <li>Ustaw wzmacniacz na czysto. W Soranie na początek wyłącz bloki AMP, CAB i OD/FX. Jeśli używasz zewnętrznego echa i pogłosu, wyłącz też DEL i REV.</li>
-        <li>Zacznij z niskim poziomem MASTER w Soranie. Porównaj głośność z torem bez Sorana i wyrównaj ją. Jeśli wejście Sorana przesterowuje, zmniejsz Volume w ShredMasterze.</li>
+        <li>Połącz <strong>ShredMaster OUT → IN przełącznika</strong> oraz <strong>OUT przełącznika → MONO IN Flashbacka</strong>.</li>
+        <li>W pętli połącz <strong>SEND → INPUT Sorana</strong> oraz <strong>OUTPUT L (MONO) Sorana → RETURN</strong>. Użyj kabli mono.</li>
+        <li>Graj na czystym wzmacniaczu. Do modulacji lub korekcji zacznij z wyłączonymi AMP, CAB i OD/FX. Wyłącz DEL i REV, jeśli echo i pogłos mają pochodzić z kostek.</li>
+        <li>Zacznij z niskim MASTER Sorana i wyrównaj głośność między aktywną a ominiętą pętlą. Jeśli ShredMaster przesterowuje wejście Sorana, zmniejsz Volume w ShredMasterze.</li>
       </ol>
+      <p><strong>Ręczne obejście.</strong> Przy ściszonym wzmacniaczu połącz ShredMaster OUT bezpośrednio z MONO IN Flashbacka. Hall of Fame pozostaje za Flashbackiem.</p>
     </article>
     <article>
       <h2>Kostki + wzmacniacz</h2>
@@ -64,17 +73,26 @@
         <li><svg role="img" aria-label="Dean Hardtail guitar" viewBox="0 0 120 148"><use href="./wiring-gear.svg#guitar"/></svg></li>
         <li class="optional"><svg role="img" aria-label="Cry Baby (optional)" viewBox="0 0 120 148"><use href="./wiring-gear.svg#wah"/></svg></li>
         <li><svg role="img" aria-label="ShredMaster" viewBox="0 0 120 148"><use href="./wiring-gear.svg#drive"/></svg></li>
-        <li><img src="./soran.svg" alt="Soran Dual Stomp"></li>
+        <li class="loop-tile">
+          <span>True-bypass loop</span>
+          <img src="./soran.svg" alt="Soran Dual Stomp">
+        </li>
         <li><svg role="img" aria-label="Flashback 2" viewBox="0 0 120 148"><use href="./wiring-gear.svg#delay"/></svg></li>
         <li><svg role="img" aria-label="Hall of Fame 2" viewBox="0 0 120 148"><use href="./wiring-gear.svg#reverb"/></svg></li>
         <li><svg role="img" aria-label="Amp input" viewBox="0 0 120 148"><use href="./wiring-gear.svg#amp"/></svg></li>
       </ol>
-      <p>Use the ShredMaster for distortion, the Soran for extra effects such as modulation or EQ, and the Flashback 2 and Hall of Fame 2 for delay and reverb at the end of the chain.</p>
+      <ul class="loop-routes">
+        <li><span aria-hidden="true">↪</span> Loop on: through the Soran</li>
+        <li><span aria-hidden="true">⤷</span> Bypass: straight to Flashback</li>
+      </ul>
+      <p>Place a single-loop <strong>true-bypass switcher</strong> between the ShredMaster and Flashback. Put the Soran alone in the loop. With the loop off, the signal goes straight to the Flashback, and delay and reverb remain available.</p>
       <ol class="setup">
-        <li>Use mono cables. Connect the ShredMaster output to the Soran INPUT. Run OUTPUT L (MONO) to Flashback MONO IN, then Flashback MONO OUT to Hall of Fame MONO IN and Hall of Fame MONO OUT to the amp input.</li>
-        <li>Set the amp for a clean sound. Start with the Soran's AMP, CAB and OD/FX blocks off. When you use the external delay and reverb, turn off DEL and REV on the Soran as well.</li>
-        <li>Start with the Soran MASTER low. Compare the level with the chain without the Soran and match it. Lower ShredMaster Volume if it clips the Soran input.</li>
+        <li>Connect <strong>ShredMaster OUT → switcher IN</strong> and <strong>switcher OUT → Flashback MONO IN</strong>.</li>
+        <li>In the loop, connect <strong>SEND → Soran INPUT</strong> and <strong>Soran OUTPUT L (MONO) → RETURN</strong>. Use mono cables.</li>
+        <li>Keep the amp clean. For modulation or EQ, start with AMP, CAB and OD/FX disabled. Turn off DEL and REV if you want delay and reverb from the pedals.</li>
+        <li>Start with the Soran MASTER low and match the levels with the loop on and off. Lower ShredMaster Volume if it clips the Soran input.</li>
       </ol>
+      <p><strong>Manual bypass.</strong> With the amp turned down, connect ShredMaster OUT directly to Flashback MONO IN. Keep Hall of Fame after the Flashback.</p>
     </article>
     <article>
       <h2>Pedals + Amp</h2>
