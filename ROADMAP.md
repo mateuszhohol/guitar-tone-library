@@ -25,3 +25,7 @@ English only, three-pedal overview, individual pedals and Soran last. Added six 
 ## AMP i wersje językowe
 
 Sprawdzono 11 utworów w obu zestawach, AMP Tone, domyślny język polski, przełączenie na angielski i trwałość wyboru, pięć szerokości ekranu oraz przeładowanie offline. Testy nie obejmują odsłuchu na wzmacniaczu.
+
+## Biblioteka kostek
+
+Menu, wyszukiwarka, ściąga i zasoby offline ograniczone do kostek i wzmacniacza. Zachowano identyfikatory starszych kart analogowych.

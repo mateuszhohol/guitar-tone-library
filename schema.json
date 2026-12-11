@@ -10,7 +10,6 @@
         "shredmaster",
         "flashback2",
         "halloffame2",
-        "soran",
         "rig"
       ]
     },
@@ -451,35 +450,6 @@
                       "Tone",
                       "Level",
                       "PreDelay"
-                    ]
-                  }
-                }
-              }
-            }
-          }
-        }
-      }
-    },
-    {
-      "if": {
-        "properties": {
-          "device": {
-            "const": "soran"
-          }
-        }
-      },
-      "then": {
-        "properties": {
-          "controls": {
-            "const": []
-          },
-          "entries": {
-            "items": {
-              "properties": {
-                "settings": {
-                  "propertyNames": {
-                    "enum": [
-                      "Program"
                     ]
                   }
                 }

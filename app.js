@@ -1,6 +1,6 @@
 import {pedal} from './pedal.js'
 const $=s=>document.querySelector(s),key='guitar-tone-library:v1'
-const devices={shredmaster:'ShredMaster',flashback2:'Flashback 2',halloffame2:'Hall of Fame 2',soran:'Soran',rig:'Rig'}
+const devices={shredmaster:'ShredMaster',flashback2:'Flashback 2',halloffame2:'Hall of Fame 2'}
 let state={version:1,items:{}},entries=[],fav=false,pos=0
 try{state=JSON.parse(localStorage.getItem(key))||state}catch{}
 let lang='pl',pl={},amp,songs
@@ -22,14 +22,15 @@ async function read(id){
 }
 let en,panels,matches,boards,mode="board"
 try{
- const [dict,layout,hints,sets,translations,tones,tracks,...docs]=await Promise.all(['en','panels','matches','boards','pl','amp','songs',...Object.keys(devices)].map(read))
+ const [dict,layout,hints,sets,translations,tones,tracks,...docs]=await Promise.all(['en','panels','board-search','boards','pl','amp','songs',...Object.keys(devices)].map(read))
  pl=translations;amp=tones;songs=tracks;boards=sets;en=dict;panels=layout;matches=hints
  entries=docs.flatMap(doc=>doc.entries.map(x=>({...x,device:doc.device,controls:doc.controls})))
+ entries.unshift(...Object.entries(matches).map(([id,entry])=>({id,name:entry.name,device:"board",settings:{}})))
  installSongs()
 }catch(err){$('#count').textContent=err.message;button($('aside'),'Retry',()=>location.reload());throw err}
 const name=e=>tr(en.names[e.id]||e.name)
 const norm=s=>s.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'').replaceAll('ł','l').replace(/[^a-z0-9]+/g,' ').trim()
-const href=e=>'#/'+(mode==='board'&&matches[e.id]?'board':e.device)+'/'+e.id
+const href=e=>'#/'+e.device+'/'+e.id
 const item=e=>state.items[e.id]||{favorite:false,rating:0}
 const status=()=>({documented:'Documented',reconstruction:'Reconstruction',proposal:'Proposal'})
 function options(sel,label,values){
@@ -40,9 +41,8 @@ function options(sel,label,values){
 function installSongs(){
  const extra=[]
  for(const [id,s] of Object.entries(songs)){
- const preset=entries.find(e=>e.id===s.program)
  const song=s.artist+' · '+s.title
- extra.push({...preset,id,name:s.title,settings:{Program:s.program}})
+ extra.push({id,name:s.title,device:'board',settings:{}})
  matches[id]={style:s.genre,examples:song,reason:s.part[0]}
  boards.map[id]=id
  boards.drive[id]=s.drive
@@ -73,8 +73,7 @@ function guideFor(e){
  return g
 }
 function display(e){
- if(songs[e.id])return mode==='board'?e.name:e.settings.Program+' · '+entries.find(x=>x.id===e.settings.Program).name+' / '+e.name
- if(mode!=='board')return (matches[e.id]?e.id+' · ':'')+name(e)
+ if(songs[e.id]||mode!=='board')return name(e)
  const m=matches[e.id]
  if(guideFor(e))return tr(guideFor(e).title)
  const q=norm($('#q').value)
@@ -86,7 +85,7 @@ function display(e){
 }
 function modes(){
  const bar=$('#modes');bar.replaceChildren()
- for(const [id,label] of [['board','Pedals + Amp'],['library','Individual Pedals'],['soran','Soran + Amp']]){
+ for(const [id,label] of [['board','Pedals + Amp'],['library','Individual Pedals']]){
  button(bar,label,()=>{
  const current=$('nav .active')?.getAttribute('href')?.split('/')[2]
  if(id==='library'||mode==='library')$('#q').value=''
@@ -99,15 +98,6 @@ function modes(){
  }
  $('#device').hidden=$('#status').hidden=mode!=='library'
 }
-function soranDiagram(parent){
- const diagram=el(parent,'figure','','soranDiagram')
- const image=el(diagram,'img')
- image.src='./soran.svg'
- image.width=640
- image.height=365
- image.alt=t('Schemat Sorana Dual Stomp z ekranem po lewej i pedałem ekspresji po prawej','Soran Dual Stomp diagram with the display on the left and expression pedal on the right')
-}
-
 function board(a,e){
  const rig=guideFor(e)?boards.map[e.id]:(boards.previous[e.id]||boards.map[e.id]), [gain,echo,verb]=boards.profiles[rig]
  const labels=['ShredMaster','Flashback 2','Hall of Fame 2']
@@ -204,7 +194,7 @@ function render(){
  }
  const words=norm($('#q').value).split(' ')
  const query=words.join(' ')
- const index=e=>[tr(boards.guides[e.id]?.title),tr(e.name),songs[e.id]?.program,songs[e.id]?.title.replaceAll('.',''),boards.guides[e.id]?.title,boards.guides[e.id]?.song,boards.guides[e.id]?.genre,e.id,e.name,en.names[e.id],devices[e.device],en.tags[e.id],...Object.values(e.settings),...Object.values(panels[e.device]?.proposals[e.id]||{}),matches[e.id]?.style,matches[e.id]?.examples,matches[e.id]?.first].join(' ')
+ const index=e=>[tr(boards.guides[e.id]?.title),tr(e.name),songs[e.id]?.title.replaceAll('.',''),boards.guides[e.id]?.title,boards.guides[e.id]?.song,boards.guides[e.id]?.genre,e.name,en.names[e.id],devices[e.device],en.tags[e.id],...Object.values(e.settings),...Object.values(panels[e.device]?.proposals[e.id]||{}),matches[e.id]?.style,matches[e.id]?.examples,matches[e.id]?.first].join(' ')
  const score=e=>{
  const g=boards.guides[e.id]
  if(songs[e.id]&&query===norm(e.name))return 30
@@ -223,20 +213,14 @@ function render(){
  return 1
  }
  const list=entries.filter(e=>
- (mode!=='soran'||!songs[e.id]||query||fav||href(e)===location.hash)&&
- (mode==='library'?e.device!=='soran'&&e.device!=='rig':mode==='board'?!!boards.map[e.id]:e.device==='soran')&&
+ (mode==='board'?e.device==='board':e.device!=='board')&&
  (!fav||item(e).favorite)&&(!$('#device').value||$('#device').value===e.device)&&(!$('#status').value||$('#status').value===e.status)&&
  words.every(w=>norm(index(e)).includes(w))).sort((a,b)=>a.device===b.device?score(b)-score(a):0)
  $('#count').textContent=tr('Results')+' · '+list.length
  let current=list.find(e=>href(e)===location.hash)||list[0]
- const topMatch=list.find(e=>matches[e.id])
  for(const e of list){
  const a=el(nav,'a',(item(e).favorite?'♥ ':'')+display(e),current===e?'active':'')
- a.href=href(e);el(a,'small',songs[e.id]?songs[e.id].artist+' · '+t(...songs[e.id].part):mode==='board'&&guideFor(e)?boards.guides[e.id].song:matches[e.id]?(mode==='board'?'Pedals · suggestion':'Soran · factory program'):devices[e.device]+' · '+tr(status()[e.status]))
- if(matches[e.id]&&query&&mode==='soran'){
- const m=matches[e.id]
- el(a,'small',(e===topMatch?t('Zacznij tutaj · ','Try first · '):'')+t(m.reason,m.style))
- }
+ a.href=href(e);el(a,'small',songs[e.id]?songs[e.id].artist+' · '+t(...songs[e.id].part):mode==='board'&&guideFor(e)?boards.guides[e.id].song:matches[e.id]?'Pedals · suggestion':devices[e.device]+' · '+tr(status()[e.status]))
  a.onclick=()=>{pos=scrollY}
  }
  nav.scrollTop=scroll
@@ -254,14 +238,13 @@ function angle(v){
 function card(a,e){
  const data=item(e),update=()=>{state.items[e.id]=data;save()}
  const top=el(a,'section')
- el(top,'span',mode==='board'&&guideFor(e)?boards.guides[e.id].genre+'  /  '+tr('Pedals + Amp'):matches[e.id]?(mode==='board'?'Pedals + Amp · suggestion':'Soran + Amp'):devices[e.device]+' · '+tr(status()[e.status]))
+ el(top,'span',mode==='board'&&guideFor(e)?boards.guides[e.id].genre+'  /  '+tr('Pedals + Amp'):matches[e.id]?'Pedals + Amp · suggestion':devices[e.device]+' · '+tr(status()[e.status]))
  const heart=button(top,data.favorite?'♥':'♡',()=>{data.favorite=!data.favorite;update();render();$('#heart')?.focus()},data.favorite)
  heart.id='heart';heart.setAttribute('aria-label',tr('Favorite'))
  button(a,'‹ Library',()=>{location.hash=''}).id='back'
  el(a,'h1',display(e))
  if(mode==='board')board(a,e)
  else {
- if(mode==='soran')soranDiagram(a)
  ampInfo(a,e)
  original(a,e)
  }
@@ -288,20 +271,10 @@ function original(a,e){
  el(field,'dt',k.replace(/(Ms|Pct|Hz)$/,''))
  el(field,'dd',v==null?unknown:v===false?'OFF':v==='quarter'?'quarter note':String(v).replace('Gitara','Guitar')+(k.endsWith('Pct')?'%':k.endsWith('Ms')?' ms':k.endsWith('Hz')?' Hz':''))
  }
- if(matches[e.id]){
- const m=matches[e.id]
- el(a,'b','Suggested match')
- el(a,'p',songs[e.id]?t(...songs[e.id].part):t(m.reason,'Suggested style: '+m.style))
- if(guideFor(e)){
- const g=boards.guides[e.id];el(a,'h2',g.title);el(a,'p',g.song);el(a,'p',tr(g.pickup)+t(' · Tone gitary ',' · Guitar tone ')+g.tone+'/10');tips(a,g)
- }
- if(m.examples&&!songs[e.id])el(a,'p',t('Spróbuj także · ','Also try · ')+m.examples)
- el(a,'small','Only the number and name are factory data. Musical matches are listening suggestions.')
- }
  if(e.note)el(a,'p',tr(en.notes[e.id]||e.note))
  const src=el(a,'small',t('Źródło · ','Source · '))
  if(e.source.startsWith('https://')){const link=el(src,'a',new URL(e.source).hostname);link.href=e.source;link.target='_blank';link.rel='noopener noreferrer'}
- else src.append(tr(matches[e.id]?'Soran factory MIDI program list':'Hohol Guitar Tone Library · practice suggestions'))
+ else src.append(tr('Hohol Guitar Tone Library · practice suggestions'))
 }
 function ratings(a,data,update){
  el(a,'hr')
@@ -314,8 +287,12 @@ function ratings(a,data,update){
 
 }
 function route(){
- const part=location.hash.split('/')[1]
- if(part)mode=part==='board'?'board':part==='soran'?'soran':'library'
+ const [,section,id]=location.hash.split('/')
+ if(section==='soran'){
+ mode='board'
+ history.replaceState(null,'',location.pathname+location.search+(boards.map[id]?'#/board/'+id:''))
+ }else if(section==='board')mode='board'
+ else if(Object.hasOwn(devices,section))mode='library'
  modes()
  const detail=entries.some(e=>href(e)===location.hash)
  document.body.classList.toggle('detail',detail)

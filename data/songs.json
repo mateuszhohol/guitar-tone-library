@@ -3,7 +3,6 @@
     "artist": "Toto",
     "title": "Hold the Line",
     "genre": "Pop Rock",
-    "program": "P23",
     "amp": "12:30",
     "drive": [
       "12:30",
@@ -32,7 +31,6 @@
     "artist": "Metallica",
     "title": "Welcome Home (Sanitarium)",
     "genre": "Metal",
-    "program": "P18",
     "amp": "12:00",
     "drive": [
       "14:00",
@@ -49,8 +47,8 @@
       "Heavy section"
     ],
     "play": [
-      "Na intro wyłącz ShredMaster, wybierz przetwornik gryfowy i pozwól strunom wybrzmieć. Na Soranie spróbuj P01.",
-      "For the intro, bypass the ShredMaster, select the neck pickup and let notes ring. Try P01 on Soran."
+      "Na intro wyłącz ShredMaster, wybierz przetwornik gryfowy i pozwól strunom wybrzmieć.",
+      "For the intro, bypass the ShredMaster, select the neck pickup and let notes ring."
     ],
     "fix": [
       "W ciężkiej części przejdź na mostek. Jeśli tłumione nuty się zlewają, zmniejsz Bass do 10:30.",
@@ -61,7 +59,6 @@
     "artist": "Black Sabbath",
     "title": "Iron Man",
     "genre": "Metal",
-    "program": "P56",
     "amp": "11:00",
     "drive": [
       "13:30",
@@ -90,7 +87,6 @@
     "artist": "Black Sabbath",
     "title": "Paranoid",
     "genre": "Metal",
-    "program": "P03",
     "amp": "12:30",
     "drive": [
       "12:00",
@@ -119,7 +115,6 @@
     "artist": "Black Sabbath",
     "title": "N.I.B.",
     "genre": "Metal",
-    "program": "P28",
     "amp": "11:30",
     "drive": [
       "13:00",
@@ -148,7 +143,6 @@
     "artist": "Black Sabbath",
     "title": "Black Sabbath",
     "genre": "Metal",
-    "program": "P56",
     "amp": "10:30",
     "drive": [
       "15:00",
@@ -177,7 +171,6 @@
     "artist": "Black Sabbath",
     "title": "Sabbath Bloody Sabbath",
     "genre": "Metal",
-    "program": "P07",
     "amp": "11:30",
     "drive": [
       "14:00",
@@ -194,8 +187,8 @@
       "Heavy riff"
     ],
     "play": [
-      "Graj zdecydowane akcenty. W łagodnym fragmencie wyłącz przester i przejdź na gryf lub P01.",
-      "Use firm accents. For the softer passage, bypass distortion and use the neck pickup or P01."
+      "Graj zdecydowane akcenty. W łagodnym fragmencie wyłącz przester i przejdź na gryf.",
+      "Use firm accents. For the softer passage, bypass distortion and use the neck pickup."
     ],
     "fix": [
       "Jeśli górne struny kłują, cofnij Treble do 11:30.",
@@ -206,7 +199,6 @@
     "artist": "Iron Maiden",
     "title": "The Wicker Man",
     "genre": "Metal",
-    "program": "P07",
     "amp": "12:30",
     "drive": [
       "13:00",
@@ -235,7 +227,6 @@
     "artist": "Iron Maiden",
     "title": "Fear of the Dark",
     "genre": "Metal",
-    "program": "P23",
     "amp": "12:00",
     "drive": [
       "13:30",
@@ -252,8 +243,8 @@
       "Lead melody"
     ],
     "play": [
-      "Na czyste intro wyłącz przester i delay lub wybierz P01. W melodii stosuj równe wibrato.",
-      "For the clean intro, bypass drive and delay or select P01. Use even vibrato on the lead."
+      "Na czyste intro wyłącz przester i delay. W melodii stosuj równe wibrato.",
+      "For the clean intro, bypass drive and delay. Use even vibrato on the lead."
     ],
     "fix": [
       "Do galopu wyłącz delay. Jeśli pogłos zaciera atak, wyłącz też Plate.",
@@ -264,7 +255,6 @@
     "artist": "Iron Maiden",
     "title": "Out of the Silent Planet",
     "genre": "Metal",
-    "program": "P11",
     "amp": "12:30",
     "drive": [
       "13:00",
@@ -293,7 +283,6 @@
     "artist": "Budka Suflera",
     "title": "Takie tango",
     "genre": "Pop Rock",
-    "program": "P30",
     "amp": "12:00",
     "drive": [
       "10:30",
@@ -310,8 +299,8 @@
       "Chorus and guitar fills"
     ],
     "play": [
-      "W zwrotce wyłącz ShredMaster i graj krótkie akordy. Na Soranie spróbuj P14. W refrenie wróć do pełnego brzmienia.",
-      "Bypass the ShredMaster for short verse chords. Try P14 on Soran. Restore the full sound in the chorus."
+      "W zwrotce wyłącz ShredMaster i graj krótkie akordy. W refrenie wróć do pełnego brzmienia.",
+      "Bypass the ShredMaster for short verse chords. Restore the full sound in the chorus."
     ],
     "fix": [
       "Jeśli gitara konkuruje z wokalem, obniż Level delaya i Volume gitary do 7/10.",

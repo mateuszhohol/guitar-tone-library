@@ -71,8 +71,6 @@ h1{font-size:clamp(32px,3.4vw,54px);margin:8px 0 14px;font-weight:700;letter-spa
 @media(max-width:580px){header strong{font-size:16px;flex:1}header img{width:32px;height:32px}#language button{min-width:26px;padding:3px}.ampInfo{padding-inline:9px}.ampInfo summary{gap:8px}.ampInfo summary small{font-size:12px}.ampInfo b{font-size:13px}.ampKnob{width:26px;height:26px}}
 .strip{grid-template-columns:repeat(2,minmax(0,1fr))}
 
-.soranDiagram{margin:12px 0 16px}
-.soranDiagram img{display:block;width:min(100%,200px);height:auto;filter:drop-shadow(0 10px 12px #0005)}
 header .brand{color:inherit;text-decoration:none}
 #connections{font-size:13px;font-weight:650;text-underline-offset:4px;padding-block:6px}
 .connectionGuide{display:block;max-width:880px;margin:auto}
@@ -97,9 +95,3 @@ header .brand{color:inherit;text-decoration:none}
  .connectionGuide .wiring li:not(:last-child)::after{content:'↓';top:100%;left:calc(50% - .3em)}
  .wiring svg{height:82px;width:auto}.wiring img{max-width:112px}
 }
-.connectionGuide .wiring .loop-tile{align-content:center;gap:8px;border-color:#956a45;border-style:dashed}
-.loop-tile span{font-size:11px;text-align:center;color:#ffc88f;line-height:1.25}
-.loop-routes{display:flex;flex-wrap:wrap;gap:6px;list-style:none;padding:0}
-.connectionGuide .loop-routes li{font-size:13px;font-weight:500}
-.connectionGuide .loop-routes li::after{content:none}
-.loop-routes span{color:#ffc88f}

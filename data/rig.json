@@ -10,8 +10,7 @@
       "source": "Current rig preferences",
       "settings": {
         "Guitar": "Dean Hardtail 2×HB, coil split",
-        "Amp": "Amp",
-        "Multi": "Soran Dual Stomp"
+        "Amp": "Amp"
       },
       "note": ""
     },
@@ -22,16 +21,6 @@
       "source": "Current rig preferences",
       "settings": {
         "Chain": "Guitar → ShredMaster → Flashback 2 → Hall of Fame 2 → Amp"
-      },
-      "note": ""
-    },
-    {
-      "id": "short",
-      "name": "Dean",
-      "status": "proposal",
-      "source": "Current rig preferences",
-      "settings": {
-        "Chain": "Guitar → Soran Dual Stomp → Amp"
       },
       "note": ""
     }
