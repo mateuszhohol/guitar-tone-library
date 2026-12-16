@@ -40,3 +40,13 @@ Menu, wyszukiwarka, ściąga i zasoby offline ograniczone do kostek i wzmacniacz
 
 - Walidacja danych po zmianach obejmuje 20 stylów i 26 zespołów lub wykonawców. Wszystkie 92 warianty sprawdzono w PL i ANG przy ośmiu szerokościach od 320 do 1440 px.
 - W Chrome wykonano 736 otwarć paneli offline (46 wpisów × 2 warianty × 2 języki × 4 kostki). Sprawdzono wartości odczytów, brak nastaw dla OFF, działanie klawisza Escape, otwieranie z karty i dotyk w emulacji. Obejrzano cztery panele dla Pink Floyd i poprawiono odstęp oznaczeń selektora.
+
+## 16 grudnia 2026, przester i przełączanie brzmień
+
+- Przejrzano 92 warianty. Zmieniono 46 przesterowanych i 40 czystych. validate.py sprawdza zgodność Amp Tone oraz wspólnych efektów w każdej parze. Nie wykonywano pomiarów poziomu ani odsłuchu na sprzęcie.
+- Chrome lokalnie, 390 i 1280 px. Sprawdzono lewy domyślny Przester, prawy Czyste, odświeżanie, linki bez wariantu i z /clean oraz zmianę języka. Osiem szerokości 320–1440 px, PL i ANG oraz 736 podglądów offline bez błędów.
+
+## 16 grudnia 2026, powrót do mocniejszych przesterów
+
+- Porównano wszystkie 46 konfiguracji z 6171735. Dobór przesterów i podbicie TS Mini w parach są zgodne z tą wersją. W ośmiu wpisach zachowano wyższy Gain lub Overdrive z lokalnej korekty. W żadnym wpisie nie obniżono tych regulatorów względem 6171735.
+- Walidacja danych, kolejność i domyślny wybór przy 390 i 1280 px, Metallica Gain 14:00, link /clean i 736 podglądów offline przeszły testy lokalne.

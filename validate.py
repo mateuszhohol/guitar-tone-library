@@ -58,6 +58,10 @@ for ident, item in catalog.items():
         seen.add(key)
     variants = boards['settings'][ident]
     assert set(variants) == {'clean','drive'}
+    # A change of variant should require footswitches only.
+    clean, drive = variants['clean'], variants['drive']
+    for device in clean.keys() & drive.keys():
+        assert clean[device] == drive[device], (ident, device, 'requires redialing')
     for mode, settings in variants.items():
         assert clock.fullmatch(settings['amp'])
         assert bool({'tube','shred'} & settings.keys()) == (mode == 'drive')

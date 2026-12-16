@@ -35,6 +35,21 @@
       "8:30",
       "10:30",
       "13:30"
+    ],
+    "glass": [
+      "9:30",
+      "11:30",
+      "12:00"
+    ],
+    "funk-rock": [
+      "11:00",
+      "12:00",
+      "12:00"
+    ],
+    "sco": [
+      "11:30",
+      "11:00",
+      "12:00"
     ]
   },
   "shred": {
@@ -170,6 +185,34 @@
       "9:00",
       "11:30",
       "11:00"
+    ],
+    "modern": [
+      "12:30",
+      "11:00",
+      "11:30",
+      "12:30",
+      "11:30"
+    ],
+    "singing": [
+      "13:00",
+      "11:30",
+      "8:30",
+      "11:30",
+      "11:30"
+    ],
+    "long-lead": [
+      "13:00",
+      "12:00",
+      "9:00",
+      "11:00",
+      "11:30"
+    ],
+    "greenwood-amp": [
+      "15:00",
+      "14:00",
+      "7:00",
+      "14:00",
+      "11:30"
     ]
   },
   "settings": {
@@ -179,122 +222,120 @@
         "reverb": "spring"
       },
       "drive": {
-        "amp": "11:00",
-        "reverb": "spring",
-        "tube": "honey"
+        "amp": "11:30",
+        "tube": "honey",
+        "reverb": "spring"
       }
     },
     "P02": {
       "clean": {
-        "amp": "12:00",
+        "amp": "11:30",
         "delay": "warm",
-        "reverb": "club"
+        "reverb": "plate"
       },
       "drive": {
         "amp": "11:30",
-        "delay": "warm",
-        "reverb": "club",
-        "tube": "sing"
+        "tube": "sing",
+        "reverb": "plate"
       }
     },
     "P21": {
       "clean": {
-        "amp": "9:30",
+        "amp": "10:00",
         "reverb": "studio"
       },
       "drive": {
-        "amp": "9:30",
-        "reverb": "club",
-        "tube": "edge"
+        "amp": "10:00",
+        "tube": "edge",
+        "reverb": "studio"
       }
     },
     "fusion": {
       "clean": {
-        "amp": "11:00",
-        "delay": "clear",
-        "reverb": "club"
+        "amp": "11:30",
+        "delay": "lead",
+        "reverb": "plate"
       },
       "drive": {
-        "amp": "11:00",
+        "amp": "11:30",
+        "tube": "sing",
         "delay": "lead",
-        "reverb": "club",
-        "tube": "sing"
+        "reverb": "plate"
       }
     },
     "funk": {
       "clean": {
-        "amp": "13:00",
+        "amp": "12:30",
         "reverb": "room"
       },
       "drive": {
         "amp": "12:30",
-        "reverb": "room",
-        "tube": "snap"
+        "tube": "snap",
+        "reverb": "room"
       }
     },
     "reggae": {
       "clean": {
         "amp": "12:30",
-        "delay": "echo",
+        "delay": "dub",
         "reverb": "spring"
       },
       "drive": {
-        "amp": "12:00",
-        "delay": "echo",
-        "reverb": "spring",
-        "tube": "edge"
+        "amp": "12:30",
+        "tube": "edge",
+        "delay": "dub",
+        "reverb": "spring"
       }
     },
     "country": {
       "clean": {
-        "amp": "13:30",
+        "amp": "13:00",
         "delay": "slap",
         "reverb": "spring"
       },
       "drive": {
         "amp": "13:00",
+        "tube": "snap",
         "delay": "slap",
-        "reverb": "spring",
-        "tube": "snap"
+        "reverb": "spring"
       }
     },
     "pop": {
       "clean": {
         "amp": "12:30",
         "delay": "clear",
-        "reverb": "club"
+        "reverb": "plate"
       },
       "drive": {
-        "amp": "12:00",
+        "amp": "12:30",
+        "tube": "glass",
         "delay": "clear",
-        "reverb": "club",
-        "tube": "edge"
+        "reverb": "plate"
       }
     },
     "pop-rock": {
       "clean": {
-        "amp": "12:30",
+        "amp": "12:00",
         "delay": "clear",
         "reverb": "studio"
       },
       "drive": {
         "amp": "12:00",
-        "delay": "warm",
-        "reverb": "club",
-        "shred": "bite"
+        "shred": "bite",
+        "reverb": "studio"
       }
     },
     "surf": {
       "clean": {
-        "amp": "13:30",
+        "amp": "13:00",
         "delay": "slap",
         "reverb": "surf"
       },
       "drive": {
         "amp": "13:00",
+        "tube": "snap",
         "delay": "slap",
-        "reverb": "surf",
-        "tube": "snap"
+        "reverb": "surf"
       }
     },
     "P15": {
@@ -304,88 +345,85 @@
       },
       "drive": {
         "amp": "12:00",
-        "reverb": "studio",
-        "shred": "classic"
+        "shred": "classic",
+        "reverb": "studio"
       }
     },
     "P53": {
       "clean": {
         "amp": "12:00",
         "delay": "warm",
-        "reverb": "studio"
+        "reverb": "room"
       },
       "drive": {
-        "amp": "11:30",
-        "reverb": "room",
-        "shred": "drive"
+        "amp": "12:00",
+        "shred": "drive",
+        "reverb": "room"
       }
     },
     "P57": {
       "clean": {
-        "amp": "12:30",
-        "delay": "clear",
-        "reverb": "hall"
+        "amp": "12:00",
+        "delay": "warm",
+        "reverb": "depth"
       },
       "drive": {
         "amp": "12:00",
-        "delay": "warm",
-        "reverb": "club",
-        "shred": "rock"
+        "shred": "rock",
+        "delay": "warm"
       }
     },
     "punk": {
       "clean": {
         "amp": "12:30",
-        "reverb": "studio"
+        "reverb": "room"
       },
       "drive": {
         "amp": "12:30",
-        "reverb": "room",
         "shred": "rock"
       }
     },
     "grunge": {
       "clean": {
         "amp": "11:30",
-        "reverb": "club"
+        "reverb": "room"
       },
       "drive": {
         "amp": "11:30",
-        "reverb": "room",
-        "shred": "grunge"
+        "shred": "grunge",
+        "reverb": "room"
       }
     },
     "P27": {
       "clean": {
-        "amp": "12:00",
-        "delay": "space",
-        "reverb": "wide"
+        "amp": "11:30",
+        "delay": "swells",
+        "reverb": "wash"
       },
       "drive": {
-        "amp": "11:00",
-        "delay": "space",
-        "reverb": "air",
-        "tube": "round",
-        "shred": "wall"
+        "amp": "11:30",
+        "shred": "wall",
+        "delay": "swells",
+        "reverb": "wash",
+        "tube": "round"
       }
     },
     "metal": {
       "clean": {
         "amp": "12:00",
         "delay": "clear",
-        "reverb": "hall"
+        "reverb": "depth"
       },
       "drive": {
         "amp": "12:00",
-        "reverb": "room",
         "tube": "boost",
         "shred": "riff"
       }
     },
     "thrash": {
       "clean": {
-        "amp": "12:30",
-        "reverb": "club"
+        "amp": "12:00",
+        "reverb": "studio"
       },
       "drive": {
         "amp": "12:00",
@@ -399,156 +437,152 @@
         "reverb": "dark"
       },
       "drive": {
-        "amp": "10:00",
-        "reverb": "dark",
-        "shred": "doom"
+        "amp": "10:30",
+        "shred": "doom",
+        "reverb": "dark"
       }
     },
     "P29": {
       "clean": {
-        "amp": "12:00",
-        "delay": "space",
-        "reverb": "hall"
+        "amp": "11:30",
+        "delay": "swells",
+        "reverb": "depth"
       },
       "drive": {
         "amp": "11:30",
-        "reverb": "room",
         "tube": "tight",
-        "shred": "cut"
+        "shred": "modern"
       }
     },
     "P03": {
       "clean": {
-        "amp": "13:00",
+        "amp": "12:30",
         "reverb": "room"
       },
       "drive": {
         "amp": "12:30",
-        "reverb": "room",
-        "shred": "bite"
+        "shred": "bite",
+        "reverb": "room"
       }
     },
     "P56": {
       "clean": {
         "amp": "11:00",
-        "reverb": "dark"
+        "reverb": "room"
       },
       "drive": {
         "amp": "11:00",
-        "reverb": "room",
-        "shred": "doom"
+        "shred": "doom",
+        "reverb": "room"
       }
     },
     "budka": {
       "clean": {
         "amp": "12:00",
-        "delay": "clear",
-        "reverb": "club"
+        "delay": "lead",
+        "reverb": "plate"
       },
       "drive": {
         "amp": "12:00",
+        "shred": "classic",
         "delay": "lead",
-        "reverb": "club",
-        "shred": "classic"
+        "reverb": "plate"
       }
     },
     "P66": {
       "clean": {
-        "amp": "12:00",
-        "delay": "clear",
-        "reverb": "hall"
+        "amp": "11:30",
+        "delay": "lead",
+        "reverb": "depth"
       },
       "drive": {
         "amp": "11:30",
-        "delay": "lead",
-        "reverb": "studio",
         "tube": "boost",
-        "shred": "lead"
+        "shred": "lead",
+        "delay": "lead",
+        "reverb": "depth"
       }
     },
     "P58": {
       "clean": {
-        "amp": "13:00",
-        "reverb": "studio"
+        "amp": "12:00",
+        "reverb": "room"
       },
       "drive": {
-        "amp": "12:30",
+        "amp": "12:00",
         "shred": "rock"
       }
     },
     "P23": {
       "clean": {
         "amp": "12:00",
-        "delay": "warm",
-        "reverb": "club"
+        "delay": "lead",
+        "reverb": "plate"
       },
       "drive": {
         "amp": "12:00",
+        "shred": "singing",
         "delay": "lead",
-        "reverb": "club",
-        "tube": "boost",
-        "shred": "sustain"
+        "reverb": "plate",
+        "tube": "boost"
       }
     },
     "P07": {
       "clean": {
-        "amp": "12:30",
+        "amp": "12:00",
         "delay": "warm",
-        "reverb": "hall"
+        "reverb": "room"
       },
       "drive": {
-        "amp": "12:30",
-        "delay": "warm",
+        "amp": "12:00",
+        "shred": "riff",
         "reverb": "room",
-        "tube": "boost",
-        "shred": "riff"
+        "tube": "boost"
       }
     },
     "P77": {
       "clean": {
         "amp": "12:30",
-        "reverb": "room"
+        "reverb": "studio"
       },
       "drive": {
         "amp": "12:30",
-        "reverb": "studio",
-        "shred": "classic"
+        "shred": "classic",
+        "reverb": "studio"
       }
     },
     "P39": {
       "clean": {
-        "amp": "11:00",
-        "delay": "space",
+        "amp": "11:30",
+        "delay": "swells",
         "reverb": "dark"
       },
       "drive": {
         "amp": "11:30",
-        "reverb": "room",
         "shred": "nu"
       }
     },
     "P14": {
       "clean": {
-        "amp": "13:00",
+        "amp": "12:30",
         "delay": "clear",
-        "reverb": "club"
+        "reverb": "plate"
       },
       "drive": {
         "amp": "12:30",
+        "shred": "bite",
         "delay": "clear",
-        "reverb": "club",
-        "shred": "bite"
+        "reverb": "plate"
       }
     },
     "P05": {
       "clean": {
         "amp": "12:00",
         "delay": "clear",
-        "reverb": "hall"
+        "reverb": "depth"
       },
       "drive": {
-        "amp": "11:30",
-        "reverb": "room",
+        "amp": "12:00",
         "tube": "tight",
         "shred": "thrash"
       }
@@ -560,15 +594,13 @@
       },
       "drive": {
         "amp": "12:00",
-        "reverb": "studio",
         "shred": "grunge"
       }
     },
     "P04": {
       "clean": {
-        "amp": "12:30",
-        "delay": "clear",
-        "reverb": "club"
+        "amp": "12:00",
+        "reverb": "plate"
       },
       "drive": {
         "amp": "12:00",
@@ -578,13 +610,12 @@
     },
     "P65": {
       "clean": {
-        "amp": "12:30",
+        "amp": "12:00",
         "delay": "clear",
         "reverb": "air"
       },
       "drive": {
         "amp": "12:00",
-        "reverb": "studio",
         "tube": "tight",
         "shred": "cut"
       }
@@ -592,104 +623,103 @@
     "P10": {
       "clean": {
         "amp": "11:30",
-        "delay": "echo",
-        "reverb": "hall"
+        "delay": "phrase",
+        "reverb": "depth"
       },
       "drive": {
         "amp": "11:30",
-        "delay": "echo",
-        "reverb": "hall",
         "tube": "round",
-        "shred": "sustain"
+        "shred": "long-lead",
+        "delay": "phrase",
+        "reverb": "depth"
       }
     },
     "P68": {
       "clean": {
-        "amp": "13:30",
+        "amp": "12:30",
         "delay": "clear",
-        "reverb": "studio"
+        "reverb": "room"
       },
       "drive": {
         "amp": "12:30",
+        "tube": "snap",
         "delay": "clear",
-        "reverb": "studio",
-        "tube": "snap"
+        "reverb": "room"
       }
     },
     "P01": {
       "clean": {
-        "amp": "12:00",
+        "amp": "11:30",
         "delay": "warm",
-        "reverb": "hall"
+        "reverb": "depth"
       },
       "drive": {
-        "amp": "12:30",
-        "reverb": "room",
-        "shred": "lead"
+        "amp": "11:30",
+        "shred": "greenwood-amp"
       }
     },
     "P08": {
       "clean": {
-        "amp": "13:00",
+        "amp": "12:30",
         "reverb": "spring"
       },
       "drive": {
         "amp": "12:30",
-        "reverb": "studio",
-        "tube": "snap"
+        "tube": "funk-rock",
+        "reverb": "spring"
       }
     },
     "P78": {
       "clean": {
-        "amp": "13:00",
+        "amp": "12:30",
         "delay": "clear",
-        "reverb": "hall"
+        "reverb": "depth"
       },
       "drive": {
-        "amp": "12:00",
+        "amp": "12:30",
+        "shred": "classic",
         "delay": "clear",
-        "reverb": "club",
-        "shred": "classic"
+        "reverb": "depth"
       }
     },
     "toto": {
       "clean": {
-        "amp": "12:00",
-        "delay": "clear",
-        "reverb": "club"
+        "amp": "11:30",
+        "delay": "lead",
+        "reverb": "plate"
       },
       "drive": {
         "amp": "11:30",
-        "delay": "lead",
-        "reverb": "hall",
         "tube": "boost",
-        "shred": "sustain"
+        "shred": "sustain",
+        "delay": "lead",
+        "reverb": "plate"
       }
     },
     "P06": {
       "clean": {
-        "amp": "13:00",
-        "delay": "pulse",
-        "reverb": "hall"
+        "amp": "12:30",
+        "delay": "sync",
+        "reverb": "depth"
       },
       "drive": {
         "amp": "12:30",
-        "delay": "pulse",
-        "reverb": "hall",
-        "tube": "edge"
+        "tube": "glass",
+        "delay": "sync",
+        "reverb": "depth"
       }
     },
     "P24-band": {
       "clean": {
-        "amp": "12:30",
+        "amp": "12:00",
         "delay": "slap",
-        "reverb": "studio"
+        "reverb": "plate"
       },
       "drive": {
-        "amp": "12:30",
+        "amp": "12:00",
+        "shred": "drive",
         "delay": "slap",
-        "reverb": "club",
-        "shred": "drive"
+        "reverb": "plate"
       }
     },
     "P36": {
@@ -698,7 +728,7 @@
         "reverb": "room"
       },
       "drive": {
-        "amp": "12:30",
+        "amp": "13:00",
         "tube": "edge",
         "reverb": "room"
       }
@@ -707,22 +737,22 @@
       "clean": {
         "amp": "10:30",
         "delay": "warm",
-        "reverb": "club"
+        "reverb": "studio"
       },
       "drive": {
-        "amp": "10:00",
-        "tube": "honey",
+        "amp": "10:30",
+        "tube": "sco",
         "delay": "warm",
         "reverb": "studio"
       }
     },
     "offspring": {
       "clean": {
-        "amp": "12:30",
-        "reverb": "studio"
+        "amp": "12:00",
+        "reverb": "room"
       },
       "drive": {
-        "amp": "12:30",
+        "amp": "12:00",
         "shred": "drive",
         "reverb": "room"
       }

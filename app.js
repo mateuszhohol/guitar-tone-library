@@ -36,7 +36,7 @@ const devices = {
   amp:['Amp','Amp',['Tone']]
 }
 const entries = Object.entries(catalog)
-let group = 'style', current = entries[0][0], mode = 'clean'
+let group = 'style', current = entries[0][0], mode = 'drive'
 function tab(id,text,pressed) {
   const button = $('#'+id)
   button.textContent = text
@@ -170,7 +170,7 @@ function route() {
   if (valid) {
     current = id
     group = catalog[id].group
-    mode = variant==='drive' ? 'drive' : 'clean'
+    mode = variant==='clean' ? 'clean' : 'drive'
   }
   main.classList.toggle('detail',valid)
   render()
@@ -186,7 +186,7 @@ for (const kind of ['style','band']) $('#'+kind).onclick = ()=>{
   list()
   $('nav').scrollTop = 0
 }
-for (const variant of ['clean','drive']) $('#'+variant).onclick = ()=>{
+for (const variant of ['drive','clean']) $('#'+variant).onclick = ()=>{
   mode = variant
   history.replaceState(null,'','#/board/'+current+'/'+mode)
   main.classList.add('detail')

@@ -1,8 +1,8 @@
 # Hohol Guitar Tone Library
 
-Wybierz styl lub zespół, a następnie wariant Czyste lub Przester. Aplikacja zapamiętuje język PL / ANG. Wszystkie nastawy są propozycjami.
+Wybierz styl lub zespół, a następnie wariant Przester (domyślny) lub Czyste. Aplikacja zapamiętuje język PL / ANG. Wszystkie nastawy są propozycjami.
 
-Select a style or band, then Clean or Drive. Tap a pedal name in the chain or an active pedal card to see its front panel. Bypassed pedals have no suggested knob positions. All values are suggested starting points.
+Select a style or band, then Drive (default) or Clean. Tap a pedal name in the chain or an active pedal card to see its front panel. Bypassed pedals have no suggested knob positions. All values are suggested starting points.
 
 ## Development
 

@@ -6,6 +6,18 @@ Kolejność sygnału to Ibanez Tube Screamer Mini, Marshall ShredMaster, Flashba
 
 Nazwy, grupy i starsze odnośniki są w data/board-search.json. Każde ID ma w data/boards.json osobny wpis settings z wariantami clean i drive. Brak urządzenia oznacza OFF. Kolejność parametrów tube to Overdrive, Tone i Level. Dla shred to Gain, Bass, Contour, Treble i Volume. Zachowane profile ShredMastera pochodzą z archive/boards.json. Nowe nastawy efektów przestrzennych są w recommendations w data/panels.json. Źródła układu są w polu source. Amp ma jeden regulator Tone.
 
+## Dobór przesteru i zmiana wariantu
+
+Domyślny jest Przester po lewej. Link z /clean otwiera Czyste po prawej. W obrębie jednej pary zachowujemy tę samą barwę wzmacniacza i ustawienia wspólnych efektów. Przejście wymaga tylko włączania lub wyłączania kostek. Starsze profile zostają pod dotychczasowymi nazwami. Bieżące przypisania określa settings.
+
+Punkt wyjścia to czysty wzmacniacz przy docelowej głośności gry. Najpierw porównaj głośność ostatniej aktywnej kostki przesterowej z bypassem. W zestawie dwóch przesterów włącz następnie TS Mini. Jego Level steruje sygnałem na wejściu ShredMastera. Końcową głośność dopasuj Volume ShredMastera. Podane pozycje nie są pomiarami jednakowej głośności. Przy mocniejszych przetwornikach i zlewających się atakach najpierw zmniejsz Level pierwszej kostki lub Gain drugiej.
+
+- Punktem odniesienia dla obu przesterów są profile z rewizji 6171735. Przywrócono jej dobór kostek oraz poziom podbicia w zestawach z TS Mini. W miejscach, w których późniejsza propozycja miała wyższy Gain lub Overdrive, pozostawiono mocniejsze ustawienie.
+- W Metallice i thrashu TS Mini pracuje z Overdrive 7:30 i Level 14:30 przed ShredMasterem z Gain 14:00. W Panterze Gain wynosi 15:00. W Black Sabbath i doom metalu sam ShredMaster ma Gain 15:00. W Iron Maiden podbicie TS Mini poprzedza ShredMastera. Są to propozycje dla tego zestawu. Zasadę podbicia opisuje [MusicRadar](https://www.musicradar.com/how-to/pedal-gain-stacking-order-and-more-explained).
+- Radiohead. Profil greenwood-amp jest adaptacją jg06 z [The King of Gear](https://thekingofgear.com/jonny/effects). Zachowuje Gain, Bass, Contour i Treble. Volume 11:30 jest propozycją dla tego zestawu. Oryginalny zapis w data/shredmaster.json pozostaje bez zmian.
+
+[Instrukcja Marshalla](https://assets.ctfassets.net/javen7msabdh/5VB3QQDMYBzTO05OYK9ywW/e188cef94c346859fc44aaf553bd50bf/M3311.377_Re-issue_Shredmaster_QSG_CATS-00267-02-v03_Web.pdf#page=7) i [test Guitar World](https://www.guitarworld.com/reviews/marshall-bluesbreaker-shredmaster-drivemaster-and-guvnor-review) stanowią odniesienie dla roli regulatorów. Poza wymienionymi odczytami jg06 pozycje w tej rewizji są propozycjami. Sygnał z gitary, dynamika gry i ustawienie wzmacniacza wymagają weryfikacji odsłuchowej.
+
 ## Dokumentacja historyczna
 
 Poniższe informacje odnoszą się do starszych danych. Dawne zestawy i indeks znajdują się w archive/. Pliki utworów i odczyty źródłowe zachowano bez zmian poza bieżącym interfejsem i listą zasobów offline.

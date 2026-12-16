@@ -146,6 +146,34 @@
         "Feedback": "11:00",
         "Level": "10:30",
         "Subdivision": "quarter"
+      },
+      "dub": {
+        "Type": "TAPE",
+        "Delay": "11:00",
+        "Feedback": "10:00",
+        "Level": "9:30",
+        "Subdivision": "quarter"
+      },
+      "swells": {
+        "Type": "MOD",
+        "Delay": "12:00",
+        "Feedback": "10:30",
+        "Level": "10:00",
+        "Subdivision": "both"
+      },
+      "phrase": {
+        "Type": "TAPE",
+        "Delay": "11:30",
+        "Feedback": "10:00",
+        "Level": "10:00",
+        "Subdivision": "quarter"
+      },
+      "sync": {
+        "Type": "2290",
+        "Delay": "11:30",
+        "Feedback": "10:00",
+        "Level": "10:30",
+        "Subdivision": "dotted"
       }
     }
   },
@@ -231,6 +259,27 @@
         "Decay": "14:00",
         "Tone": "11:00",
         "Level": "12:00",
+        "PreDelay": "long"
+      },
+      "depth": {
+        "Type": "HALL",
+        "Decay": "11:30",
+        "Tone": "11:30",
+        "Level": "9:30",
+        "PreDelay": "long"
+      },
+      "wash": {
+        "Type": "CHURCH",
+        "Decay": "13:00",
+        "Tone": "11:00",
+        "Level": "11:00",
+        "PreDelay": "long"
+      },
+      "plate": {
+        "Type": "PLATE",
+        "Decay": "10:00",
+        "Tone": "11:30",
+        "Level": "9:00",
         "PreDelay": "long"
       }
     }
