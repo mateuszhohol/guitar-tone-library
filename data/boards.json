@@ -50,6 +50,56 @@
       "11:30",
       "11:00",
       "12:00"
+    ],
+    "bridge-P05": [
+      "7:30",
+      "12:00",
+      "14:00"
+    ],
+    "bridge-P07": [
+      "8:00",
+      "11:30",
+      "13:30"
+    ],
+    "bridge-P23": [
+      "8:00",
+      "11:30",
+      "13:30"
+    ],
+    "bridge-P65": [
+      "7:30",
+      "12:00",
+      "14:00"
+    ],
+    "bridge-P10": [
+      "8:30",
+      "10:30",
+      "13:00"
+    ],
+    "bridge-toto": [
+      "8:00",
+      "11:30",
+      "13:30"
+    ],
+    "bridge-bad-religion": [
+      "8:00",
+      "12:00",
+      "13:30"
+    ],
+    "bridge-scofield": [
+      "12:30",
+      "10:30",
+      "12:00"
+    ],
+    "bridge-P04": [
+      "7:30",
+      "12:00",
+      "14:00"
+    ],
+    "bridge-P68": [
+      "10:00",
+      "12:00",
+      "12:00"
     ]
   },
   "shred": {
@@ -213,6 +263,111 @@
       "7:00",
       "14:00",
       "11:30"
+    ],
+    "bridge-P05": [
+      "15:00",
+      "12:00",
+      "11:30",
+      "12:30",
+      "12:00"
+    ],
+    "bridge-P07": [
+      "14:00",
+      "12:00",
+      "9:30",
+      "12:00",
+      "11:00"
+    ],
+    "bridge-P56": [
+      "15:30",
+      "13:00",
+      "9:00",
+      "11:30",
+      "12:00"
+    ],
+    "bridge-P58": [
+      "14:00",
+      "12:00",
+      "10:00",
+      "12:30",
+      "12:00"
+    ],
+    "bridge-P23": [
+      "13:30",
+      "12:00",
+      "8:30",
+      "11:30",
+      "11:30"
+    ],
+    "bridge-P77": [
+      "13:30",
+      "12:00",
+      "9:30",
+      "12:00",
+      "12:00"
+    ],
+    "bridge-P39": [
+      "14:30",
+      "12:30",
+      "12:00",
+      "11:30",
+      "12:00"
+    ],
+    "bridge-P25": [
+      "15:00",
+      "12:30",
+      "10:30",
+      "12:30",
+      "11:30"
+    ],
+    "bridge-P65": [
+      "13:00",
+      "11:30",
+      "11:30",
+      "12:30",
+      "11:00"
+    ],
+    "bridge-P10": [
+      "14:00",
+      "12:00",
+      "9:00",
+      "11:00",
+      "11:30"
+    ],
+    "bridge-toto": [
+      "14:00",
+      "12:00",
+      "9:00",
+      "11:30",
+      "11:00"
+    ],
+    "bridge-P24-band": [
+      "14:30",
+      "12:00",
+      "10:30",
+      "12:00",
+      "12:00"
+    ],
+    "bridge-bad-religion": [
+      "13:00",
+      "11:30",
+      "10:00",
+      "12:30",
+      "11:00"
+    ],
+    "bridge-P04": [
+      "15:00",
+      "12:30",
+      "13:00",
+      "12:00",
+      "12:00"
+    ],
+    "bridge-offspring": [
+      "14:00",
+      "12:00",
+      "10:00",
+      "12:00",
+      "12:00"
     ]
   },
   "settings": {
@@ -456,24 +611,23 @@
     },
     "P03": {
       "clean": {
-        "amp": "12:30",
+        "amp": "12:00",
         "reverb": "room"
       },
       "drive": {
-        "amp": "12:30",
+        "amp": "12:00",
         "shred": "bite",
         "reverb": "room"
       }
     },
     "P56": {
       "clean": {
-        "amp": "11:00",
+        "amp": "11:30",
         "reverb": "room"
       },
       "drive": {
-        "amp": "11:00",
-        "shred": "doom",
-        "reverb": "room"
+        "amp": "11:30",
+        "shred": "bridge-P56"
       }
     },
     "budka": {
@@ -510,7 +664,7 @@
       },
       "drive": {
         "amp": "12:00",
-        "shred": "rock"
+        "shred": "bridge-P58"
       }
     },
     "P23": {
@@ -521,10 +675,10 @@
       },
       "drive": {
         "amp": "12:00",
-        "shred": "singing",
+        "shred": "bridge-P23",
         "delay": "lead",
         "reverb": "plate",
-        "tube": "boost"
+        "tube": "bridge-P23"
       }
     },
     "P07": {
@@ -535,19 +689,18 @@
       },
       "drive": {
         "amp": "12:00",
-        "shred": "riff",
-        "reverb": "room",
-        "tube": "boost"
+        "shred": "bridge-P07",
+        "tube": "bridge-P07"
       }
     },
     "P77": {
       "clean": {
-        "amp": "12:30",
+        "amp": "12:00",
         "reverb": "studio"
       },
       "drive": {
-        "amp": "12:30",
-        "shred": "classic",
+        "amp": "12:00",
+        "shred": "bridge-P77",
         "reverb": "studio"
       }
     },
@@ -559,17 +712,17 @@
       },
       "drive": {
         "amp": "11:30",
-        "shred": "nu"
+        "shred": "bridge-P39"
       }
     },
     "P14": {
       "clean": {
-        "amp": "12:30",
+        "amp": "12:00",
         "delay": "clear",
         "reverb": "plate"
       },
       "drive": {
-        "amp": "12:30",
+        "amp": "12:00",
         "shred": "bite",
         "delay": "clear",
         "reverb": "plate"
@@ -583,8 +736,8 @@
       },
       "drive": {
         "amp": "12:00",
-        "tube": "tight",
-        "shred": "thrash"
+        "tube": "bridge-P05",
+        "shred": "bridge-P05"
       }
     },
     "P25": {
@@ -594,7 +747,7 @@
       },
       "drive": {
         "amp": "12:00",
-        "shred": "grunge"
+        "shred": "bridge-P25"
       }
     },
     "P04": {
@@ -604,8 +757,8 @@
       },
       "drive": {
         "amp": "12:00",
-        "tube": "tight",
-        "shred": "heavy"
+        "tube": "bridge-P04",
+        "shred": "bridge-P04"
       }
     },
     "P65": {
@@ -616,8 +769,8 @@
       },
       "drive": {
         "amp": "12:00",
-        "tube": "tight",
-        "shred": "cut"
+        "tube": "bridge-P65",
+        "shred": "bridge-P65"
       }
     },
     "P10": {
@@ -628,21 +781,21 @@
       },
       "drive": {
         "amp": "11:30",
-        "tube": "round",
-        "shred": "long-lead",
+        "tube": "bridge-P10",
+        "shred": "bridge-P10",
         "delay": "phrase",
         "reverb": "depth"
       }
     },
     "P68": {
       "clean": {
-        "amp": "12:30",
+        "amp": "12:00",
         "delay": "clear",
         "reverb": "room"
       },
       "drive": {
-        "amp": "12:30",
-        "tube": "snap",
+        "amp": "12:00",
+        "tube": "bridge-P68",
         "delay": "clear",
         "reverb": "room"
       }
@@ -690,8 +843,8 @@
       },
       "drive": {
         "amp": "11:30",
-        "tube": "boost",
-        "shred": "sustain",
+        "tube": "bridge-toto",
+        "shred": "bridge-toto",
         "delay": "lead",
         "reverb": "plate"
       }
@@ -717,18 +870,18 @@
       },
       "drive": {
         "amp": "12:00",
-        "shred": "drive",
+        "shred": "bridge-P24-band",
         "delay": "slap",
         "reverb": "plate"
       }
     },
     "P36": {
       "clean": {
-        "amp": "13:00",
+        "amp": "12:30",
         "reverb": "room"
       },
       "drive": {
-        "amp": "13:00",
+        "amp": "12:30",
         "tube": "edge",
         "reverb": "room"
       }
@@ -741,7 +894,7 @@
       },
       "drive": {
         "amp": "10:30",
-        "tube": "sco",
+        "tube": "bridge-scofield",
         "delay": "warm",
         "reverb": "studio"
       }
@@ -753,7 +906,7 @@
       },
       "drive": {
         "amp": "12:00",
-        "shred": "drive",
+        "shred": "bridge-offspring",
         "reverb": "room"
       }
     },
@@ -764,8 +917,8 @@
       },
       "drive": {
         "amp": "12:00",
-        "tube": "boost",
-        "shred": "cut"
+        "tube": "bridge-bad-religion",
+        "shred": "bridge-bad-religion"
       }
     }
   }

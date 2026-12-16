@@ -50,3 +50,8 @@ Menu, wyszukiwarka, ściąga i zasoby offline ograniczone do kostek i wzmacniacz
 
 - Porównano wszystkie 46 konfiguracji z 6171735. Dobór przesterów i podbicie TS Mini w parach są zgodne z tą wersją. W ośmiu wpisach zachowano wyższy Gain lub Overdrive z lokalnej korekty. W żadnym wpisie nie obniżono tych regulatorów względem 6171735.
 - Walidacja danych, kolejność i domyślny wybór przy 390 i 1280 px, Metallica Gain 14:00, link /clean i 736 podglądów offline przeszły testy lokalne.
+
+## 16 grudnia 2026, ciche granie na humbuckerze mostkowym
+
+- Porównano nastawy 26 wykonawców z 5b04d92 i analizą gainu. 14 podwyżek Gain lub Overdrive, 6 dalszych korekt barwy, 6 wpisów bez zmian. Zachowano wszystkie ID, warianty i wspólne nastawy przy przełączaniu.
+- python3 validate.py, Chrome lokalnie przy 390 i 1280 px, 92 warianty w PL i ANG przy ośmiu szerokościach 320–1440 px, 736 otwarć paneli offline bez błędów. Obejrzano widok Metalliki na 390 px i potwierdzono Gain 15:00. Bez odsłuchu na sprzęcie.
