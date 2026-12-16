@@ -26,37 +26,51 @@ for device, panel in panels.items():
         assert values['Type'] in panel['types'] and values[switch] in allowed
         assert all(values.get(k) for k in doc['controls'])
         jsonschema.validate({**doc, 'entries':[{**next(e for e in doc['entries'] if e['id']==ident), 'settings':values}]}, schema)
-boards = read('data/boards.json')
-catalog = read('data/board-search.json')
-assert set(boards['map']) == set(catalog)
-assert all(m['style'] and m['name'] for m in catalog.values())
-for profile in boards['map'].values():
-    drive, delay, reverb = boards['profiles'][profile]
-    assert drive in [None,'creep',*boards['drive']]
-    assert delay in [None,*panels['flashback2']['proposals']]
-    assert reverb in [None,'plate',*boards['reverb']]
-
-assert set(boards['guides']) <= set(boards['map'])
-assert all(len(v)==5 for v in boards['drive'].values())
-assert {g['genre'] for g in boards['guides'].values()} == {'Blues','Metal','Funk','Jazz','Pop Rock','Reggae'}
-for g in boards['guides'].values():
-    assert all(g[k] for k in ('title','pickup','tone','song','play','fix'))
-assert all(len(v)==3 for v in boards['profiles'].values())
 
 import re
-clock = re.compile(r'(?:(?:[7-9]|1[0-6]):[0-5][0-9]|17:00)')
-amp = read('data/amp.json')
-assert all(clock.fullmatch(amp[ident]) for ident in catalog)
-for device in ('flashback2','halloffame2','shredmaster'):
-    for entry in read('data/'+device+'.json')['entries']:
-        assert clock.fullmatch(amp[entry['id']])
-for ident, song in read('data/songs.json').items():
-    assert ident not in ids
-    assert clock.fullmatch(song['amp'])
-    assert len(song['drive']) == 5 and all(clock.fullmatch(x) for x in song['drive'])
-    assert song['delay'] in [None,*panels['flashback2']['proposals']]
-    assert song['reverb'] in [None,'plate',*boards['reverb']]
-    for key in ('part','play','fix'):
-        assert len(song[key]) == 2 and all(song[key])
-pl = read('data/pl.json')
-assert all(g[k] in pl for g in boards['guides'].values() for k in ('title','play','fix'))
+boards = read('data/boards.json')
+catalog = read('data/board-search.json')
+assert boards['status'] == 'proposal'
+assert boards['settings'].keys() == catalog.keys()
+clock = re.compile(r'(?:[7-9]|1[0-6]):[0-5][0-9]|17:00')
+for key, count in [('tube',3), ('shred',5)]:
+    for values in boards[key].values():
+        assert len(values) == count and all(clock.fullmatch(v) for v in values)
+for device, panel in panels.items():
+    doc = read('data/' + device + '.json')
+    switch, allowed = ('Subdivision', ['quarter','dotted','both']) if device == 'flashback2' else ('PreDelay', ['short','long'])
+    for ident, values in panel['recommendations'].items():
+        assert set(values) == {*doc['controls'], 'Type', switch}
+        assert all(clock.fullmatch(values[k]) for k in doc['controls'])
+        assert values['Type'] in panel['types'] and values[switch] in allowed
+        entry = dict(id=ident, name=ident, status='proposal', source='PROJECT.md', settings=values, note='')
+        jsonschema.validate({**doc, 'entries':[entry]}, schema)
+
+seen = set()
+for ident, item in catalog.items():
+    assert re.fullmatch('[a-zA-Z0-9-]+', ident) and ident not in ids
+    ids.add(ident)
+    assert item['group'] in ('style','band')
+    for lang in ('pl','en'):
+        name = item[lang].strip().casefold()
+        key = (item['group'], lang, name)
+        assert name and key not in seen
+        seen.add(key)
+    variants = boards['settings'][ident]
+    assert set(variants) == {'clean','drive'}
+    for mode, settings in variants.items():
+        assert clock.fullmatch(settings['amp'])
+        assert bool({'tube','shred'} & settings.keys()) == (mode == 'drive')
+        assert settings.keys() <= {'tube','shred','delay','reverb','amp'}
+        for key in ('tube','shred'):
+            if key in settings:
+                assert settings[key] in boards[key]
+        for key, device in [('delay','flashback2'), ('reverb','halloffame2')]:
+            if key in settings:
+                assert settings[key] in panels[device]['recommendations']
+for group in ('style','band'):
+    print(group, sum(v['group'] == group for v in catalog.values()))
+for item in catalog.values():
+    for alias in item.get('aliases', []):
+        assert alias not in ids
+        ids.add(alias)

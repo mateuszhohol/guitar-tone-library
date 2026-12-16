@@ -1,0 +1,478 @@
+{
+  "P01": {
+    "style": "clean pop country",
+    "examples": "Radiohead · Creep · verse",
+    "first": [
+      "clean",
+      "czyste brzmienie"
+    ],
+    "name": "Radiohead"
+  },
+  "P08": {
+    "style": "funk clean disco",
+    "examples": "Red Hot Chili Peppers · John Frusciante · Can’t Stop",
+    "first": [
+      "funk"
+    ],
+    "name": "Red Hot Chili Peppers"
+  },
+  "P14": {
+    "style": "pop clean",
+    "examples": "Lady Pank · Zawsze tam, gdzie Ty",
+    "first": [
+      "pop"
+    ],
+    "name": "Lady Pank"
+  },
+  "P20": {
+    "style": "neo soul r&b",
+    "examples": "",
+    "name": "Neo soul r&b"
+  },
+  "P21": {
+    "style": "jazz clean",
+    "examples": "",
+    "first": [
+      "jazz"
+    ],
+    "name": "Jazz clean"
+  },
+  "P36": {
+    "style": "funk",
+    "examples": "Cory Wong · Vulfpeck",
+    "name": "Cory Wong"
+  },
+  "P37": {
+    "style": "neo soul clean",
+    "examples": "Mateus Asato",
+    "name": "Mateus Asato"
+  },
+  "P50": {
+    "style": "smooth jazz",
+    "examples": "",
+    "name": "Smooth jazz"
+  },
+  "P61": {
+    "style": "disco funk",
+    "examples": "",
+    "name": "Disco funk"
+  },
+  "P66": {
+    "style": "progressive metal clean",
+    "examples": "Dream Theater · Constant Motion · clean",
+    "name": "Dream Theater"
+  },
+  "P75": {
+    "style": "jazz fusion",
+    "examples": "Chick Corea · Spain",
+    "name": "Chick Corea"
+  },
+  "P76": {
+    "style": "jazz",
+    "examples": "Pat Metheny",
+    "name": "Pat Metheny"
+  },
+  "P79": {
+    "style": "pop funk",
+    "examples": "Michael Jackson · Man in the Mirror",
+    "name": "Michael Jackson"
+  },
+  "P02": {
+    "style": "blues rock",
+    "examples": "",
+    "name": "Blues rock"
+  },
+  "P09": {
+    "style": "blues blues rock",
+    "examples": "B.B. King · The Thrill Is Gone · Eric Clapton · Wonderful Tonight",
+    "first": [
+      "blues",
+      "ciepły blues",
+      "blues rock"
+    ],
+    "name": "B.B. King"
+  },
+  "P12": {
+    "style": "blues fusion",
+    "examples": "",
+    "name": "Blues fusion"
+  },
+  "P15": {
+    "style": "rock crunch",
+    "examples": "",
+    "name": "Rock crunch"
+  },
+  "P31": {
+    "style": "blues rock",
+    "examples": "Stevie Ray Vaughan · Pride and Joy",
+    "name": "Stevie Ray Vaughan"
+  },
+  "P35": {
+    "style": "blues pop",
+    "examples": "John Mayer",
+    "first": [
+      "john mayer"
+    ],
+    "name": "John Mayer"
+  },
+  "P38": {
+    "style": "neo soul rock",
+    "examples": "Mateus Asato",
+    "name": "Mateus Asato"
+  },
+  "P41": {
+    "style": "blues clean",
+    "examples": "",
+    "name": "Blues clean"
+  },
+  "P59": {
+    "style": "blues rock",
+    "examples": "",
+    "name": "Blues rock"
+  },
+  "P71": {
+    "style": "blues soul",
+    "examples": "John Mayer · Gravity",
+    "name": "John Mayer"
+  },
+  "P72": {
+    "style": "blues rock",
+    "examples": "John Mayer Trio · I Don’t Need No Doctor",
+    "name": "John Mayer Trio"
+  },
+  "P73": {
+    "style": "blues pop",
+    "examples": "John Mayer · Slow Dancing in a Burning Room",
+    "name": "John Mayer"
+  },
+  "P74": {
+    "style": "jazz fusion",
+    "examples": "Larry Carlton · Room 335",
+    "name": "Larry Carlton"
+  },
+  "P80": {
+    "style": "blues rock",
+    "examples": "",
+    "name": "Blues rock"
+  },
+  "P03": {
+    "style": "classic rock hard rock",
+    "examples": "AC/DC · Back in Black · Led Zeppelin · Whole Lotta Love",
+    "first": [
+      "classic rock",
+      "klasyczny rock",
+      "rock klasyczny"
+    ],
+    "name": "AC/DC"
+  },
+  "P07": {
+    "style": "hard rock heavy metal",
+    "examples": "Iron Maiden · The Trooper · Judas Priest · Breaking the Law",
+    "first": [
+      "rock",
+      "hard rock"
+    ],
+    "name": "Iron Maiden"
+  },
+  "P23": {
+    "style": "hard rock",
+    "examples": "Guns N’ Roses · Slash · Sweet Child O’ Mine",
+    "name": "Guns N’ Roses"
+  },
+  "P24": {
+    "style": "hard rock glam metal",
+    "examples": "Eddie Van Halen · Eruption",
+    "name": "Eddie Van Halen"
+  },
+  "P28": {
+    "style": "classic rock britpop",
+    "examples": "Iggy Pop · The Passenger · Oasis · Supersonic",
+    "first": [
+      "punk rock",
+      "proto punk"
+    ],
+    "name": "Iggy Pop"
+  },
+  "P40": {
+    "style": "rock solo",
+    "examples": "",
+    "name": "Rock solo"
+  },
+  "P52": {
+    "style": "country rock",
+    "examples": "",
+    "first": [
+      "country"
+    ],
+    "name": "Country rock"
+  },
+  "P53": {
+    "style": "hard rock",
+    "examples": "",
+    "name": "Hard rock"
+  },
+  "P56": {
+    "style": "classic rock 70s",
+    "examples": "Black Sabbath · Paranoid · Deep Purple · Smoke on the Water",
+    "name": "Black Sabbath"
+  },
+  "P77": {
+    "style": "hard rock",
+    "examples": "KISS · Makin’ Love",
+    "name": "KISS"
+  },
+  "P04": {
+    "style": "metal heavy metal",
+    "examples": "Pantera · Walk",
+    "first": [
+      "metal",
+      "heavy metal"
+    ],
+    "name": "Pantera"
+  },
+  "P05": {
+    "style": "metal hard rock",
+    "examples": "Metallica · Enter Sandman",
+    "name": "Metallica"
+  },
+  "P13": {
+    "style": "djent metal",
+    "examples": "",
+    "name": "Djent metal"
+  },
+  "P18": {
+    "style": "thrash metal",
+    "examples": "Metallica · Master of Puppets · Slayer · Raining Blood · Megadeth · Holy Wars",
+    "first": [
+      "thrash metal",
+      "metallica"
+    ],
+    "name": "Metallica"
+  },
+  "P29": {
+    "style": "metalcore metal",
+    "examples": "",
+    "name": "Metalcore metal"
+  },
+  "P39": {
+    "style": "nu metal",
+    "examples": "Korn · Blind · Linkin Park · One Step Closer",
+    "name": "Korn"
+  },
+  "P43": {
+    "style": "metal drop",
+    "examples": "",
+    "name": "Metal drop"
+  },
+  "P49": {
+    "style": "metalcore",
+    "examples": "Architects",
+    "name": "Architects"
+  },
+  "P51": {
+    "style": "modern metal",
+    "examples": "",
+    "name": "Modern metal"
+  },
+  "P62": {
+    "style": "metalcore",
+    "examples": "Bring Me The Horizon · BMTH",
+    "name": "Bring Me The Horizon"
+  },
+  "P63": {
+    "style": "metalcore",
+    "examples": "Bring Me The Horizon · The House of Wolves",
+    "name": "Bring Me The Horizon"
+  },
+  "P64": {
+    "style": "djent metal",
+    "examples": "Meshuggah · Bleed",
+    "name": "Meshuggah"
+  },
+  "P65": {
+    "style": "prog metal djent",
+    "examples": "Periphery · Marigold",
+    "name": "Periphery"
+  },
+  "P11": {
+    "style": "progressive metal prog metal",
+    "examples": "Dream Theater · John Petrucci",
+    "name": "Dream Theater"
+  },
+  "P17": {
+    "style": "instrumental rock fusion",
+    "examples": "Eric Johnson · Cliffs of Dover",
+    "name": "Eric Johnson"
+  },
+  "P22": {
+    "style": "fusion rock",
+    "examples": "Guthrie Govan",
+    "name": "Guthrie Govan"
+  },
+  "P26": {
+    "style": "fusion rock",
+    "examples": "Andy Timmons · Electric Gypsy",
+    "name": "Andy Timmons"
+  },
+  "P30": {
+    "style": "pop solo",
+    "examples": "",
+    "name": "Pop solo"
+  },
+  "P33": {
+    "style": "instrumental rock",
+    "examples": "",
+    "name": "Instrumental rock"
+  },
+  "P67": {
+    "style": "progressive metal solo",
+    "examples": "Dream Theater · Constant Motion · lead",
+    "name": "Dream Theater"
+  },
+  "P10": {
+    "style": "ambient dream pop",
+    "examples": "Pink Floyd · David Gilmour · Shine On You Crazy Diamond",
+    "first": [
+      "ambient"
+    ],
+    "name": "Pink Floyd"
+  },
+  "P19": {
+    "style": "post rock ambient",
+    "examples": "Explosions in the Sky · Your Hand in Mine",
+    "first": [
+      "post rock"
+    ],
+    "name": "Explosions in the Sky"
+  },
+  "P27": {
+    "style": "ambient psychedelic",
+    "examples": "",
+    "name": "Ambient psychedelic"
+  },
+  "P44": {
+    "style": "shoegaze dream pop",
+    "examples": "My Bloody Valentine · Slowdive",
+    "first": [
+      "shoegaze"
+    ],
+    "name": "My Bloody Valentine"
+  },
+  "P45": {
+    "style": "ambient space rock",
+    "examples": "",
+    "name": "Ambient space rock"
+  },
+  "P54": {
+    "style": "ambient rock",
+    "examples": "Pink Floyd · David Gilmour · Comfortably Numb",
+    "first": [
+      "pink floyd",
+      "david gilmour"
+    ],
+    "name": "Pink Floyd"
+  },
+  "P47": {
+    "style": "pop rock ballad ballada",
+    "examples": "Prince · Purple Rain",
+    "name": "Prince"
+  },
+  "P55": {
+    "style": "chorus new wave pop rock 80s",
+    "examples": "Lady Pank · Jan Borysewicz · Zawsze tam, gdzie Ty · Kryzysowa narzeczona · Mniej niż zero · Zamki na piasku · Tańcz głupia tańcz · The Police · Every Breath You Take",
+    "first": [
+      "lady pank",
+      "zawsze tam gdzie ty",
+      "chorus"
+    ],
+    "name": "Lady Pank"
+  },
+  "P78": {
+    "style": "pop rock 80s",
+    "examples": "The Outfield · Your Love",
+    "name": "The Outfield"
+  },
+  "P25": {
+    "style": "garage rock grunge",
+    "examples": "Nirvana · Smells Like Teen Spirit · Kurt Cobain",
+    "first": [
+      "grunge"
+    ],
+    "name": "Nirvana"
+  },
+  "P32": {
+    "style": "octave funk",
+    "examples": "",
+    "name": "Octave funk"
+  },
+  "P34": {
+    "style": "fuzz psychedelic stoner rock",
+    "examples": "Jimi Hendrix · Purple Haze",
+    "name": "Jimi Hendrix"
+  },
+  "P46": {
+    "style": "alternative rock shoegaze",
+    "examples": "Radiohead · Jonny Greenwood · Creep · chorus · My Iron Lung",
+    "first": [
+      "radiohead",
+      "jonny greenwood"
+    ],
+    "name": "Radiohead"
+  },
+  "P57": {
+    "style": "alternative rock 2000s",
+    "examples": "",
+    "name": "Alternative rock 2000s"
+  },
+  "P58": {
+    "style": "pop punk",
+    "examples": "Green Day · Basket Case · Blink-182 · All the Small Things",
+    "first": [
+      "punk"
+    ],
+    "name": "Green Day"
+  },
+  "P60": {
+    "style": "emo punk",
+    "examples": "My Chemical Romance · Helena",
+    "name": "My Chemical Romance"
+  },
+  "P06": {
+    "style": "britpop rock clean",
+    "examples": "U2 · Where the Streets Have No Name · The Edge",
+    "name": "U2"
+  },
+  "P68": {
+    "style": "math rock progressive",
+    "examples": "Polyphia · ABC",
+    "name": "Polyphia"
+  },
+  "P69": {
+    "style": "math rock progressive",
+    "examples": "Polyphia · 40oz",
+    "name": "Polyphia"
+  },
+  "P70": {
+    "style": "math rock progressive",
+    "examples": "Polyphia · G.O.A.T. · GOAT",
+    "name": "Polyphia"
+  },
+  "P16": {
+    "style": "rockabilly country",
+    "examples": "Elvis Presley · Mystery Train",
+    "first": [
+      "rockabilly"
+    ],
+    "name": "Elvis Presley"
+  },
+  "P42": {
+    "style": "psychedelic rock",
+    "examples": "Jimi Hendrix · Little Wing",
+    "name": "Jimi Hendrix"
+  },
+  "P48": {
+    "style": "experimental",
+    "examples": "",
+    "name": "Experimental"
+  }
+}

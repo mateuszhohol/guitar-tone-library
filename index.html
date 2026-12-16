@@ -1,7 +1,36 @@
 <!doctype html>
-<html lang="pl"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#151619">
-<title>Hohol Guitar Tone Library</title><link rel="manifest" href="./manifest.webmanifest"><link rel="icon" href="./192.png"><link rel="apple-touch-icon" href="./192.png"><link rel="stylesheet" href="./style.css">
-<header><img src="192.png" width="40" height="40" alt=""><strong><a class="brand" href="./"><span>Hohol</span> Guitar Tone Library</a></strong><div id="modes"></div><a id="connections" href="./connections.html">Ściąga połączeń</a><div id="language"><button data-lang="en" lang="en">ANG</button><span>/</span><button data-lang="pl" lang="pl">PL</button></div></header>
-<main><aside><input type="search" id="q"><section><select id="device"></select><button id="fav"></button></section><select id="status"></select><div id="genres"></div><p id="count" aria-live="polite"></p><nav></nav></aside>
-<article tabindex="-1"></article></main>
-<script type="module" src="./app.js"></script></html>
+<html lang="pl">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#123c35">
+<title>Hohol Guitar Tone Library</title>
+<link rel="manifest" href="./manifest.webmanifest">
+<link rel="icon" href="./192.png">
+<link rel="apple-touch-icon" href="./192.png">
+<link rel="stylesheet" href="./style.css">
+<header><div>
+<svg width="40" height="40" viewBox="0 0 40 40" aria-hidden="true"><path d="M4 18v4m6-11v18m6-24v30m6-21v12m6-17v22m6-14v6" stroke="#ffac68" stroke-width="4" stroke-linecap="round"/></svg>
+<strong>Hohol <span>Guitar Tone Library</span></strong>
+<button id="pl" lang="pl">PL</button><button id="en" lang="en">ANG</button>
+</div></header>
+<main>
+<aside>
+<div class="tabs"><button id="style"></button><button id="band"></button></div>
+<input type="search" id="search">
+<nav></nav>
+</aside>
+<article>
+<button id="back"></button>
+<section><div><small id="label"></small><h1></h1></div>
+<div class="tabs"><button id="clean"></button><button id="drive"></button></div></section>
+<div id="chain"></div>
+<div id="settings" aria-live="polite"></div>
+<footer></footer>
+</article>
+</main>
+<dialog aria-labelledby="model">
+<div class="bar"><h2 id="model"></h2><button id="close" autofocus>×</button></div>
+<div class="detail-body"><div id="face"></div><div id="readout"></div></div>
+</dialog>
+<script type="module" src="./app.js"></script>
+</html>

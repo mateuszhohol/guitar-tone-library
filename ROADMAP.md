@@ -29,3 +29,14 @@ Sprawdzono 11 utworów w obu zestawach, AMP Tone, domyślny język polski, prze�
 ## Biblioteka kostek
 
 Menu, wyszukiwarka, ściąga i zasoby offline ograniczone do kostek i wzmacniacza. Zachowano identyfikatory starszych kart analogowych.
+
+## 16 grudnia 2026, style i zespoły
+
+- Dane. python3 validate.py potwierdził zgodność dokumentów źródłowych i nowych paneli ze schema.json, unikatowość ID oraz kompletność nastaw dla 22 stylów i 29 zespołów.
+- Widok. Chrome pod /guitar-tone-library/ przeszedł sprawdzenie 102 wariantów w PL i ANG przy 320, 390, 580, 581, 768, 851, 1024 i 1440 px. Sprawdzono szerokość, nazwę, obecność Amp i liczbę tarcz względem wartości. Obejrzano widok Metalliki na komputerze i telefonie w emulacji.
+- PWA. Sprawdzono wybór zespołu, zmianę wariantu, wyszukiwanie bez apostrofu, aktualizację języka i ponowne otwarcie offline. Bez publikacji, instalacji na fizycznym telefonie i odsłuchu na sprzęcie.
+
+## 16 grudnia 2026, podgląd efektów i korekta katalogu
+
+- Walidacja danych po zmianach obejmuje 20 stylów i 26 zespołów lub wykonawców. Wszystkie 92 warianty sprawdzono w PL i ANG przy ośmiu szerokościach od 320 do 1440 px.
+- W Chrome wykonano 736 otwarć paneli offline (46 wpisów × 2 warianty × 2 języki × 4 kostki). Sprawdzono wartości odczytów, brak nastaw dla OFF, działanie klawisza Escape, otwieranie z karty i dotyk w emulacji. Obejrzano cztery panele dla Pink Floyd i poprawiono odstęp oznaczeń selektora.

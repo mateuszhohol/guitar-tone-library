@@ -1,13 +1,10 @@
 # Hohol Guitar Tone Library
 
-[Open the library](https://mateuszhohol.github.io/guitar-tone-library/)
+Wybierz styl lub zespół, a następnie wariant Czyste lub Przester. Aplikacja zapamiętuje język PL / ANG. Wszystkie nastawy są propozycjami.
 
-Domyślnie działa polska wersja. Przełącznik ANG / PL zapamiętuje wybór. Sekcja AMP pokazuje proponowaną pozycję Tone, niezależną od pokrętła gitary.
-
-Choose **Pedals + Amp** for the full signal chain and **Individual Pedals** for standalone settings. Search for a song, artist or style. The six genre filters include playing tips, pickup choices and suggested adjustments.
-
-The songs are listening references. These practice settings are suggestions unless a specific source is given. Favorites and ratings stay in browser storage. No file import or comments.
+Select a style or band, then Clean or Drive. Tap a pedal name in the chain or an active pedal card to see its front panel. Bypassed pedals have no suggested knob positions. All values are suggested starting points.
 
 ## Development
+
 
 Run `python3 validate.py` with jsonschema installed. Serve the folder with `python3 -m http.server 8000 --bind 127.0.0.1`. Increment the cache version in sw.js when changing assets. GitHub Pages serves the main branch.

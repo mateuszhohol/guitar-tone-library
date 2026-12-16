@@ -1,20 +1,238 @@
 {
- "flashback2":{
- "types":["2290","ANA","TAPE","DYN","MOD","CRYS","RVS","LOOP","TP1","TP2","TP3"],
- "source":"https://s3.amazonaws.com/sonicc/uploads/FLASHBACK-2-DELAY-manual.pdf",
- "proposals":{
- "fb1":{"Subdivision":"quarter"},"fb2":{"Subdivision":"quarter"},"fb3":{"Subdivision":"quarter"},"fb4":{"Subdivision":"quarter"},"fb5":{"Subdivision":"both"},"fb6":{"Subdivision":"dotted"},"fb7":{"Subdivision":"quarter"},"fb8":{"Subdivision":"both"},"fb9":{"Subdivision":"both"},"fb10":{"Subdivision":"quarter"},"fb11":{"Subdivision":"quarter"},"lady":{"Subdivision":"quarter"},
- "daily":{"Type":"2290","Delay":"10:00","Feedback":"9:00","Level":"9:30"},
- "warm-ms":{"Type":"ANA","Delay":"10:30","Subdivision":"quarter"},
- "ms0":{"Type":"TAPE","Delay":"9:00","Feedback":"8:30","Level":"8:00","Subdivision":"quarter"},
- "ms1":{"Type":"ANA","Delay":"11:00","Feedback":"9:30","Level":"9:00","Subdivision":"quarter"},
- "ms2":{"Type":"TAPE","Delay":"11:30","Feedback":"10:30","Level":"9:00","Subdivision":"quarter"},
- "ms3":{"Delay":"10:30","Feedback":"9:30","Level":"8:30","Subdivision":"quarter"},
- "lady-tp":{"Type":"TP1","Delay":"MIN","Feedback":"MIN","Level":"12:00","Subdivision":"quarter"}
- }},
- "halloffame2":{
- "types":["ROOM","HALL","SPRING","PLATE","CHURCH","SHIM","MOD","LOFI","TP1","TP2","TP3"],
- "source":"https://files.bbystatic.com/GP1EVF%2BBecUQXuTDd7csoQ%3D%3D/d5ae6214-1496-4122-8767-dc516966815a.pdf",
- "proposals":{"lady-plate":{"PreDelay":"short"}}
- }
+  "flashback2": {
+    "types": [
+      "2290",
+      "ANA",
+      "TAPE",
+      "DYN",
+      "MOD",
+      "CRYS",
+      "RVS",
+      "LOOP",
+      "TP1",
+      "TP2",
+      "TP3"
+    ],
+    "source": "https://s3.amazonaws.com/sonicc/uploads/FLASHBACK-2-DELAY-manual.pdf",
+    "proposals": {
+      "fb1": {
+        "Subdivision": "quarter"
+      },
+      "fb2": {
+        "Subdivision": "quarter"
+      },
+      "fb3": {
+        "Subdivision": "quarter"
+      },
+      "fb4": {
+        "Subdivision": "quarter"
+      },
+      "fb5": {
+        "Subdivision": "both"
+      },
+      "fb6": {
+        "Subdivision": "dotted"
+      },
+      "fb7": {
+        "Subdivision": "quarter"
+      },
+      "fb8": {
+        "Subdivision": "both"
+      },
+      "fb9": {
+        "Subdivision": "both"
+      },
+      "fb10": {
+        "Subdivision": "quarter"
+      },
+      "fb11": {
+        "Subdivision": "quarter"
+      },
+      "lady": {
+        "Subdivision": "quarter"
+      },
+      "daily": {
+        "Type": "2290",
+        "Delay": "10:00",
+        "Feedback": "9:00",
+        "Level": "9:30"
+      },
+      "warm-ms": {
+        "Type": "ANA",
+        "Delay": "10:30",
+        "Subdivision": "quarter"
+      },
+      "ms0": {
+        "Type": "TAPE",
+        "Delay": "9:00",
+        "Feedback": "8:30",
+        "Level": "8:00",
+        "Subdivision": "quarter"
+      },
+      "ms1": {
+        "Type": "ANA",
+        "Delay": "11:00",
+        "Feedback": "9:30",
+        "Level": "9:00",
+        "Subdivision": "quarter"
+      },
+      "ms2": {
+        "Type": "TAPE",
+        "Delay": "11:30",
+        "Feedback": "10:30",
+        "Level": "9:00",
+        "Subdivision": "quarter"
+      },
+      "ms3": {
+        "Delay": "10:30",
+        "Feedback": "9:30",
+        "Level": "8:30",
+        "Subdivision": "quarter"
+      },
+      "lady-tp": {
+        "Type": "TP1",
+        "Delay": "MIN",
+        "Feedback": "MIN",
+        "Level": "12:00",
+        "Subdivision": "quarter"
+      }
+    },
+    "recommendations": {
+      "slap": {
+        "Type": "TAPE",
+        "Delay": "8:30",
+        "Feedback": "8:00",
+        "Level": "9:00",
+        "Subdivision": "quarter"
+      },
+      "warm": {
+        "Type": "ANA",
+        "Delay": "10:00",
+        "Feedback": "9:00",
+        "Level": "9:00",
+        "Subdivision": "quarter"
+      },
+      "lead": {
+        "Type": "TAPE",
+        "Delay": "11:00",
+        "Feedback": "10:00",
+        "Level": "9:30",
+        "Subdivision": "quarter"
+      },
+      "pulse": {
+        "Type": "2290",
+        "Delay": "11:30",
+        "Feedback": "10:30",
+        "Level": "11:30",
+        "Subdivision": "dotted"
+      },
+      "space": {
+        "Type": "MOD",
+        "Delay": "12:30",
+        "Feedback": "12:00",
+        "Level": "11:00",
+        "Subdivision": "both"
+      },
+      "clear": {
+        "Type": "2290",
+        "Delay": "10:30",
+        "Feedback": "9:30",
+        "Level": "9:30",
+        "Subdivision": "quarter"
+      },
+      "echo": {
+        "Type": "TAPE",
+        "Delay": "12:00",
+        "Feedback": "11:00",
+        "Level": "10:30",
+        "Subdivision": "quarter"
+      }
+    }
+  },
+  "halloffame2": {
+    "types": [
+      "ROOM",
+      "HALL",
+      "SPRING",
+      "PLATE",
+      "CHURCH",
+      "SHIM",
+      "MOD",
+      "LOFI",
+      "TP1",
+      "TP2",
+      "TP3"
+    ],
+    "source": "https://files.bbystatic.com/GP1EVF%2BBecUQXuTDd7csoQ%3D%3D/d5ae6214-1496-4122-8767-dc516966815a.pdf",
+    "proposals": {
+      "lady-plate": {
+        "PreDelay": "short"
+      }
+    },
+    "recommendations": {
+      "room": {
+        "Type": "ROOM",
+        "Decay": "9:00",
+        "Tone": "11:30",
+        "Level": "8:30",
+        "PreDelay": "short"
+      },
+      "studio": {
+        "Type": "ROOM",
+        "Decay": "10:00",
+        "Tone": "12:00",
+        "Level": "9:30",
+        "PreDelay": "short"
+      },
+      "club": {
+        "Type": "PLATE",
+        "Decay": "10:30",
+        "Tone": "11:30",
+        "Level": "10:00",
+        "PreDelay": "short"
+      },
+      "surf": {
+        "Type": "SPRING",
+        "Decay": "12:00",
+        "Tone": "12:30",
+        "Level": "11:00",
+        "PreDelay": "short"
+      },
+      "spring": {
+        "Type": "SPRING",
+        "Decay": "10:30",
+        "Tone": "12:00",
+        "Level": "9:30",
+        "PreDelay": "short"
+      },
+      "dark": {
+        "Type": "HALL",
+        "Decay": "12:00",
+        "Tone": "10:00",
+        "Level": "10:00",
+        "PreDelay": "long"
+      },
+      "hall": {
+        "Type": "HALL",
+        "Decay": "12:30",
+        "Tone": "12:00",
+        "Level": "10:30",
+        "PreDelay": "long"
+      },
+      "air": {
+        "Type": "MOD",
+        "Decay": "13:00",
+        "Tone": "11:30",
+        "Level": "11:30",
+        "PreDelay": "long"
+      },
+      "wide": {
+        "Type": "CHURCH",
+        "Decay": "14:00",
+        "Tone": "11:00",
+        "Level": "12:00",
+        "PreDelay": "long"
+      }
+    }
+  }
 }
